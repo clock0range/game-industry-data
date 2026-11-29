@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-11-29",
-    "lastUpdated": "2026-11-29T10:32:00+08:00",
+    "lastUpdated": "2026-11-29 10:37:26+08:00",
     "footerDate": "数据截至2026年11月29日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,30 +183,34 @@
     ],
     "highlights": [
       {
-        "title": "《蓝色星原：旅谣》上线两天流水破亿，PC 端占超六成",
-        "titleLink": "https://news.qq.com/rain/a/20261127A0HO3F00",
-        "color": "blue",
-        "source": "腾讯新闻",
-        "sourceLink": "https://news.qq.com/rain/a/20261127A0HO3F00",
-        "body": "蛮啾网络 11 月 27 日晚发布内部信：《蓝色星原：旅谣》11/26 公测后，在英语区与 PS5 尚未上线的情况下，上线两天累计流水已突破 <strong>1 亿元</strong>；首日收入中 <strong>PC 端占比超 65%</strong>、安卓端约三成，玩家高度集中在官方服务器。制作人陈鹤称这是「低买量下超预期」的成绩，也是公司首个 PC 产品，接下来半年是争取全球用户的关键窗口。",
+        "title": "《GTA6》首周末销量预估超 4490 万份",
+        "titleLink": "https://news.qq.com/rain/a/20261128A0D11O00",
+        "color": "green",
+        "source": "触乐 · 腾讯新闻",
+        "sourceLink": "https://news.qq.com/rain/a/20261128A0D11O00",
+        "body": "据触乐统计，《GTA6》首周末销量预估超 <strong>4490 万份</strong>，现象级首发带动全球大盘；国内年末二游混战同步拉开序幕，多款重磅新品集中上线。",
         "isNew": true,
-        "newUntil": "2026-12-05"
+        "newUntil": "2026-12-06"
       },
       {
-        "title": "腾讯《英雄联盟电竞经理》宣布停运",
-        "titleLink": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7416b08bb9442152",
-        "color": "purple",
-        "source": "每日经济新闻·游戏早参",
-        "sourceLink": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7416b08bb9442152",
-        "body": "腾讯 11 月 26 日公告，因开发及运营策略调整，由拳头游戏开发、腾讯发行的《英雄联盟电竞经理》将于 <strong>2027 年 1 月 26 日</strong>正式停止运营，<strong>11 月 26 日起已停止充值与新用户注册</strong>，关服后依法删除账号数据。该作 2022 年 7 月公测，以 LPL 赛游联动为特色。"
-      },
-      {
-        "title": "《异人之下》定档 12 月 17 日公测",
-        "titleLink": "https://news.17173.com/content/11232026/103344352.shtml",
+        "title": "《群星漫卡》首曝 PV，11 月 27 日开启首测",
+        "titleLink": "https://www.taptap.cn/moment/872994977985069772",
         "color": "blue",
-        "source": "17173",
-        "sourceLink": "https://news.17173.com/content/11232026/103344352.shtml",
-        "body": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗新作 11 月 23 日官宣 <strong>12 月 17 日全平台公测</strong>，移动端与 PC 双端数据互通，彭于晏出任代言人；官方同步公布全网预约量已突破 <strong>4000 万</strong>，预约用户上线可直接领取异人「夏禾」。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，此前已官宣出征 EVO 2027 新加坡站。"
+        "source": "TapTap · 群星漫卡官方",
+        "sourceLink": "https://www.taptap.cn/moment/872994977985069772",
+        "body": "阅文集团与蹊迹游戏联合开发的<strong>多 IP 电子集换式卡牌手游</strong>《群星漫卡》首曝 PV，11 月 27 日开启「先拆一包」不计费删档首测，首发收录<strong>斗罗大陆、狐妖小红娘、吞噬星空</strong>三大头部国漫 IP。",
+        "isNew": true,
+        "newUntil": "2026-12-06"
+      },
+      {
+        "title": "金山软件 Q3 游戏收入连续七个季度下滑",
+        "titleLink": "https://news.qq.com/rain/a/20261128A05GTZ00",
+        "color": "green",
+        "source": "GameLook · 腾讯新闻",
+        "sourceLink": "https://news.qq.com/rain/a/20261128A05GTZ00",
+        "body": "金山软件 2026 年 Q3 网络游戏及其他收入 <strong>6.72 亿元</strong>，同比<strong>下降 25%</strong>，创近三年单季新低；CEO 邹涛提出「关停并转」转型思路，计划 <strong>2027 年布局 AI 游戏</strong>方向（情感陪伴、互动叙事等）。",
+        "isNew": true,
+        "newUntil": "2026-12-06"
       },
       {
         "title": "游戏内测泄露、AI 接口非法调用，徐汇「蓝鲸」工作站破局",
@@ -565,7 +569,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1091500",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1091500_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1091500_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1091500_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1091500_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 2,
@@ -839,7 +849,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3321460",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3321460_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3321460_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3321460_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3321460_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -853,7 +869,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/4356430",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4356430_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4356430_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4356430_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4356430_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       }
     ],
     "insight": "本周（11/23–11/29）Steam 在线榜头部首次换位：<strong>Dota 2 以 43.7 万同时在线反超 CS2（42.6 万）</strong>，是近两个月 CS2 第一次让出榜首；免费新品《ROB RUN》从上周 38.9 万回落至 26.7 万（-31%），确认首周爆量进入自然衰减，好评率同步滑到 <strong>49% 褒贬不一</strong>（8.7 万条评测），口碑成为其长线最大变数。另一边是「老游戏回潮」：《赛博朋克 2077》以 6.4 万同时在线重回 TOP11、24h 峰值 10.1 万。独游侧口碑与热度继续分化——《影之刃零》<strong>95% 好评如潮</strong>（20.9 万条评测）叠加 TGA 五项提名，是本周口碑最稳的国产作品；《深空当铺：可能是偷的》82% 特别好评（3.5 万条评测）守 3.2 万同时在线，属小体量高口碑样本。整体判断：本周没有新的爆量独游接棒，榜单重回长线产品与折扣驱动。",
@@ -1056,7 +1078,13 @@
           "nameZh": "",
           "current": 64950,
           "peak24h": 121836,
-          "link": "https://store.steampowered.com/app/431960/"
+          "link": "https://store.steampowered.com/app/431960/",
+          "coverStatus": "verified",
+          "coverKey": "431960_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/431960_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/431960_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 15,
@@ -1065,7 +1093,13 @@
           "nameZh": "",
           "current": 61945,
           "peak24h": 97928,
-          "link": "https://store.steampowered.com/app/1174180/"
+          "link": "https://store.steampowered.com/app/1174180/",
+          "coverStatus": "verified",
+          "coverKey": "1174180_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 16,
@@ -1281,6 +1315,37 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
+      "date": "11月27日首测",
+      "name": "群星漫卡",
+      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
+      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
+      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "isNew": true,
+      "newUntil": "2026-12-06",
+      "coverStatus": "verified",
+      "coverKey": "name_群星漫卡",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "12月4日公测",
+      "name": "星布谷地",
+      "badge": "米哈游",
+      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
+      "link": "https://www.taptap.cn/moment/730533650772265511",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-04",
+      "coverStatus": "verified",
+      "coverKey": "name_星布谷地",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "name": "蓝色星原：旅谣",
       "link": "https://news.qq.com/rain/a/20261126A0641R00",
       "badge": "蛮啾网络 · 大世界捉宠",
@@ -1310,30 +1375,13 @@
       "newUntil": "2026-11-29"
     },
     {
-      "date": "12月4日公测",
-      "name": "星布谷地",
-      "badge": "米哈游",
-      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
-      "link": "https://www.taptap.cn/moment/730533650772265511",
-      "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-04",
-      "coverStatus": "verified",
-      "coverKey": "name_星布谷地",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "11月24日上线",
       "name": "饥困荒野",
       "badge": "腾讯 · Klei 授权",
       "desc": "腾讯游戏发行、获 Klei 正版授权的沙盒生存手游，11 月 24 日上线。以经典 PC 游戏《饥荒：联机版》为基础开发，保留昼夜循环、饥饿与理智机制，支持多人联机共同采集、建造与对抗怪物。",
       "link": "https://www.gameres.com/901203664.html",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-11-28",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_饥困荒野",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
@@ -1388,21 +1436,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "11月19日公测",
-      "name": "斗罗大陆：诛邪传说",
-      "badge": "恺英网络 · 贪玩",
-      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
-      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_斗罗大陆_诛邪传说",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
@@ -1419,19 +1452,18 @@
       "newUntil": "2026-11-30"
     },
     {
-      "date": "11月16日公测",
-      "name": "星球：重启",
-      "badge": "朝夕光年",
-      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
-      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "date": "11月19日公测",
+      "name": "斗罗大陆：诛邪传说",
+      "badge": "恺英网络 · 贪玩",
+      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
+      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-08",
+      "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_星球_重启",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
+      "coverKey": "name_斗罗大陆_诛邪传说",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1448,6 +1480,22 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月16日公测",
+      "name": "星球：重启",
+      "badge": "朝夕光年",
+      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
+      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-08",
+      "coverStatus": "verified",
+      "coverKey": "name_星球_重启",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
     },
     {
       "name": "无限大",
