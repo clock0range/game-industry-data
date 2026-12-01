@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-01",
-    "lastUpdated": "2026-12-01T10:34:00+08:00",
+    "lastUpdated": "2026-12-01 10:38:14+08:00",
     "footerDate": "数据截至2026年12月1日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -213,14 +213,14 @@
         "newUntil": "2026-12-06"
       },
       {
-        "title": "游戏内测泄露、AI 接口非法调用，徐汇「蓝鲸」工作站破局",
-        "titleLink": "https://news.qq.com/rain/a/20261128A04OQE00",
-        "color": "green",
-        "source": "腾讯新闻",
-        "sourceLink": "https://news.qq.com/rain/a/20261128A04OQE00",
-        "body": "上海徐汇区「三所联动」企业版「蓝鲸」护企工作站 11/27 焕新升级。今年 7 月，某热门游戏未公开剧情被内测玩家在社媒违规披露，工作站启动三所联动调解，当事人最终删除全部外泄内容、书面承诺并致歉，诉讼前完成和解；今年 3 月，某 AI 企业 API 接口遭非法调用、损失超 100 万元，嫌疑人宗某批量注册账号 30 余万个、转售接口牟利，因犯非法获取计算机信息系统数据罪被判 <strong>有期徒刑三年、缓刑三年，罚金 4 万元</strong>。",
+        "title": "米哈游《原神》私服案终审：4 人判赔 230 万",
+        "titleLink": "https://news.qq.com/rain/a/20261130A0F24V00",
+        "color": "purple",
+        "source": "腾讯新闻 · 扬子晚报",
+        "sourceLink": "https://news.qq.com/rain/a/20261130A0F24V00",
+        "body": "11 月 30 日，米哈游法务部通报：<strong>《原神》私服侵权案二审维持原判</strong>，杨某等 4 名被告立即停止侵权并连带赔偿 230 万元。这是<strong>国内网游领域首例对制售私服适用惩罚性赔偿</strong>的案件，按 1.5 倍标准计算，实现从技术破解、制作销售到宣传推广的全链条打击。",
         "isNew": true,
-        "newUntil": "2026-12-05"
+        "newUntil": "2026-12-08"
       }
     ],
     "taptap": {
@@ -829,7 +829,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3681610",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3681610_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3681610_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3681610_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3681610_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/1bb92eaf4a4771b73b824574b887bb14c2196fe5/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 15,
@@ -1354,6 +1360,20 @@
       "coverReason": "taptap-search"
     },
     {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "name": "蓝色星原：旅谣",
       "link": "https://news.qq.com/rain/a/20261126A0641R00",
       "badge": "蛮啾网络 · 大世界捉宠",
@@ -1382,17 +1402,18 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
+      "date": "12月14日公测",
+      "name": "白银之城",
+      "badge": "乐元素",
+      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
+      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
+      "image": "",
       "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverKey": "name_白银之城",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1426,49 +1447,18 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月14日公测",
-      "name": "白银之城",
-      "badge": "乐元素",
-      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
-      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_白银之城",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
       "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
       "link": "https://news.17173.com/content/11232026/103344352.shtml",
       "image": "",
-      "isNew": true,
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_异人之下",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
-      "coverReason": "taptap-search",
-      "newUntil": "2026-11-30"
-    },
-    {
-      "date": "11月19日公测",
-      "name": "斗罗大陆：诛邪传说",
-      "badge": "恺英网络 · 贪玩",
-      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
-      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_斗罗大陆_诛邪传说",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1487,19 +1477,18 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月16日公测",
-      "name": "星球：重启",
-      "badge": "朝夕光年",
-      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
-      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "date": "11月19日公测",
+      "name": "斗罗大陆：诛邪传说",
+      "badge": "恺英网络 · 贪玩",
+      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
+      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-08",
+      "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_星球_重启",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
+      "coverKey": "name_斗罗大陆_诛邪传说",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1516,6 +1505,22 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "11月16日公测",
+      "name": "星球：重启",
+      "badge": "朝夕光年",
+      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
+      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-08",
+      "coverStatus": "verified",
+      "coverKey": "name_星球_重启",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
