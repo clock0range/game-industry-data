@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T02:38:40.650Z",
+  "updatedAt": "2026-12-02T02:45:47.217Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1756,6 +1756,32 @@
       "rel": "1bb92eaf4a4771b73b824574b887bb14c2196fe5/capsule_231x87_schinese.jpg",
       "name": "DRAGON QUEST MONSTERS: The Withered World",
       "resolvedAt": "2026-12-01T02:38:35.584Z"
+    },
+    "steam:3224770:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_231x87.jpg"
+      ],
+      "hash": "8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_231x87.jpg",
+      "name": "Umamusume: Pretty Derby",
+      "resolvedAt": "2026-12-02T02:45:40.076Z"
+    },
+    "steam:3161310:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg"
+      ],
+      "hash": "4b541943e56936aa40d5792991abcfd854005a87",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg",
+      "name": "Hela: of Mice & Magic",
+      "resolvedAt": "2026-12-02T02:45:42.320Z"
     }
   },
   "taptap": {
