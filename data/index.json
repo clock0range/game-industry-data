@@ -1,11 +1,22 @@
 {
-  "generated": "2026-12-01T10:34:00+08:00",
+  "generated": "2026-12-02T10:41:00+08:00",
   "latest": "data/latest.json",
   "archives": [
     {
+      "date": "2026-12-02",
+      "file": "data/2026-12-02.json",
+      "lastUpdated": "2026-12-02T10:41:00+08:00",
+      "summary": {
+        "iosCount": 15,
+        "steamSellers": 16,
+        "steamIndie": 8,
+        "newGames": 62
+      }
+    },
+    {
       "date": "2026-12-01",
       "file": "data/2026-12-01.json",
-      "lastUpdated": "2026-12-01T10:34:00+08:00",
+      "lastUpdated": "2026-12-01 10:38:14+08:00",
       "summary": {
         "iosCount": 15,
         "steamSellers": 16,
@@ -851,13 +862,13 @@
     }
   ],
   "current": {
-    "date": "2026-12-01",
-    "lastUpdated": "2026-12-01 10:38:14+08:00",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02 10:45:23+08:00",
     "apiStatus": {
       "ios": "ok (15 games)",
       "steamSellers": "failed (kept existing)",
       "steamIndie": "skipped (SKIP_STEAM_EDGE=1 | kept existing)"
     },
-    "archives": "2026-12-01.json"
+    "highlights": 4
   }
 }
