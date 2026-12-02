@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02T10:41:00+08:00",
+    "lastUpdated": "2026-12-02 10:45:23+08:00",
     "footerDate": "数据截至2026年12月2日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -193,14 +193,14 @@
         "newUntil": "2026-12-07"
       },
       {
-        "title": "《GTA6》发售一周多销量预估 5300 万份",
-        "titleLink": "https://news.qq.com/rain/a/20261129A0DCD400",
-        "color": "green",
-        "source": "IT之家 · 腾讯新闻",
-        "sourceLink": "https://news.qq.com/rain/a/20261129A0DCD400",
-        "body": "市场分析机构阿利尼亚估算，《GTA6》发售一周多销量达 <strong>5300 万份</strong>、营收约 <strong>41 亿美元</strong>（约合 273.7 亿元），距初代《超级马力欧兄弟》总销量仅差 500 万份，进入游戏史销量前十还差 1200 万份。",
+        "title": "米哈游《星布谷地》开启预下载，12月4日开服",
+        "titleLink": "https://news.qq.com/rain/a/20261202A04O6800",
+        "color": "blue",
+        "source": "每日经济新闻 · 腾讯新闻",
+        "sourceLink": "https://news.qq.com/rain/a/20261202A04O6800",
+        "body": "12月1日米哈游首款生活模拟游戏《星布谷地》开启预下载，将于<strong>12月4日9:00</strong>开服，同步登陆 PC、iOS、安卓三端且数据互通。游戏以星际田园为主题，含赶海、钓鱼、种田等玩法，10月全球预约已破 1000 万。",
         "isNew": true,
-        "newUntil": "2026-12-07"
+        "newUntil": "2026-12-09"
       },
       {
         "title": "《群星漫卡》首曝 PV，11 月 27 日开启首测",
@@ -609,7 +609,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/359550",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "359550_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 4,
@@ -703,7 +709,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3224770",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3224770_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3224770_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3224770_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3224770_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 9,
@@ -797,7 +809,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3161310",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3161310_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3161310_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3161310_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3161310_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 14,
@@ -831,7 +849,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/381210",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "381210_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -1082,7 +1106,13 @@
           "nameZh": "TBH: 任务栏英雄",
           "current": 50499,
           "peak24h": 66161,
-          "link": "https://store.steampowered.com/app/3678970/"
+          "link": "https://store.steampowered.com/app/3678970/",
+          "coverStatus": "verified",
+          "coverKey": "3678970_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1284,22 +1314,6 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
-      "date": "11月30日进阶解锁",
-      "name": "战锤40K：战争黎明4",
-      "badge": "RTS 正统续作",
-      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
-      "link": "https://store.steampowered.com/app/2272360/",
-      "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-07",
-      "coverStatus": "verified",
-      "coverKey": "name_战锤40K_战争黎明4",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "12月4日公测",
       "name": "星布谷地",
       "badge": "米哈游",
@@ -1316,18 +1330,19 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "11月27日首测",
-      "name": "群星漫卡",
-      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
-      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
-      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "date": "11月30日进阶解锁",
+      "name": "战锤40K：战争黎明4",
+      "badge": "RTS 正统续作",
+      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
+      "link": "https://store.steampowered.com/app/2272360/",
+      "image": "",
       "isNew": true,
-      "newUntil": "2026-12-06",
+      "newUntil": "2026-12-07",
       "coverStatus": "verified",
-      "coverKey": "name_群星漫卡",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
+      "coverKey": "name_战锤40K_战争黎明4",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1342,6 +1357,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "11月27日首测",
+      "name": "群星漫卡",
+      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
+      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
+      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "isNew": true,
+      "newUntil": "2026-12-06",
+      "coverStatus": "verified",
+      "coverKey": "name_群星漫卡",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1388,6 +1418,21 @@
       "coverReason": "taptap-search"
     },
     {
+      "date": "12月17日公测",
+      "name": "异人之下",
+      "badge": "腾讯魔方",
+      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
+      "link": "https://news.17173.com/content/11232026/103344352.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_异人之下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "11月24日上线",
       "name": "饥困荒野",
       "badge": "腾讯 · Klei 授权",
@@ -1415,21 +1460,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/85a2ac98d2a6874f32adc37d1cb9285d.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月17日公测",
-      "name": "异人之下",
-      "badge": "腾讯魔方",
-      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
-      "link": "https://news.17173.com/content/11232026/103344352.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_异人之下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
