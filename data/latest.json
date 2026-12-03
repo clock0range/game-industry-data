@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-03",
-    "lastUpdated": "2026-12-03T10:41:00+08:00",
+    "lastUpdated": "2026-12-03 10:46:28+08:00",
     "footerDate": "数据截至2026年12月3日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,24 @@
     ],
     "highlights": [
       {
-        "title": "《战争黎明4》发售首日登顶 Steam 热销",
-        "titleLink": "https://gameranks.gg/releases/2026/november-30",
+        "title": "乐元素《白银之城》定档12月14日全球公测",
+        "titleLink": "http://www.gamelook.com.cn/2026/12/607724",
         "color": "blue",
-        "source": "Game Ranks（11/30 页面标注）",
-        "sourceLink": "https://gameranks.gg/releases/2026/november-30",
-        "body": "《战锤40K：战争黎明4》<strong>11 月 30 日进阶解锁</strong>（12 月 3 日标准版发售），发售首日即<strong>登顶 Steam 全球热销榜</strong>；系列正统续作回归，成为 12 月 PC 新品档期头号大作。",
+        "source": "GameLook",
+        "sourceLink": "http://www.gamelook.com.cn/2026/12/607724",
+        "body": "乐元素侦探大世界新作《白银之城》将于<strong>12月14日</strong>同步登陆 PC、PS5、安卓与 iOS 全球公测，官方称预约已破 <strong>2000 万</strong>。该作采用虚幻引擎5打造，以维多利亚时代英伦美学为基底，是这家《开心消消乐》厂商跳出休闲赛道的高规格尝试。",
         "isNew": true,
-        "newUntil": "2026-12-07"
+        "newUntil": "2026-12-10"
+      },
+      {
+        "title": "11月小游戏市场品类生变：RPG退潮、塔防扩容",
+        "titleLink": "http://www.gamelook.com.cn/2026/12/607627",
+        "color": "orange",
+        "source": "GameLook",
+        "sourceLink": "http://www.gamelook.com.cn/2026/12/607627",
+        "body": "GameLook 统计的 11 月微信小游戏畅销榜显示：<strong>RPG 品类由 39 款缩至 31 款</strong>，塔防从 13 款增至 17 款，榜单换血率回落至 <strong>25%</strong>；发行商总数由 77 家收拢至 75 家，三七互娱以 6 款产品重回数量第一。角色类整体退潮、休闲与策略同时补位，是本月最鲜明的结构变化。",
+        "isNew": true,
+        "newUntil": "2026-12-10"
       },
       {
         "title": "米哈游《星布谷地》开启预下载，12月4日开服",
@@ -201,16 +211,6 @@
         "body": "12月1日米哈游首款生活模拟游戏《星布谷地》开启预下载，将于<strong>12月4日9:00</strong>开服，同步登陆 PC、iOS、安卓三端且数据互通。游戏以星际田园为主题，含赶海、钓鱼、种田等玩法，10月全球预约已破 1000 万。",
         "isNew": true,
         "newUntil": "2026-12-09"
-      },
-      {
-        "title": "《群星漫卡》首曝 PV，11 月 27 日开启首测",
-        "titleLink": "https://www.taptap.cn/moment/872994977985069772",
-        "color": "blue",
-        "source": "TapTap · 群星漫卡官方",
-        "sourceLink": "https://www.taptap.cn/moment/872994977985069772",
-        "body": "阅文集团与蹊迹游戏联合开发的<strong>多 IP 电子集换式卡牌手游</strong>《群星漫卡》首曝 PV，11 月 27 日开启「先拆一包」不计费删档首测，首发收录<strong>斗罗大陆、狐妖小红娘、吞噬星空</strong>三大头部国漫 IP。",
-        "isNew": true,
-        "newUntil": "2026-12-06"
       },
       {
         "title": "米哈游《原神》私服案终审：4 人判赔 230 万",
@@ -963,7 +963,13 @@
           "nameZh": "",
           "current": 104184,
           "peak24h": 825775,
-          "link": "https://store.steampowered.com/app/578080/"
+          "link": "https://store.steampowered.com/app/578080/",
+          "coverStatus": "verified",
+          "coverKey": "578080_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 7,
@@ -1354,6 +1360,21 @@
       "coverReason": "taptap-search"
     },
     {
+      "date": "12月14日公测",
+      "name": "白银之城",
+      "badge": "乐元素",
+      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
+      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_白银之城",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "11月27日首测",
       "name": "群星漫卡",
       "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
@@ -1394,21 +1415,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5ee6618c78df1b0c7ce97f4c1da4e05b.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月14日公测",
-      "name": "白银之城",
-      "badge": "乐元素",
-      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
-      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_白银之城",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1472,21 +1478,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月19日公测",
-      "name": "斗罗大陆：诛邪传说",
-      "badge": "恺英网络 · 贪玩",
-      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
-      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_斗罗大陆_诛邪传说",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "12月30日上线",
       "name": "愤怒的小鸟：经典归来",
       "badge": "Rovio 原班 × 金山世游",
@@ -1500,6 +1491,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "11月19日公测",
+      "name": "斗罗大陆：诛邪传说",
+      "badge": "恺英网络 · 贪玩",
+      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
+      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_斗罗大陆_诛邪传说",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
