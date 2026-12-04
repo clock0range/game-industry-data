@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T02:46:52.072Z",
+  "updatedAt": "2026-12-04T02:44:11.276Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1782,6 +1782,58 @@
       "rel": "4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg",
       "name": "Hela: of Mice & Magic",
       "resolvedAt": "2026-12-02T02:45:42.320Z"
+    },
+    "steam:1752080:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg"
+      ],
+      "hash": "",
+      "hashed": false,
+      "kind": "capsule",
+      "rel": "capsule_231x87.jpg",
+      "name": "Hunger",
+      "resolvedAt": "2026-12-04T02:44:01.807Z"
+    },
+    "steam:552990:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_231x87.jpg"
+      ],
+      "hash": "a92f4c1487f8d01d26dda290f101ef5eac57d162",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_231x87.jpg",
+      "name": "World of Warships",
+      "resolvedAt": "2026-12-04T02:44:03.306Z"
+    },
+    "steam:4162040:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4162040/5dca7bb983f97008df7b581a3ee9eeda6fc3c268/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/4162040/5dca7bb983f97008df7b581a3ee9eeda6fc3c268/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/5dca7bb983f97008df7b581a3ee9eeda6fc3c268/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "5dca7bb983f97008df7b581a3ee9eeda6fc3c268",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "5dca7bb983f97008df7b581a3ee9eeda6fc3c268/capsule_231x87_schinese.jpg",
+      "name": "Zenless Zone Zero",
+      "resolvedAt": "2026-12-04T02:44:06.192Z"
+    },
+    "steam:602960:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/602960/eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/602960/eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "eadfdf214ee17611bf6f421105b0c1eb43d79504",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg",
+      "name": "Barotrauma",
+      "resolvedAt": "2026-12-04T02:44:07.180Z"
     }
   },
   "taptap": {
@@ -2024,6 +2076,14 @@
       "score": 1,
       "source": "taptap-search",
       "resolvedAt": "2026-11-30T02:57:52.341Z"
+    },
+    "不完全燃烧": {
+      "url": "https://img-tc.tapimg.com/market/images/d3f28fdf12ff116c5f87b613b13e0352.jpg/_tap_banner.jpg",
+      "appid": 1077735,
+      "matchedName": "不完全燃烧",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2026-12-04T02:43:52.122Z"
     }
   },
   "failures": {}
