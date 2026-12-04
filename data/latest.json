@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-04",
-    "lastUpdated": "2026-12-04T10:40:00+08:00",
+    "lastUpdated": "2026-12-04 10:43:38+08:00",
     "footerDate": "数据截至2026年12月4日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,6 +183,36 @@
     ],
     "highlights": [
       {
+        "title": "库洛新作《不完全燃烧》首曝，B站PV一小时近百万播放",
+        "titleLink": "https://news.qq.com/rain/a/20261203A091YE00",
+        "color": "blue",
+        "source": "腾讯新闻 · 南都",
+        "sourceLink": "https://news.qq.com/rain/a/20261203A091YE00",
+        "body": "12月3日，<strong>库洛游戏（《鸣潮》开发商）首次曝光虚幻引擎5原创IP多人在线动作RPG《不完全燃烧》</strong>，面向全球市场、计划登陆移动端/PC/主机，B站首曝PV一小时播放近百万次。官方称测试与上线档期尚未公布，2023年起招聘已现「NAMI」项目线索。",
+        "isNew": true,
+        "newUntil": "2026-12-11"
+      },
+      {
+        "title": "AI赋能叠加平台激励，互动影游步入快速扩容期",
+        "titleLink": "https://www.jjckb.cn/20261204/a67101a7d2bf47b3a80686cefbf06a79/c.html",
+        "color": "green",
+        "source": "经济参考网",
+        "sourceLink": "https://www.jjckb.cn/20261204/a67101a7d2bf47b3a80686cefbf06a79/c.html",
+        "body": "据 DataEye 测算，2025年中国互动影游市场规模约<strong>15亿元</strong>、2026年有望超18亿元（同比约+20%），A股/港股已有<strong>超20家上市公司</strong>布局。AI视频生成将2小时内容成本从千万元级压缩至10万元级，但行业仍缺现象级爆款。",
+        "isNew": true,
+        "newUntil": "2026-12-11"
+      },
+      {
+        "title": "米哈游就《星布谷地》未公开内容泄密启动法律程序",
+        "titleLink": "https://news.qq.com/rain/a/20261203A0FH8R00",
+        "color": "purple",
+        "source": "腾讯新闻 · IT之家",
+        "sourceLink": "https://news.qq.com/rain/a/20261203A0FH8R00",
+        "body": "12月3日米哈游《星布谷地》团队发布声明，就未公开内容遭非法获取、私服视频传播<strong>启动法律程序</strong>并全面固证；泄密团伙「TC」组建者董某已被认定侵害商业秘密、没收违法所得并罚款。该作今日（12/4）9:00 正式开服，三端数据互通。",
+        "isNew": true,
+        "newUntil": "2026-12-11"
+      },
+      {
         "title": "乐元素《白银之城》定档12月14日全球公测",
         "titleLink": "http://www.gamelook.com.cn/2026/12/607724",
         "color": "blue",
@@ -191,36 +221,6 @@
         "body": "乐元素侦探大世界新作《白银之城》将于<strong>12月14日</strong>同步登陆 PC、PS5、安卓与 iOS 全球公测，官方称预约已破 <strong>2000 万</strong>。该作采用虚幻引擎5打造，以维多利亚时代英伦美学为基底，是这家《开心消消乐》厂商跳出休闲赛道的高规格尝试。",
         "isNew": true,
         "newUntil": "2026-12-10"
-      },
-      {
-        "title": "11月小游戏市场品类生变：RPG退潮、塔防扩容",
-        "titleLink": "http://www.gamelook.com.cn/2026/12/607627",
-        "color": "orange",
-        "source": "GameLook",
-        "sourceLink": "http://www.gamelook.com.cn/2026/12/607627",
-        "body": "GameLook 统计的 11 月微信小游戏畅销榜显示：<strong>RPG 品类由 39 款缩至 31 款</strong>，塔防从 13 款增至 17 款，榜单换血率回落至 <strong>25%</strong>；发行商总数由 77 家收拢至 75 家，三七互娱以 6 款产品重回数量第一。角色类整体退潮、休闲与策略同时补位，是本月最鲜明的结构变化。",
-        "isNew": true,
-        "newUntil": "2026-12-10"
-      },
-      {
-        "title": "米哈游《星布谷地》开启预下载，12月4日开服",
-        "titleLink": "https://news.qq.com/rain/a/20261202A04O6800",
-        "color": "blue",
-        "source": "每日经济新闻 · 腾讯新闻",
-        "sourceLink": "https://news.qq.com/rain/a/20261202A04O6800",
-        "body": "12月1日米哈游首款生活模拟游戏《星布谷地》开启预下载，将于<strong>12月4日9:00</strong>开服，同步登陆 PC、iOS、安卓三端且数据互通。游戏以星际田园为主题，含赶海、钓鱼、种田等玩法，10月全球预约已破 1000 万。",
-        "isNew": true,
-        "newUntil": "2026-12-09"
-      },
-      {
-        "title": "米哈游《原神》私服案终审：4 人判赔 230 万",
-        "titleLink": "https://news.qq.com/rain/a/20261130A0F24V00",
-        "color": "purple",
-        "source": "腾讯新闻 · 扬子晚报",
-        "sourceLink": "https://news.qq.com/rain/a/20261130A0F24V00",
-        "body": "11 月 30 日，米哈游法务部通报：<strong>《原神》私服侵权案二审维持原判</strong>，杨某等 4 名被告立即停止侵权并连带赔偿 230 万元。这是<strong>国内网游领域首例对制售私服适用惩罚性赔偿</strong>的案件，按 1.5 倍标准计算，实现从技术破解、制作销售到宣传推广的全链条打击。",
-        "isNew": true,
-        "newUntil": "2026-12-08"
       }
     ],
     "taptap": {
@@ -589,7 +589,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/578080",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "578080_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 3,
@@ -623,7 +629,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1752080",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1752080_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1752080_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1752080_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1752080_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg",
+        "coverReason": "steam-legacy-path"
       },
       {
         "rank": 5,
@@ -637,7 +649,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/552990",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/552990_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "552990_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/552990_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/552990_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552990/a92f4c1487f8d01d26dda290f101ef5eac57d162/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 6,
@@ -811,7 +829,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/4162040",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4162040_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4162040/5dca7bb983f97008df7b581a3ee9eeda6fc3c268/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 15,
@@ -845,7 +869,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/602960",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/602960_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "602960_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/602960_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/602960_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/602960/eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       }
     ],
     "insight": "本周（11/30–12/06）Steam 在线榜重回双雄格局：<strong>CS2 以 45.7 万同时在线反超 Dota 2（40.9 万）</strong>，收复上周短暂让出的榜首；免费新品《ROB RUN》继续自然衰减，从 26.7 万降至 24.8 万，好评率停在 49%（14.2 万条评测），口碑修复无迹象。本周最大变量是新品——《战锤40K：战争黎明4》11/30 进阶解锁即登顶热销、10.5 万人同时在线，成为 12 月档期首个爆款候选。折扣驱动依旧显著：《赛博朋克 2077》-70% 促销连续两周留在 TOP11（7.1 万在线），《荒野大镖客：救赎2》-75% 守 5.6 万。独游侧口碑整体稳固：EA 上线两周的《Melvor Idle 2》以 <strong>95% 好评如潮</strong>守 2.4 万同时在线，《深空当铺：可能是偷的》89% 特别好评（5.6 万条评测）守 2.5 万，《影之刃零》95% 好评如潮（25.9 万条评测）长线稳定。整体判断：本周榜单由「长线头部 + 冬促折扣 + 新品首发」三方瓜分，暂无新的爆量独游出现。",
@@ -991,7 +1021,13 @@
           "nameZh": "",
           "current": 79781,
           "peak24h": 130590,
-          "link": "https://store.steampowered.com/app/252490/"
+          "link": "https://store.steampowered.com/app/252490/",
+          "coverStatus": "verified",
+          "coverKey": "252490_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 11,
@@ -1071,7 +1107,13 @@
           "nameZh": "",
           "current": 54670,
           "peak24h": 103505,
-          "link": "https://store.steampowered.com/app/5052450/"
+          "link": "https://store.steampowered.com/app/5052450/",
+          "coverStatus": "verified",
+          "coverKey": "5052450_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/5052450_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/5052450_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1289,19 +1331,19 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "11月30日进阶解锁",
-      "name": "战锤40K：战争黎明4",
-      "badge": "RTS 正统续作",
-      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
-      "link": "https://store.steampowered.com/app/2272360/",
+      "date": "12月3日首曝",
+      "name": "不完全燃烧",
+      "badge": "库洛游戏",
+      "desc": "库洛游戏（《鸣潮》开发商）虚幻引擎5原创IP「NAMI」项目，12月3日首曝多人在线动作RPG，面向全球市场、计划登陆移动端/PC/主机，玩法围绕动作战斗、多人协作与角色养成；B站首曝PV一小时播放近百万，测试与上线档期未公布。",
+      "link": "https://news.qq.com/rain/a/20261203A091YE00",
       "image": "",
       "isNew": true,
-      "newUntil": "2026-12-07",
+      "newUntil": "2026-12-11",
       "coverStatus": "verified",
-      "coverKey": "name_战锤40K_战争黎明4",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
+      "coverKey": "name_不完全燃烧",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/d3f28fdf12ff116c5f87b613b13e0352.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1319,6 +1361,22 @@
       "coverReason": "taptap-search"
     },
     {
+      "date": "11月30日进阶解锁",
+      "name": "战锤40K：战争黎明4",
+      "badge": "RTS 正统续作",
+      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
+      "link": "https://store.steampowered.com/app/2272360/",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-07",
+      "coverStatus": "verified",
+      "coverKey": "name_战锤40K_战争黎明4",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "12月14日公测",
       "name": "白银之城",
       "badge": "乐元素",
@@ -1331,6 +1389,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "12月17日公测",
+      "name": "异人之下",
+      "badge": "腾讯魔方",
+      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
+      "link": "https://news.17173.com/content/11232026/103344352.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_异人之下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1374,21 +1447,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5ee6618c78df1b0c7ce97f4c1da4e05b.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月17日公测",
-      "name": "异人之下",
-      "badge": "腾讯魔方",
-      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
-      "link": "https://news.17173.com/content/11232026/103344352.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_异人之下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
