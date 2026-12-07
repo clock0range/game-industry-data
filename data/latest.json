@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07T10:17:00+08:00",
+    "lastUpdated": "2026-12-07 10:23:36+08:00",
     "footerDate": "数据截至2026年12月7日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,24 @@
     ],
     "highlights": [
       {
-        "title": "库洛新作《不完全燃烧》首曝，B站PV一小时近百万播放",
-        "titleLink": "https://news.qq.com/rain/a/20261203A091YE00",
+        "title": "方块游戏《仙剑三：重制》立项，《仙剑四：重制》定档 2027 年 5 月",
+        "titleLink": "https://news.qq.com/rain/a/20261207A042O000",
         "color": "blue",
-        "source": "腾讯新闻 · 南都",
-        "sourceLink": "https://news.qq.com/rain/a/20261203A091YE00",
-        "body": "12月3日，<strong>库洛游戏（《鸣潮》开发商）首次曝光虚幻引擎5原创IP多人在线动作RPG《不完全燃烧》</strong>，面向全球市场、计划登陆移动端/PC/主机，B站首曝PV一小时播放近百万次。官方称测试与上线档期尚未公布，2023年起招聘已现「NAMI」项目线索。",
+        "source": "腾讯新闻 · 每经",
+        "sourceLink": "https://news.qq.com/rain/a/20261207A042O000",
+        "body": "12月5日，方块游戏宣布<strong>《仙剑奇侠传三：重制》正式立项</strong>（2003 年原作为仙剑系列首部 3D 作品）；同日《仙剑奇侠传四：重制版》定档 <strong>2027 年 5 月 28 日</strong>，由 UP software（前上海软星）基于虚幻引擎 5 完全重制，登陆 PC/PS5/Xbox/Switch，标准版 198 元。国民怀旧 IP 的系列化重制布局成型。",
         "isNew": true,
-        "newUntil": "2026-12-11"
+        "newUntil": "2026-12-14"
+      },
+      {
+        "title": "灵犀《旅行青蛙·中国之旅》官宣复活，原定 12 月 8 日停运取消",
+        "titleLink": "https://news.qq.com/rain/a/20261206A0998P00",
+        "color": "green",
+        "source": "腾讯新闻 · 游戏周报",
+        "sourceLink": "https://news.qq.com/rain/a/20261206A0998P00",
+        "body": "12月4日，灵犀互娱宣布《旅行青蛙·中国之旅》与版权方就新合作方案达成一致，<strong>原定 12 月 8 日停止运营的安排不再执行</strong>，游戏继续运营。今年 9 月官方曾因 IP 授权到期公告停运，此次复活为经典 IP 运营续约的典型案例。",
+        "isNew": true,
+        "newUntil": "2026-12-14"
       },
       {
         "title": "AI赋能叠加平台激励，互动影游步入快速扩容期",
@@ -199,16 +209,6 @@
         "source": "经济参考网",
         "sourceLink": "https://www.jjckb.cn/20261204/a67101a7d2bf47b3a80686cefbf06a79/c.html",
         "body": "据 DataEye 测算，2025年中国互动影游市场规模约<strong>15亿元</strong>、2026年有望超18亿元（同比约+20%），A股/港股已有<strong>超20家上市公司</strong>布局。AI视频生成将2小时内容成本从千万元级压缩至10万元级，但行业仍缺现象级爆款。",
-        "isNew": true,
-        "newUntil": "2026-12-11"
-      },
-      {
-        "title": "米哈游就《星布谷地》未公开内容泄密启动法律程序",
-        "titleLink": "https://news.qq.com/rain/a/20261203A0FH8R00",
-        "color": "purple",
-        "source": "腾讯新闻 · IT之家",
-        "sourceLink": "https://news.qq.com/rain/a/20261203A0FH8R00",
-        "body": "12月3日米哈游《星布谷地》团队发布声明，就未公开内容遭非法获取、私服视频传播<strong>启动法律程序</strong>并全面固证；泄密团伙「TC」组建者董某已被认定侵害商业秘密、没收违法所得并罚款。该作今日（12/4）9:00 正式开服，三端数据互通。",
         "isNew": true,
         "newUntil": "2026-12-11"
       },
@@ -381,9 +381,9 @@
         "appId": 4262460,
         "manualCover": "",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460.jpg",
-        "rating": "49%",
+        "rating": "50%",
         "meta": "",
-        "reviews": "142005",
+        "reviews": "166163",
         "link": "https://store.steampowered.com/app/4262460",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -405,7 +405,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4115450.jpg",
         "rating": "95%",
         "meta": "",
-        "reviews": "259229",
+        "reviews": "266567",
         "link": "https://store.steampowered.com/app/4115450",
         "reviewSummary": "好评如潮",
         "tags": [],
@@ -428,7 +428,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110.jpg",
         "rating": "54%",
         "meta": "",
-        "reviews": "54927",
+        "reviews": "55822",
         "link": "https://store.steampowered.com/app/3393110",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -449,9 +449,9 @@
         "appId": 1867240,
         "manualCover": "",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1867240.jpg",
-        "rating": "70%",
+        "rating": "72%",
         "meta": "",
-        "reviews": "220874",
+        "reviews": "223251",
         "link": "https://store.steampowered.com/app/1867240",
         "reviewSummary": "多半好评",
         "tags": [],
@@ -473,7 +473,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4348910.jpg",
         "rating": "89%",
         "meta": "",
-        "reviews": "56049",
+        "reviews": "59087",
         "link": "https://store.steampowered.com/app/4348910",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -496,7 +496,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1203620.jpg",
         "rating": "86%",
         "meta": "",
-        "reviews": "121678",
+        "reviews": "122961",
         "link": "https://store.steampowered.com/app/1203620",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -517,9 +517,9 @@
         "appId": 4530370,
         "manualCover": "",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4530370.jpg",
-        "rating": "83%",
+        "rating": "82%",
         "meta": "",
-        "reviews": "5745",
+        "reviews": "6303",
         "link": "https://store.steampowered.com/app/4530370",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -542,7 +542,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3218350.jpg",
         "rating": "95%",
         "meta": "",
-        "reviews": "2667",
+        "reviews": "3187",
         "link": "https://store.steampowered.com/app/3218350",
         "reviewSummary": "好评如潮",
         "tags": [],
@@ -729,7 +729,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2767030",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2767030_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 10,
@@ -743,7 +749,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/5275590",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/5275590_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "5275590_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/5275590_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/5275590_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 11,
@@ -817,7 +829,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3240220",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3240220_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3240220_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3240220_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3240220_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 15,
@@ -831,7 +849,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1799840",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1799840_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1799840_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1799840_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1799840_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 16,
@@ -845,10 +869,16 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2916700",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2916700_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2916700/c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg",
+        "coverReason": "steam-hash"
       }
     ],
-    "insight": "本周（11/30–12/06）Steam 在线榜重回双雄格局：<strong>CS2 以 45.7 万同时在线反超 Dota 2（40.9 万）</strong>，收复上周短暂让出的榜首；免费新品《ROB RUN》继续自然衰减，从 26.7 万降至 24.8 万，好评率停在 49%（14.2 万条评测），口碑修复无迹象。本周最大变量是新品——《战锤40K：战争黎明4》11/30 进阶解锁即登顶热销、10.5 万人同时在线，成为 12 月档期首个爆款候选。折扣驱动依旧显著：《赛博朋克 2077》-70% 促销连续两周留在 TOP11（7.1 万在线），《荒野大镖客：救赎2》-75% 守 5.6 万。独游侧口碑整体稳固：EA 上线两周的《Melvor Idle 2》以 <strong>95% 好评如潮</strong>守 2.4 万同时在线，《深空当铺：可能是偷的》89% 特别好评（5.6 万条评测）守 2.5 万，《影之刃零》95% 好评如潮（25.9 万条评测）长线稳定。整体判断：本周榜单由「长线头部 + 冬促折扣 + 新品首发」三方瓜分，暂无新的爆量独游出现。",
+    "insight": "本周（12/7–12/13）Steam 在线榜头部完成一次轮换：<strong>Dota 2 以 54.7 万同时在线反超 CS2（46.2 万）重回榜首</strong>，两者差距收窄至 9 万以内；免费新品《ROB RUN》止跌回升至 25.0 万（在线榜 #3），但好评率仍停在 50%（16.6 万条评测）褒贬不一，口碑未见修复。黑马是《键盘猫》（Bongo Cat）以 18.6 万冲上 #4，休闲模拟品类罕见挤进在线榜前五。新品端《战锤40K：战争黎明4》11/30 进阶解锁后稳住 4.3 万在线、登顶本周热销榜。折扣驱动依旧显著：《荒野大镖客：救赎2》-75%、《赛博朋克 2077》-70% 持续留在热销前 10。独游口碑整体稳固：EA 上线六周的《Melvor Idle 2》以 <strong>95% 好评如潮</strong>守 2.46 万在线，《影之刃零》95%（26.6 万条评测）、《深空当铺：可能是偷的》89%（5.9 万条评测）、《雾锁王国》86% 长线稳定。整体判断：本周榜单由「头部 MOBA 轮换 + 冬促折扣 + 11 月末新品长尾」三方支撑，休闲黑马冒头但尚无新的爆量独游接棒。",
     "mostPlayed": {
       "asOf": "2026-12-07",
       "updatedAt": "10:18",
@@ -1076,15 +1106,21 @@
           "nameZh": "",
           "current": 56096,
           "peak24h": 228664,
-          "link": "https://store.steampowered.com/app/1172470/"
+          "link": "https://store.steampowered.com/app/1172470/",
+          "coverStatus": "verified",
+          "coverKey": "1172470_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
     "newGamesAsOf": "2026-11-24",
     "topSellersAsOf": "2026-12-07",
     "mostPlayedAsOf": "2026-12-07",
-    "insightAsOf": "2026-11-30",
-    "reviewAsOf": "2026-11-30"
+    "insightAsOf": "2026-12-07",
+    "reviewAsOf": "2026-12-07"
   },
   "miniapp": {
     "ranking": [
@@ -1278,19 +1314,47 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "12月4日公测",
       "name": "星布谷地",
       "badge": "米哈游",
       "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
       "link": "https://www.taptap.cn/moment/730533650772265511",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-04",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_星布谷地",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "12月14日公测",
+      "name": "白银之城",
+      "badge": "乐元素",
+      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
+      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_白银之城",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1310,17 +1374,18 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
+      "date": "12月17日公测",
+      "name": "异人之下",
+      "badge": "腾讯魔方",
+      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
+      "link": "https://news.17173.com/content/11232026/103344352.shtml",
+      "image": "",
       "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverKey": "name_异人之下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1340,34 +1405,19 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月14日公测",
-      "name": "白银之城",
-      "badge": "乐元素",
-      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
-      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
+      "date": "12月24日公测",
+      "name": "三国志：王道天下",
+      "badge": "哔哩哔哩游戏",
+      "desc": "光荣特库摩《三国志》系列正版授权、成都奇侠互娱研发、B 站发行的沙盘策略新作，12 月 24 日全平台公测。以「三维配将」把站位、移速、射程、碰撞纳入战斗演算，宣称走「不撕卡 + 不重复橙卡池」路线，全国已有超 1000 家同盟提前备战。",
+      "link": "https://news.qq.com/rain/a/20261117A0CJ0A00",
       "image": "",
       "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_白银之城",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月17日公测",
-      "name": "异人之下",
-      "badge": "腾讯魔方",
-      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
-      "link": "https://news.17173.com/content/11232026/103344352.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_异人之下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverKey": "name_三国志_王道天下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "11月27日首测",
@@ -1375,8 +1425,7 @@
       "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
       "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
       "link": "https://www.taptap.cn/moment/872994977985069772",
-      "isNew": true,
-      "newUntil": "2026-12-06",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_群星漫卡",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
@@ -1413,6 +1462,22 @@
       "coverReason": "taptap-search"
     },
     {
+      "date": "12月30日上线",
+      "name": "愤怒的小鸟：经典归来",
+      "badge": "Rovio 原班 × 金山世游",
+      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
+      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-07",
+      "coverStatus": "verified",
+      "coverKey": "name_愤怒的小鸟_经典归来",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "11月24日上线",
       "name": "饥困荒野",
       "badge": "腾讯 · Klei 授权",
@@ -1443,37 +1508,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月24日公测",
-      "name": "三国志：王道天下",
-      "badge": "哔哩哔哩游戏",
-      "desc": "光荣特库摩《三国志》系列正版授权、成都奇侠互娱研发、B 站发行的沙盘策略新作，12 月 24 日全平台公测。以「三维配将」把站位、移速、射程、碰撞纳入战斗演算，宣称走「不撕卡 + 不重复橙卡池」路线，全国已有超 1000 家同盟提前备战。",
-      "link": "https://news.qq.com/rain/a/20261117A0CJ0A00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_三国志_王道天下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "12月30日上线",
-      "name": "愤怒的小鸟：经典归来",
-      "badge": "Rovio 原班 × 金山世游",
-      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
-      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
-      "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-07",
-      "coverStatus": "verified",
-      "coverKey": "name_愤怒的小鸟_经典归来",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "date": "11月19日公测",
       "name": "斗罗大陆：诛邪传说",
       "badge": "恺英网络 · 贪玩",
@@ -1486,22 +1520,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "11月16日公测",
-      "name": "星球：重启",
-      "badge": "朝夕光年",
-      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
-      "link": "https://news.17173.com/content/11162023/120120135.shtml",
-      "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-08",
-      "coverStatus": "verified",
-      "coverKey": "name_星球_重启",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1529,6 +1547,38 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "11月16日公测",
+      "name": "星球：重启",
+      "badge": "朝夕光年",
+      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
+      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-08",
+      "coverStatus": "verified",
+      "coverKey": "name_星球_重启",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
+      "date": "2027年5月28日公测",
+      "name": "仙剑奇侠传四：重制版",
+      "badge": "方块游戏",
+      "desc": "UP software（前上海软星）研发、方块游戏发行，基于虚幻引擎5对 2007 年经典 RPG 完全重制，登陆 PC/PS5/Xbox Series X|S/Switch，标准数字版 198 元。",
+      "link": "https://news.qq.com/rain/a/20261207A042O000",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-14",
+      "coverStatus": "verified",
+      "coverKey": "name_仙剑奇侠传四_重制版",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙剑奇侠传四_重制版.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙剑奇侠传四_重制版.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8dd64225fc421cb1ae98f1158a822c09.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -3528,27 +3578,26 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "10.5 万",
+          "value": "4.3 万",
           "color": "green"
         },
         {
-          "label": "Steam 热销",
-          "value": "第 1",
-          "color": "orange"
+          "label": "24h峰值",
+          "value": "7.1 万",
+          "color": "green"
         },
         {
-          "label": "发售节奏",
-          "value": "11/30 进阶解锁",
-          "color": "blue"
+          "label": "热销排名",
+          "value": "全球 #1",
+          "color": "orange"
         }
       ],
-      "why": "《战锤40K：战争黎明》系列正统续作 11/30 进阶解锁，发售首日即登顶 Steam 全球热销、10.5 万人同时在线，是 12 月 PC 档期首个爆款候选；标准版 12/3 发售后热度走向值得关注。",
-      "source": "SteamDB 热销榜 / Game Ranks",
+      "why": "11/30 进阶解锁即登顶 Steam 全球热销榜，成为 12 月档期首个爆款；本周稳住 4.3 万同时在线、24h 峰值 7.1 万，新品首周热度兑现，长线留存待后续观察。",
+      "source": "SteamDB（12/07 抓取）",
       "tags": [
-        "战锤40K",
+        "Steam",
         "RTS",
-        "发售首日",
-        "热销登顶"
+        "新品首发"
       ]
     },
     {
@@ -3558,31 +3607,30 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "24.8 万",
+          "value": "25.0 万",
           "color": "green"
         },
         {
-          "label": "在线榜排名",
-          "value": "第 3",
+          "label": "在线排名",
+          "value": "全球 #3",
           "color": "orange"
         },
         {
           "label": "好评率",
-          "value": "49% 褒贬不一",
-          "color": "red"
+          "value": "50% 褒贬不一",
+          "color": "yellow"
         }
       ],
-      "why": "上线近四周持续回落：峰值 55.0 万（11/17）→ 本周 24.8 万；免费+内购模式带来极高进场速度，但 49% 好评率（14.2 万条评测）显示口碑分化未修复，是「爆量不爆口碑」的持续观察样本。",
-      "source": "SteamDB 在线榜 / 评测页",
+      "why": "免费新品上线一月余止跌回升至 25.0 万同时在线、稳居在线榜前三，但 50% 好评率（16.6 万条评测）仍分化严重——高热度与弱口碑并存，是本轮免费爆款的典型样本。",
+      "source": "SteamDB（12/07 抓取）",
       "tags": [
-        "免费",
-        "撤离射击",
-        "爆量",
-        "口碑分化"
+        "Steam",
+        "免费新品",
+        "多人"
       ]
     }
   ],
-  "iosInsight": "本周 iOS 双榜出现明显新格局：免费榜被两款上线一周内的新品包揽——《饥困荒野》（11/24 上线）与《蓝色星原：旅谣》（11/26 公测）分列 #1/#2，《王者荣耀》▲1 回到 #3；畅销榜头部连续一周稳定在《王者荣耀》《穿越火线-枪战王者》《三角洲行动》。值得注意的是蓝色星原上线两天流水破亿且 PC 端占 65%，多端首发对移动新品流水结构的重塑正在显性化。趋势判断：免费榜仍是新品导流主战场，但「上线即双端」正在成为新游标配打法，纯移动端首发新品曝光窗口被进一步挤压。",
+  "iosInsight": "本周 iOS 双榜头部出现小幅换血：免费榜由 <strong>《星布谷地》（12/4 上线）登顶</strong>，《王者荣耀》《和平精英》分列 2、3 位；畅销榜则由《金铲铲之战》升至 #1，《王者荣耀》《三角洲行动》紧随。米哈游《星布谷地》上线即登顶免费榜、畅销榜稳步攀升，延续「大厂新游上线即双榜占位」打法；同期米哈游就其未公开内容泄密启动法律程序，反映头部厂商对内容保护的强硬态度。趋势判断：年末档期大厂新品密集上线，免费榜导流 + 畅销榜兑现仍是新游标配，中小厂商曝光窗口被进一步压缩。",
   "miniappInsight": "10 月月榜显示头部高度固化：<strong>《三国：冰河时代》上升 3 位首次拿下收入榜首</strong>，《向僵尸开炮》《无尽冬日》守在第 2、3 位，TOP10 中 7 款是老面孔；换血集中在中腰部——全榜 28 款新入榜、换血率 28%，其中《地宫大爆破》空降第 11 名是最大黑马。品类公式愈发清晰：「模拟经营转 SLG」的分段式设计（《造化仙府》《佣兵小镇》《梦幻消除战》）成为爆款主流——前期低门槛建设承接泛用户，中后期 PVP 对抗承接中重度付费。营销侧从素材堆量转向内容创意，AI 定制短剧买量（《造化仙府》）是本月最值得拆解的样本。",
   "newGamesInsight": "本周新品主线是「年末双档期」：11/24 腾讯《饥困荒野》（Klei 正版授权沙盒生存）、11/26 蛮啾《蓝色星原：旅谣》接连上线，12 月则由《星布谷地》（12/4）、《伍六七：暗影交锋》（12/9）、《异人之下》（12/17，预约破 4000 万）接力，年末大厂定档密度明显抬升。Steam 侧本周无合格爆量新品接棒，热度仍由《ROB RUN》（49% 褒贬不一）与《影之刃零》（95% 好评如潮、TGA 五项提名）领跑，「首发爆量—口碑检验」的窗口依旧在新品上线首两周。",
   "weeklyInsight": {
@@ -3611,29 +3659,29 @@
     "iosInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
-      "asOf": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "asOf": "2026-12-07",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "miniappInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "newGamesInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "weeklyInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-11-23",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "dailyBrief": {
@@ -3646,22 +3694,22 @@
     "phenomenon": {
       "cadence": "weekly",
       "cadenceLabel": "每周（恒2条·周更日=周一·区间周一–周日）",
-      "asOf": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "asOf": "2026-12-07",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "steam.insight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（区间周一–周日）",
-      "asOf": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "asOf": "2026-12-07",
+      "lastChecked": "2026-12-07",
       "status": "fresh"
     },
     "hr": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-10-21",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-07"
     }
   }
 }
