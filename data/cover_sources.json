@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T02:44:11.276Z",
+  "updatedAt": "2026-12-07T02:23:58.694Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1834,6 +1834,45 @@
       "rel": "eadfdf214ee17611bf6f421105b0c1eb43d79504/capsule_231x87_schinese.jpg",
       "name": "Barotrauma",
       "resolvedAt": "2026-12-04T02:44:07.180Z"
+    },
+    "steam:5275590:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg"
+      ],
+      "hash": "4b6066e0bd584f3e24711e3f3910f18bf3964b27",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg",
+      "name": "Dirt Town",
+      "resolvedAt": "2026-12-07T02:23:51.892Z"
+    },
+    "steam:1799840:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "708a6935bf0be5d74969fe27c3c538a7ef3f4af8",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg",
+      "name": "Queen's Domain",
+      "resolvedAt": "2026-12-07T02:23:53.859Z"
+    },
+    "steam:2916700:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2916700/c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/2916700/c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg"
+      ],
+      "hash": "c7e5f208f3818e78001c96663d8d41b9148008fb",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg",
+      "name": "Attack on Titan 3 / A.O.T. 3",
+      "resolvedAt": "2026-12-07T02:23:54.581Z"
     }
   },
   "taptap": {
@@ -2084,6 +2123,14 @@
       "score": 1,
       "source": "taptap-search",
       "resolvedAt": "2026-12-04T02:43:52.122Z"
+    },
+    "仙剑奇侠传四重制版": {
+      "url": "https://img-tc.tapimg.com/market/images/8dd64225fc421cb1ae98f1158a822c09.png/_tap_banner.jpg",
+      "appid": 802922,
+      "matchedName": "仙剑奇侠传四重制版",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2026-12-07T02:23:45.011Z"
     }
   },
   "failures": {}
