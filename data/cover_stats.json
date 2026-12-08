@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:23:58.729Z",
-  "metaDate": "2026-12-07",
+  "generatedAt": "2026-12-08T02:50:12.723Z",
+  "metaDate": "2026-12-08",
   "totals": {
     "denominator": 63,
     "covered": 63,
@@ -16,7 +16,7 @@
       "other": 0
     },
     "newGames(归档)": {
-      "n": 41,
+      "n": 42,
       "verified": 0,
       "pending": 0,
       "missing": 0,
@@ -49,9 +49,9 @@
     }
   },
   "failureReasons": {
-    "taptap-search": 19,
-    "cdn_cache_hit": 28,
-    "steam-hash": 13,
+    "cdn_cache_hit": 45,
+    "taptap-search": 1,
+    "steam-hash": 14,
     "steam-legacy-path": 3
   }
 }
