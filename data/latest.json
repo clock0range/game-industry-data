@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-08T10:38:00+08:00",
+    "lastUpdated": "2026-12-08 10:49:49+08:00",
     "footerDate": "数据截至2026年12月8日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,34 +183,34 @@
     ],
     "highlights": [
       {
-        "title": "方块游戏《仙剑三：重制》立项，《仙剑四：重制》定档 2027 年 5 月",
-        "titleLink": "https://news.qq.com/rain/a/20261207A042O000",
+        "title": "腾讯、GCL 接连入股《古神：风里希》开发商",
+        "titleLink": "https://news.qq.com/rain/a/20261207A0BY0K00",
+        "color": "purple",
+        "source": "腾讯新闻 · 九游",
+        "sourceLink": "https://news.qq.com/rain/a/20261207A0BY0K00",
+        "body": "工商信息显示，国产上古神话题材动作游戏<strong>《古神：风里希》</strong>开发商苏州古神智能获两笔新投资：腾讯旗下深圳世纪汇祥持股 <strong>10%</strong>，海外发行商 GCL 旗下神方宇宙持股 <strong>20%</strong>。资本与全球发行资源在研发阶段提前绑定国产原创单机团队。",
+        "isNew": true,
+        "newUntil": "2026-12-15"
+      },
+      {
+        "title": "AI 互动影游《记忆追缉》亮相，抖音版计划年底上线",
+        "titleLink": "https://news.qq.com/rain/a/20261208A04QNP00",
+        "color": "green",
+        "source": "腾讯新闻 · 上证报",
+        "sourceLink": "https://news.qq.com/rain/a/20261208A04QNP00",
+        "body": "风语筑展示原创悬疑 AI 互动影游<strong>《记忆追缉》</strong> Demo 与互动创作平台 INVERSE。玩家决策直接推动剧情演进，抖音小程序版预计年底前上线，Steam 版计划 2027 年二季度推出，AI 原生内容从展示走向具体产品落地。",
+        "isNew": true,
+        "newUntil": "2026-12-15"
+      },
+      {
+        "title": "《流放之路2》12月11日推出1.0并转为免费",
+        "titleLink": "https://news.17173.com/content/12082026/092849843.shtml",
         "color": "blue",
-        "source": "腾讯新闻 · 每经",
-        "sourceLink": "https://news.qq.com/rain/a/20261207A042O000",
-        "body": "12月5日，方块游戏宣布<strong>《仙剑奇侠传三：重制》正式立项</strong>（2003 年原作为仙剑系列首部 3D 作品）；同日《仙剑奇侠传四：重制版》定档 <strong>2027 年 5 月 28 日</strong>，由 UP software（前上海软星）基于虚幻引擎 5 完全重制，登陆 PC/PS5/Xbox/Switch，标准版 198 元。国民怀旧 IP 的系列化重制布局成型。",
+        "source": "17173",
+        "sourceLink": "https://news.17173.com/content/12082026/092849843.shtml",
+        "body": "Grinding Gear Games 宣布<strong>《流放之路2》将于 12 月 11 日推出 1.0 正式版</strong>，同步转为免费游玩，登陆 PC、Mac、Epic、Xbox Series 与 PS5。1.0 补完战役并新增两章剧情、两个职业，是老游戏长线运营转向全面免费的代表案例。",
         "isNew": true,
-        "newUntil": "2026-12-14"
-      },
-      {
-        "title": "灵犀《旅行青蛙·中国之旅》官宣复活，原定 12 月 8 日停运取消",
-        "titleLink": "https://news.qq.com/rain/a/20261206A0998P00",
-        "color": "green",
-        "source": "腾讯新闻 · 游戏周报",
-        "sourceLink": "https://news.qq.com/rain/a/20261206A0998P00",
-        "body": "12月4日，灵犀互娱宣布《旅行青蛙·中国之旅》与版权方就新合作方案达成一致，<strong>原定 12 月 8 日停止运营的安排不再执行</strong>，游戏继续运营。今年 9 月官方曾因 IP 授权到期公告停运，此次复活为经典 IP 运营续约的典型案例。",
-        "isNew": true,
-        "newUntil": "2026-12-14"
-      },
-      {
-        "title": "AI赋能叠加平台激励，互动影游步入快速扩容期",
-        "titleLink": "https://www.jjckb.cn/20261204/a67101a7d2bf47b3a80686cefbf06a79/c.html",
-        "color": "green",
-        "source": "经济参考网",
-        "sourceLink": "https://www.jjckb.cn/20261204/a67101a7d2bf47b3a80686cefbf06a79/c.html",
-        "body": "据 DataEye 测算，2025年中国互动影游市场规模约<strong>15亿元</strong>、2026年有望超18亿元（同比约+20%），A股/港股已有<strong>超20家上市公司</strong>布局。AI视频生成将2小时内容成本从千万元级压缩至10万元级，但行业仍缺现象级爆款。",
-        "isNew": true,
-        "newUntil": "2026-12-11"
+        "newUntil": "2026-12-15"
       },
       {
         "title": "乐元素《白银之城》定档12月14日全球公测",
@@ -569,7 +569,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1361210",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1361210_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1361210_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1361210_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1361210_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 2,
@@ -1109,7 +1115,7 @@
         }
       ]
     },
-    "newGamesAsOf": "2026-11-24",
+    "newGamesAsOf": "2026-12-08",
     "topSellersAsOf": "2026-12-08",
     "mostPlayedAsOf": "2026-12-08",
     "insightAsOf": "2026-12-07",
@@ -1318,21 +1324,22 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月4日公测",
-      "name": "星布谷地",
-      "badge": "米哈游",
-      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
-      "link": "https://www.taptap.cn/moment/730533650772265511",
+      "date": "12月11日上线",
+      "name": "流放之路2",
+      "badge": "1.0免费上线",
+      "desc": "Grinding Gear Games 开发的动作 RPG，12月11日推出1.0正式版并转为免费，新增两章剧情与两个职业，登陆PC、Mac、Epic、Xbox Series及PS5。",
+      "link": "https://store.steampowered.com/app/2694490",
       "image": "",
-      "isNew": false,
+      "isNew": true,
+      "newUntil": "2026-12-15",
       "coverStatus": "verified",
-      "coverKey": "name_星布谷地",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
+      "coverKey": "name_流放之路2",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
     },
     {
@@ -1348,7 +1355,37 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月4日公测",
+      "name": "星布谷地",
+      "badge": "米哈游",
+      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
+      "link": "https://www.taptap.cn/moment/730533650772265511",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_星布谷地",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月17日公测",
+      "name": "异人之下",
+      "badge": "腾讯魔方",
+      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
+      "link": "https://news.17173.com/content/11232026/103344352.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_异人之下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "12月3日首曝",
@@ -1364,22 +1401,7 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/d3f28fdf12ff116c5f87b613b13e0352.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月17日公测",
-      "name": "异人之下",
-      "badge": "腾讯魔方",
-      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，11 月 23 日官宣 12 月 17 日全平台公测，移动端与 PC 端数据互通，全网预约突破 4000 万。对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 线还原罗天大醮、全性攻山等原作名场面。",
-      "link": "https://news.17173.com/content/11232026/103344352.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_异人之下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "11月30日进阶解锁",
@@ -1388,14 +1410,13 @@
       "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
       "link": "https://store.steampowered.com/app/2272360/",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-07",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_战锤40K_战争黎明4",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "12月24日公测",
@@ -1424,7 +1445,22 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月30日上线",
+      "name": "愤怒的小鸟：经典归来",
+      "badge": "Rovio 原班 × 金山世游",
+      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
+      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_愤怒的小鸟_经典归来",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -1452,23 +1488,7 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5ee6618c78df1b0c7ce97f4c1da4e05b.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "12月30日上线",
-      "name": "愤怒的小鸟：经典归来",
-      "badge": "Rovio 原班 × 金山世游",
-      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
-      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
-      "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-07",
-      "coverStatus": "verified",
-      "coverKey": "name_愤怒的小鸟_经典归来",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "11月24日上线",
@@ -1483,7 +1503,7 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/9e2c5bd7f1d3bf5cdcc9f1ee64484bee.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "11月24日上线",
@@ -1498,22 +1518,7 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/85a2ac98d2a6874f32adc37d1cb9285d.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
-      "date": "11月19日公测",
-      "name": "斗罗大陆：诛邪传说",
-      "badge": "恺英网络 · 贪玩",
-      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
-      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_斗罗大陆_诛邪传说",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "name": "无限大",
@@ -1540,23 +1545,22 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月16日公测",
-      "name": "星球：重启",
-      "badge": "朝夕光年",
-      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
-      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "date": "11月19日公测",
+      "name": "斗罗大陆：诛邪传说",
+      "badge": "恺英网络 · 贪玩",
+      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
+      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-08",
+      "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_星球_重启",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverKey": "name_斗罗大陆_诛邪传说",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "2027年5月28日公测",
@@ -1572,7 +1576,7 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙剑奇侠传四_重制版.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙剑奇侠传四_重制版.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8dd64225fc421cb1ae98f1158a822c09.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "name": "穿越火线:潜伏",
@@ -1682,7 +1686,7 @@
       "coverKey": "name_变形金刚_新纪元",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_变形金刚_新纪元.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ffee34f4cb65cb53402a1434465dc0b2.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "name": "导师模拟器：桌面实验室",
@@ -1710,7 +1714,7 @@
       "coverKey": "name_导师模拟器_桌面实验室",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_导师模拟器_桌面实验室.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/7505d4705e7662aaec4728527d60be9f.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "name": "代号咘咘",
@@ -1736,7 +1740,7 @@
       "coverKey": "name_代号咘咘",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_代号咘咘.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/38151e612891ef64e1fbcc92ba4a8cc7.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "2027年春季公测",
@@ -1751,7 +1755,25 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月16日公测",
+      "name": "星球：重启",
+      "badge": "朝夕光年",
+      "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
+      "link": "https://news.17173.com/content/11162023/120120135.shtml",
+      "image": "",
+      "isNew": true,
+      "newUntil": "2026-12-08",
+      "coverStatus": "verified",
+      "coverKey": "name_星球_重启",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_星球_重启.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/2e9278bbfaf83f77fdbf2f204c13543f.jpg/_tap_banner.jpg",
+      "coverReason": "taptap-search",
+      "archived": true,
+      "archivedAt": "2026-12-08"
     },
     {
       "date": "11月6日上线",
@@ -1772,7 +1794,7 @@
       "coverReason": "taptap-search",
       "coverKey": "name_琥珀末日",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_琥珀末日.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_琥珀末日.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_琥珀末日.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3aac3bffef67b96a8942d547ac9c210a.png/_tap_banner.jpg",
       "archived": true,
       "archivedAt": "2026-11-28"
@@ -1795,7 +1817,7 @@
       "coverStatus": "verified",
       "coverKey": "name_ROB_RUN",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_ROB_RUN.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_ROB_RUN.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_ROB_RUN.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/0ce653d2f7de9ffedc2b9b3eb7c3efdc.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1850,7 +1872,7 @@
       "coverReason": "manual-gamersky",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_死神_BLEACH_Mirrors_High.jpg",
       "coverKey": "name_死神_BLEACH_Mirrors_High",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_死神_BLEACH_Mirrors_High.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_死神_BLEACH_Mirrors_High.jpg",
       "coverSourceUrl": "https://img1.gamersky.com/upimg/pic/2026/10/27/origin_202610272235149245.png",
       "imageUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/死神bleachmirrorshigh.png",
       "imageStatus": "ok",
@@ -1870,7 +1892,7 @@
       "coverStatus": "verified",
       "coverKey": "name_卡拉彼丘",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_卡拉彼丘.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_卡拉彼丘.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_卡拉彼丘.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/929e9e3c1b4bdacfa60f86c5bf585b5d.png/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1887,7 +1909,7 @@
       "coverStatus": "verified",
       "coverKey": "name_三国望神州",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国望神州.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国望神州.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_三国望神州.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/4eaadc47872e3949472c146c50dad270.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1904,7 +1926,7 @@
       "coverStatus": "verified",
       "coverKey": "name_剑侠世界4_无限",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_剑侠世界4_无限.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_剑侠世界4_无限.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_剑侠世界4_无限.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/9520e5116de039f8c904599ec9bad512.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1921,7 +1943,7 @@
       "coverStatus": "verified",
       "coverKey": "name_时空猎人_觉醒",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_时空猎人_觉醒.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_时空猎人_觉醒.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_时空猎人_觉醒.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/046a7124fe6e308dc4e8c3503bbeecd9.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1936,7 +1958,7 @@
       "coverStatus": "verified",
       "coverKey": "name_霓虹深渊2",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_霓虹深渊2.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_霓虹深渊2.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_霓虹深渊2.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/d1aa0de798f78960cc125cca00f905e9.png/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1957,7 +1979,7 @@
       "coverStatus": "verified",
       "coverKey": "name_未眠野",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_未眠野.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_未眠野.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_未眠野.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/84e5de5280e4be0cfb16b256d05add4f.png/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -1978,7 +2000,7 @@
       "coverStatus": "verified",
       "coverKey": "name_伊莫",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伊莫.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伊莫.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_伊莫.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/001850dc683a74c4cb245e237b541998.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -2037,7 +2059,7 @@
       "coverStatus": "verified",
       "coverKey": "name_火焰纹章_万缕千丝",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_火焰纹章_万缕千丝.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_火焰纹章_万缕千丝.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_火焰纹章_万缕千丝.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/b5b64edf7940197a8ad95a04e3f42895.jpg/_tap_banner.jpg",
       "coverReason": "taptap-search",
       "archived": true,
@@ -2063,7 +2085,7 @@
       "imageStatus": "ok",
       "gameName": "王者万象棋",
       "manualCover": "",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_王者万象棋.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_王者万象棋.jpg",
       "coverStatus": "verified",
       "coverKey": "name_王者万象棋",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_王者万象棋.jpg",
@@ -2090,7 +2112,7 @@
       "ratingLabel": "B站 8.3 · TapTap 待评",
       "ratingPercent": 83,
       "ratingsCount": 430000,
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_凡应_EP02_测试.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_凡应_EP02_测试.jpg",
       "imageSource": "taptap",
       "imageStatus": "ok",
       "coverStatus": "verified",
@@ -2119,7 +2141,7 @@
       "imageSource": "taptap",
       "imageStatus": "ok",
       "gameName": "伊瑟",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伊瑟.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_伊瑟.jpg",
       "coverStatus": "verified",
       "coverKey": "name_伊瑟",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伊瑟.jpg",
@@ -2147,7 +2169,7 @@
       "imageStatus": "placeholder",
       "gameName": "仙境传说3 (RO3)",
       "manualCover": "",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙境传说3_RO3_.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_仙境传说3_RO3_.jpg",
       "coverStatus": "verified",
       "coverKey": "name_仙境传说3_RO3_",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_仙境传说3_RO3_.jpg",
@@ -2174,7 +2196,7 @@
       "imageSource": "taptap",
       "imageStatus": "ok",
       "gameName": "发条总动员",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_发条总动员.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_发条总动员.jpg",
       "archived": true,
       "archivedAt": "2026-09-17",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_发条总动员.jpg",
@@ -2199,7 +2221,7 @@
       "imageSource": "taptap",
       "imageStatus": "ok",
       "gameName": "全明星觉醒",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_全明星觉醒.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_全明星觉醒.jpg",
       "archived": true,
       "archivedAt": "2026-09-17",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_全明星觉醒.jpg",
@@ -2294,7 +2316,7 @@
       "imageStatus": "ok",
       "gameName": "遮天世界",
       "manualCover": "",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_遮天世界.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_遮天世界.jpg",
       "archived": true,
       "archivedAt": "2026-09-15",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_遮天世界.jpg",
@@ -2320,7 +2342,7 @@
       "imageStatus": "ok",
       "gameName": "头号禁区",
       "manualCover": "",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_头号禁区.jpg",
+      "finalCoverUrl": "https://cdn.jsdelivr.net/gh/clock0range/game-industry-data@main/img_cache/img_cache/name_头号禁区.jpg",
       "archived": true,
       "archivedAt": "2026-09-15",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_头号禁区.jpg",
@@ -3100,6 +3122,14 @@
         "stage": "战略投资",
         "investor": "腾讯（广西腾讯创投）",
         "link": "https://wisevoter.com/world/2026/11/20/tencent-stake-beijing-jiangxin-interactive-games"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "腾讯、GCL 接连入股《古神：风里希》开发商苏州古神智能",
+        "amount": "腾讯10%／GCL 20%股权（金额未披露）",
+        "stage": "战略投资",
+        "investor": "腾讯、GCL",
+        "link": "https://news.qq.com/rain/a/20261207A0BY0K00"
       }
     ],
     "insight": "<strong style=\"color:var(--yellow)\">投资趋势洞察：</strong>2026年1-9月公开披露重大投融资/并购 40+ 起，含灵犀互娱（101亿RMB）、沐瞳科技（413亿RMB）两笔百亿级易主，及<strong style=\"color:var(--red)\">恺英网络以 21 亿元控股娱美德</strong>（整体估值约 103 亿元，终结十年传奇 IP 之争，中资从「买团队」转向「买 IP 授权权」）。趋势四条——①<strong>明星制作人成“硬通货”</strong>，非收购类投资中 60%+ 创始团队有大厂/明星项目背景；②<strong>品类同质化</strong>，新项目仍扎堆 SLG/二次元开放世界/休闲派对；③<strong style=\"color:var(--red)\">大厂战略分化加剧</strong>：腾讯持续扫货（<strong style=\"color:var(--green)\">新领投土耳其 Circle Games A 轮 2500 万美元</strong>，赛道无死角）、米哈游跨界（技术溢出）、鹰角守艺（学院派）、儒意景秀务实，新增阿里、字节“退游”聚焦 AI，同时<strong style=\"color:var(--orange)\">网易连续剥离海外工作室</strong>（草蜢 10/1 恢复独立，两年内已退出 11 家）；④<strong>资本结构多元化</strong>：私募接盘（信宸资本控股型并购首入游戏）、<strong style=\"color:var(--cyan)\">中东资本整合提速</strong>（据报 PIF 考虑将 EA 与 Savvy 合并，若成则 EA、Scopely 同属一集团）、<strong style=\"color:var(--purple)\">跨界技术收购抬头</strong>（Bose 收购音频中间件 FMOD 开发商 Firelight）、资金流向成熟资产（Scopely 收购 Loom，游戏创投退出环境转冷）。",
