@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T02:23:58.694Z",
+  "updatedAt": "2026-12-08T02:50:12.687Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1873,6 +1873,19 @@
       "rel": "c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg",
       "name": "Attack on Titan 3 / A.O.T. 3",
       "resolvedAt": "2026-12-07T02:23:54.581Z"
+    },
+    "steam:1361210:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1361210/611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg"
+      ],
+      "hash": "611c940039ef84ed8f18410b3fba99171ea0ce66",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg",
+      "name": "Warhammer 40,000: Darktide",
+      "resolvedAt": "2026-12-08T02:50:04.648Z"
     }
   },
   "taptap": {
@@ -2131,6 +2144,14 @@
       "score": 1,
       "source": "taptap-search",
       "resolvedAt": "2026-12-07T02:23:45.011Z"
+    },
+    "流放之路2": {
+      "url": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
+      "appid": 752178,
+      "matchedName": "流放之路",
+      "score": 0.96,
+      "source": "taptap-search",
+      "resolvedAt": "2026-12-08T02:49:54.277Z"
     }
   },
   "failures": {}
