@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-09T10:44:00+08:00",
+    "lastUpdated": "2026-12-09 10:47:01+08:00",
     "footerDate": "数据截至2026年12月9日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "腾讯、GCL 接连入股《古神：风里希》开发商",
-        "titleLink": "https://news.qq.com/rain/a/20261207A0BY0K00",
+        "title": "剧透游戏皮肤被判赔900万，商业秘密侵权首例",
+        "titleLink": "https://news.qq.com/rain/a/20261208A0AMOV00",
         "color": "purple",
-        "source": "腾讯新闻 · 九游",
-        "sourceLink": "https://news.qq.com/rain/a/20261207A0BY0K00",
-        "body": "工商信息显示，国产上古神话题材动作游戏<strong>《古神：风里希》</strong>开发商苏州古神智能获两笔新投资：腾讯旗下深圳世纪汇祥持股 <strong>10%</strong>，海外发行商 GCL 旗下神方宇宙持股 <strong>20%</strong>。资本与全球发行资源在研发阶段提前绑定国产原创单机团队。",
+        "source": "腾讯新闻 · 南都N视频",
+        "sourceLink": "https://news.qq.com/rain/a/20261208A0AMOV00",
+        "body": "广州知识产权法院披露：游戏博主郑某在多平台抢先剧透腾某公司<strong>134 款未公开游戏皮肤</strong>，被认定构成商业秘密侵权。法院以研发成本 10%、宣传运营成本 5% 确定 1054 万余元损失基数，适用惩罚性赔偿两倍，<strong>全额支持 900 万元赔偿</strong>，明确了数字文创未上线美术信息的保护路径。",
         "isNew": true,
-        "newUntil": "2026-12-15"
+        "newUntil": "2026-12-16"
       },
       {
         "title": "AI 互动影游《记忆追缉》亮相，抖音版计划年底上线",
@@ -1035,7 +1035,13 @@
           "nameZh": "",
           "current": 64982,
           "peak24h": 67720,
-          "link": "https://store.steampowered.com/app/2357570/"
+          "link": "https://store.steampowered.com/app/2357570/",
+          "coverStatus": "verified",
+          "coverKey": "2357570_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2357570_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2357570_icon.jpg",
+          "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/4dd87b23d0fb4b6295f8e77178f3a080a03ebf3a/capsule_231x87.jpg",
+          "coverReason": "steam-hash"
         },
         {
           "rank": 12,
@@ -1353,21 +1359,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月4日公测",
-      "name": "星布谷地",
-      "badge": "米哈游",
-      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
-      "link": "https://www.taptap.cn/moment/730533650772265511",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_星布谷地",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
@@ -1380,6 +1371,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月4日公测",
+      "name": "星布谷地",
+      "badge": "米哈游",
+      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
+      "link": "https://www.taptap.cn/moment/730533650772265511",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_星布谷地",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1399,21 +1405,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月30日进阶解锁",
-      "name": "战锤40K：战争黎明4",
-      "badge": "RTS 正统续作",
-      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
-      "link": "https://store.steampowered.com/app/2272360/",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_战锤40K_战争黎明4",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "12月24日公测",
       "name": "三国志：王道天下",
       "badge": "哔哩哔哩游戏",
@@ -1429,17 +1420,18 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月27日首测",
-      "name": "群星漫卡",
-      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
-      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
-      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "date": "11月30日进阶解锁",
+      "name": "战锤40K：战争黎明4",
+      "badge": "RTS 正统续作",
+      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
+      "link": "https://store.steampowered.com/app/2272360/",
+      "image": "",
       "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_群星漫卡",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
+      "coverKey": "name_战锤40K_战争黎明4",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1455,6 +1447,20 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月27日首测",
+      "name": "群星漫卡",
+      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
+      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
+      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_群星漫卡",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1759,8 +1765,7 @@
       "desc": "字节朝夕光年 SOC 开放世界生存建造手游，11 月 16 日国服公测，预约量级千万级；弱化「武器全靠抽」顽疾，主打大世界探索与自由建造，年末 SOC 品类与腾讯、网易正面对垒。",
       "link": "https://news.17173.com/content/11162023/120120135.shtml",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-08",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_星球_重启",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星球_重启.jpg",
