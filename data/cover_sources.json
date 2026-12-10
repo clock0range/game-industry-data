@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:47:21.995Z",
+  "updatedAt": "2026-12-10T02:52:38.314Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1886,6 +1886,45 @@
       "rel": "611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg",
       "name": "Warhammer 40,000: Darktide",
       "resolvedAt": "2026-12-08T02:50:04.648Z"
+    },
+    "steam:4150720:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/aa8fc8fc919dfefefffa5cfc218bb30703ede66a/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/4150720/aa8fc8fc919dfefefffa5cfc218bb30703ede66a/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/aa8fc8fc919dfefefffa5cfc218bb30703ede66a/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "aa8fc8fc919dfefefffa5cfc218bb30703ede66a",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "aa8fc8fc919dfefefffa5cfc218bb30703ede66a/capsule_231x87_schinese.jpg",
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "resolvedAt": "2026-12-10T02:52:29.050Z"
+    },
+    "steam:3065800:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/3065800/28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "28ac1673e54b0066553ec57e8ad5e2d75d70c052",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg",
+      "name": "Marathon",
+      "resolvedAt": "2026-12-10T02:52:31.682Z"
+    },
+    "steam:2186680:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg"
+      ],
+      "hash": "ab031cfd5cf227ae2ec17b0ba93c468ec7c06978",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg",
+      "name": "Warhammer 40,000: Rogue Trader",
+      "resolvedAt": "2026-12-10T02:52:33.128Z"
     }
   },
   "taptap": {
