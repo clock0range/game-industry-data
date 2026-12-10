@@ -193,14 +193,14 @@
         "newUntil": "2026-12-16"
       },
       {
-        "title": "AI 互动影游《记忆追缉》亮相，抖音版计划年底上线",
-        "titleLink": "https://news.qq.com/rain/a/20261208A04QNP00",
-        "color": "green",
-        "source": "腾讯新闻 · 上证报",
-        "sourceLink": "https://news.qq.com/rain/a/20261208A04QNP00",
-        "body": "风语筑展示原创悬疑 AI 互动影游<strong>《记忆追缉》</strong> Demo 与互动创作平台 INVERSE。玩家决策直接推动剧情演进，抖音小程序版预计年底前上线，Steam 版计划 2027 年二季度推出，AI 原生内容从展示走向具体产品落地。",
+        "title": "《伍六七：暗影交锋》公测上线，空降双榜第一",
+        "titleLink": "https://news.qq.com/rain/a/20261209A0EB7H00",
+        "color": "blue",
+        "source": "腾讯新闻 · 游戏葡萄",
+        "sourceLink": "https://news.qq.com/rain/a/20261209A0EB7H00",
+        "body": "12月9日，国漫《伍六七》IP 改编手游<strong>《伍六七：暗影交锋》</strong>正式公测，上线即冲上 TapTap 热门榜与 iOS 国区游戏免费榜榜首。背后是此前从未自研过游戏的啊哈娱乐，五年打磨、重画近 100 张原画并暂缓 PvP 玩法，成为 IP 方从授权变现转向自研自发的样本。",
         "isNew": true,
-        "newUntil": "2026-12-15"
+        "newUntil": "2026-12-17"
       },
       {
         "title": "《流放之路2》12月11日推出1.0并转为免费",
@@ -569,7 +569,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/4150720",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4150720_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4150720_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4150720_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4150720_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/aa8fc8fc919dfefefffa5cfc218bb30703ede66a/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 2,
@@ -583,7 +589,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2357570",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2357570_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2357570_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2357570_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2357570_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 3,
@@ -697,7 +709,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3065800",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3065800_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3065800_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3065800_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3065800_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 9,
@@ -771,7 +789,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2186680",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2186680_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2186680_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2186680_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2186680_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 13,
@@ -785,7 +809,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/381210",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "381210_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/381210_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 14,
@@ -819,7 +849,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/108600",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/108600_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "108600_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/108600_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/108600_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg",
+        "coverReason": "steam-legacy-path"
       },
       {
         "rank": 16,
@@ -927,7 +963,13 @@
           "nameZh": "",
           "current": 124990,
           "peak24h": 163823,
-          "link": "https://store.steampowered.com/app/230410/"
+          "link": "https://store.steampowered.com/app/230410/",
+          "coverStatus": "verified",
+          "coverKey": "230410_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 7,
@@ -1273,20 +1315,6 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "12月11日上线",
       "name": "流放之路2",
       "badge": "1.0免费上线",
@@ -1301,6 +1329,20 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
+    },
+    {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "12月14日公测",
