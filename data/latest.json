@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-11",
-    "lastUpdated": "2026-12-11T10:51:00+08:00",
+    "lastUpdated": "2026-12-11 10:52:59+08:00",
     "footerDate": "数据截至2026年12月11日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "剧透游戏皮肤被判赔900万，商业秘密侵权首例",
-        "titleLink": "https://news.qq.com/rain/a/20261208A0AMOV00",
-        "color": "purple",
-        "source": "腾讯新闻 · 南都N视频",
-        "sourceLink": "https://news.qq.com/rain/a/20261208A0AMOV00",
-        "body": "广州知识产权法院披露：游戏博主郑某在多平台抢先剧透腾某公司<strong>134 款未公开游戏皮肤</strong>，被认定构成商业秘密侵权。法院以研发成本 10%、宣传运营成本 5% 确定 1054 万余元损失基数，适用惩罚性赔偿两倍，<strong>全额支持 900 万元赔偿</strong>，明确了数字文创未上线美术信息的保护路径。",
+        "title": "《影之刃零》斩获 TGA 最佳动作游戏，国产 3A 再登世界舞台",
+        "titleLink": "https://news.qq.com/rain/a/20261211A06XHT00",
+        "color": "orange",
+        "source": "腾讯新闻 · 极目新闻",
+        "sourceLink": "https://news.qq.com/rain/a/20261211A06XHT00",
+        "body": "12月11日 TGA 2026 颁奖典礼上，国产动作游戏<strong>《影之刃零》斩获最佳动作游戏奖</strong>，创始人梁其伟登台领奖，创意监制甄子丹现身现场。该作此前获年度游戏等五项提名，10月发行后 72 小时销量破 400 万份，截至今日 Steam 累计 <strong>15.8 万份玩家测评、95% 好评（好评如潮）</strong>，继《黑神话：悟空》后再证国产 3A 的全球竞争力。",
         "isNew": true,
-        "newUntil": "2026-12-16"
+        "newUntil": "2026-12-18"
       },
       {
         "title": "《伍六七：暗影交锋》公测上线，空降双榜第一",
@@ -203,12 +203,12 @@
         "newUntil": "2026-12-17"
       },
       {
-        "title": "《流放之路2》12月11日推出1.0并转为免费",
+        "title": "《流放之路2》1.0 正式版上线并转为免费",
         "titleLink": "https://news.17173.com/content/12082026/092849843.shtml",
         "color": "blue",
         "source": "17173",
         "sourceLink": "https://news.17173.com/content/12082026/092849843.shtml",
-        "body": "Grinding Gear Games 宣布<strong>《流放之路2》将于 12 月 11 日推出 1.0 正式版</strong>，同步转为免费游玩，登陆 PC、Mac、Epic、Xbox Series 与 PS5。1.0 补完战役并新增两章剧情、两个职业，是老游戏长线运营转向全面免费的代表案例。",
+        "body": "Grinding Gear Games 的<strong>《流放之路2》已于 12 月 11 日推出 1.0 正式版</strong>，同步转为免费游玩，登陆 PC、Mac、Epic、Xbox Series 与 PS5。1.0 补完战役并新增两章剧情、两个职业，是老游戏长线运营转向全面免费的代表案例。",
         "isNew": true,
         "newUntil": "2026-12-15"
       },
@@ -569,7 +569,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/230410",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "230410_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 2,
@@ -743,7 +749,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2916700",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2916700_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2916700_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 11,
@@ -797,7 +809,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3384600",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3384600_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3384600_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3384600_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3384600_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3384600/3050f79a79d0f7dc1958ae3ea0df9a78bda6ddda/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 14,
@@ -831,7 +849,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2767030",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2767030_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -1082,7 +1106,13 @@
           "nameZh": "",
           "current": 49074,
           "peak24h": 63928,
-          "link": "https://store.steampowered.com/app/3678970/"
+          "link": "https://store.steampowered.com/app/3678970/",
+          "coverStatus": "verified",
+          "coverKey": "3678970_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1300,20 +1330,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "12月14日公测",
       "name": "白银之城",
       "badge": "乐元素",
@@ -1329,6 +1345,20 @@
       "coverReason": "cdn_cache_hit"
     },
     {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
@@ -1341,6 +1371,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月24日公测",
+      "name": "三国志：王道天下",
+      "badge": "哔哩哔哩游戏",
+      "desc": "光荣特库摩《三国志》系列正版授权、成都奇侠互娱研发、B 站发行的沙盘策略新作，12 月 24 日全平台公测。以「三维配将」把站位、移速、射程、碰撞纳入战斗演算，宣称走「不撕卡 + 不重复橙卡池」路线，全国已有超 1000 家同盟提前备战。",
+      "link": "https://news.qq.com/rain/a/20261117A0CJ0A00",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_三国志_王道天下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1375,18 +1420,18 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月24日公测",
-      "name": "三国志：王道天下",
-      "badge": "哔哩哔哩游戏",
-      "desc": "光荣特库摩《三国志》系列正版授权、成都奇侠互娱研发、B 站发行的沙盘策略新作，12 月 24 日全平台公测。以「三维配将」把站位、移速、射程、碰撞纳入战斗演算，宣称走「不撕卡 + 不重复橙卡池」路线，全国已有超 1000 家同盟提前备战。",
-      "link": "https://news.qq.com/rain/a/20261117A0CJ0A00",
+      "date": "12月30日上线",
+      "name": "愤怒的小鸟：经典归来",
+      "badge": "Rovio 原班 × 金山世游",
+      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
+      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
       "image": "",
       "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_三国志_王道天下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
+      "coverKey": "name_愤怒的小鸟_经典归来",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1402,21 +1447,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "12月30日上线",
-      "name": "愤怒的小鸟：经典归来",
-      "badge": "Rovio 原班 × 金山世游",
-      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
-      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_愤怒的小鸟_经典归来",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1516,21 +1546,6 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "11月19日公测",
-      "name": "斗罗大陆：诛邪传说",
-      "badge": "恺英网络 · 贪玩",
-      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
-      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_斗罗大陆_诛邪传说",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1727,6 +1742,23 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月19日公测",
+      "name": "斗罗大陆：诛邪传说",
+      "badge": "恺英网络 · 贪玩",
+      "desc": "恺英网络盛和蓝月工作室研发、贪玩发行的开放世界 MMO，11 月 19 日全平台公测。阅文小说 + 腾讯视频动画双 IP 授权，主打无缝大地图御空飞行与 2v2/7v7/40 人大逃杀全域战斗，是恺英「传奇+X」战略的关键落地项目。",
+      "link": "https://news.qq.com/rain/a/20261119A07M7J00",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_斗罗大陆_诛邪传说",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_斗罗大陆_诛邪传说.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6eba97886c3aa5238eefbff6232475a0.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-11"
     },
     {
       "date": "11月16日公测",
