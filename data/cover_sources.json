@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:53:22.672Z",
+  "updatedAt": "2026-12-14T02:38:49.029Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1938,6 +1938,45 @@
       "rel": "3050f79a79d0f7dc1958ae3ea0df9a78bda6ddda/capsule_231x87_schinese.jpg",
       "name": "Professor Layton and the New World of Steam",
       "resolvedAt": "2026-12-11T02:53:17.509Z"
+    },
+    "steam:2694490:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_231x87.jpg"
+      ],
+      "hash": "1045360d7ccbcaf236ca2e662786ec537f4b965f",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_231x87.jpg",
+      "name": "Path of Exile 2",
+      "resolvedAt": "2026-12-14T02:38:40.187Z"
+    },
+    "steam:1476970:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1476970/6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1476970/6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a/capsule_231x87.jpg"
+      ],
+      "hash": "6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "6c5ebda02c5a3ee53ed0ce584e9b4db2a8f3909a/capsule_231x87.jpg",
+      "name": "Legends of Idleon MMO",
+      "resolvedAt": "2026-12-14T02:38:43.236Z"
+    },
+    "steam:1030300:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg"
+      ],
+      "hash": "9f502d9a3ac6a5dbf39675285bd6c661c55fb456",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg",
+      "name": "Hollow Knight: Silksong",
+      "resolvedAt": "2026-12-14T02:38:48.124Z"
     }
   },
   "taptap": {
@@ -2204,6 +2243,14 @@
       "score": 0.96,
       "source": "taptap-search",
       "resolvedAt": "2026-12-08T02:49:54.277Z"
+    },
+    "黄昏血族theduskbloods": {
+      "url": "https://img-tc.tapimg.com/market/images/cc1f5b06880cf06bc2dd027090d90504.png/_tap_banner.jpg",
+      "appid": 13471,
+      "matchedName": "血族",
+      "score": 0.824,
+      "source": "taptap-search",
+      "resolvedAt": "2026-12-14T02:38:34.720Z"
     }
   },
   "failures": {}
