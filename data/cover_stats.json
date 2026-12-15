@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T02:38:49.069Z",
-  "metaDate": "2026-12-14",
+  "generatedAt": "2026-12-15T02:45:29.204Z",
+  "metaDate": "2026-12-15",
   "totals": {
     "denominator": 63,
     "covered": 63,
@@ -49,9 +49,9 @@
     }
   },
   "failureReasons": {
-    "cdn_cache_hit": 47,
+    "cdn_cache_hit": 48,
     "taptap-search": 2,
-    "steam-hash": 12,
+    "steam-hash": 11,
     "steam-legacy-path": 2
   }
 }
