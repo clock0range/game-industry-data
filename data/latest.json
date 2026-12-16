@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-16",
-    "lastUpdated": "2026-12-16T10:32:00+08:00",
+    "lastUpdated": "2026-12-16 10:36:44+08:00",
     "footerDate": "数据截至2026年12月16日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,24 @@
     ],
     "highlights": [
       {
-        "title": "乐元素《白银之城》全球公测下载破千万，UE5 二次元大世界开局",
-        "titleLink": "https://news.qq.com/rain/a/20261214A0G4WH00",
+        "title": "《白银之城》PC 收入占比超七成，日韩 PS 商店畅销榜冲进前二",
+        "titleLink": "https://news.qq.com/rain/a/20261215A0DILI00",
         "color": "blue",
-        "source": "腾讯新闻",
-        "sourceLink": "https://news.qq.com/rain/a/20261214A0G4WH00",
-        "body": "12月14日，乐元素基于虚幻引擎5打造的二次元大世界动作 RPG <strong>《白银之城》</strong>正式开启全球公测，同步登陆 PC、PS5、安卓与 iOS、同服数据互通，当晚官方宣布全球累计下载量突破 <strong>1100 万</strong>。该作以维多利亚英伦美学为基底，走「重案追踪 + 奇案调查」双主线推理，是这家《开心消消乐》厂商跳出休闲赛道的高规格尝试。",
+        "source": "腾讯新闻 · 游戏那点事",
+        "sourceLink": "https://news.qq.com/rain/a/20261215A0DILI00",
+        "body": "12月15日，乐元素向媒体透露，公测第二天的 UE5 二次元大世界动作 RPG <strong>《白银之城》全球 PC 端收入占比超过 70%</strong>。该作 12月14日全球同步上线，首日下载破 1100 万；截至 15 日一度冲上<strong>韩国 iOS 畅销榜第 2、中国台湾第 3、日本第 4</strong>，并在 PS Store 全球 69 个地区中 55 个上榜、23 个进入前十。多端同步自研自发的高规格开局，成为年末二游赛道少见的跨端案例。",
         "isNew": true,
-        "newUntil": "2026-12-21"
+        "newUntil": "2026-12-23"
+      },
+      {
+        "title": "「AI 漫剧 + 小游戏」成新爆点，小游戏竞争从玩法转向表达",
+        "titleLink": "https://news.qq.com/rain/a/20261215A08OKR00",
+        "color": "yellow",
+        "source": "腾讯新闻 · DataEye",
+        "sourceLink": "https://news.qq.com/rain/a/20261215A08OKR00",
+        "body": "DataEye 研究院 12月15日分析指出，修仙文字 RPG《我要去修行》由《极品芝麻官》团队厦门泡游推出，靠「AI 漫剧小剧场 + 修仙放置」组合快速起量。报告认为小游戏正从「玩法竞争」切换到<strong>「表达竞争」</strong>，优质内容建立口碑、吸量素材放大优势，「AI 漫剧 + 游戏」与「小游戏作为 IP 孵化器」成为值得持续观察的两股趋势。",
+        "isNew": true,
+        "newUntil": "2026-12-23"
       },
       {
         "title": "心动股价单日涨 17%，AI 制作游戏成板块新叙事",
@@ -201,16 +211,6 @@
         "body": "12月14日心动公司（02400.HK）收涨 <strong>17.18%</strong>，报 45.16 港元，市场将其与 AI 游戏制作能力进展关联——CEO 黄一孟称「留给手搓游戏的时间不多了」。TapTap 披露 2026 上半年新发行可玩游戏 5002 款，其中逾 4000 款借助 AI 制作、同比增长 <strong>843.8%</strong>，AI 正快速改变小游戏内容供给，成为游戏板块新的估值叙事。",
         "isNew": true,
         "newUntil": "2026-12-22"
-      },
-      {
-        "title": "《流放之路2》1.0 正式版上线并转为免费",
-        "titleLink": "https://news.17173.com/content/12082026/092849843.shtml",
-        "color": "blue",
-        "source": "17173",
-        "sourceLink": "https://news.17173.com/content/12082026/092849843.shtml",
-        "body": "Grinding Gear Games 的<strong>《流放之路2》已于 12 月 11 日推出 1.0 正式版</strong>，同步转为免费游玩，登陆 PC、Mac、Epic、Xbox Series 与 PS5。1.0 补完战役并新增两章剧情、两个职业，本周空降 Steam 在线榜第三、登顶全球热销榜，是老游戏长线运营转向全面免费的代表案例。",
-        "isNew": true,
-        "newUntil": "2026-12-15"
       },
       {
         "title": "网易《无限大》全球预约破 3000 万，明年 1/15 公测",
@@ -749,7 +749,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/4080220",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4080220_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4080220_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4080220_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4080220_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 11,
@@ -1072,7 +1078,13 @@
           "nameZh": "",
           "current": 56076,
           "peak24h": 190236,
-          "link": "https://store.steampowered.com/app/1172470/"
+          "link": "https://store.steampowered.com/app/1172470/",
+          "coverStatus": "verified",
+          "coverKey": "1172470_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 15,
@@ -1302,21 +1314,6 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
-      "date": "12月14日公测",
-      "name": "白银之城",
-      "badge": "乐元素",
-      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
-      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_白银之城",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
@@ -1332,20 +1329,19 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月11日上线",
-      "name": "流放之路2",
-      "badge": "1.0免费上线",
-      "desc": "Grinding Gear Games 开发的动作 RPG，12月11日推出1.0正式版并转为免费，新增两章剧情与两个职业，登陆PC、Mac、Epic、Xbox Series及PS5。",
-      "link": "https://store.steampowered.com/app/2694490",
+      "date": "12月14日公测",
+      "name": "白银之城",
+      "badge": "乐元素",
+      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
+      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
       "image": "",
-      "isNew": true,
-      "newUntil": "2026-12-15",
+      "isNew": false,
       "coverStatus": "verified",
-      "coverKey": "name_流放之路2",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
+      "coverKey": "name_白银之城",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "12月24日公测",
@@ -1361,6 +1357,21 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_三国志_王道天下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/8c0cb2fedcb16af9639dcc7265cf2c9f.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月11日上线",
+      "name": "流放之路2",
+      "badge": "1.0免费上线",
+      "desc": "Grinding Gear Games 开发的动作 RPG，12月11日推出1.0正式版并转为免费，新增两章剧情与两个职业，登陆PC、Mac、Epic、Xbox Series及PS5。",
+      "link": "https://store.steampowered.com/app/2694490",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_流放之路2",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
+      "coverReason": "taptap-search"
     },
     {
       "date": "12月9日公测",
@@ -1422,21 +1433,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月30日进阶解锁",
-      "name": "战锤40K：战争黎明4",
-      "badge": "RTS 正统续作",
-      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
-      "link": "https://store.steampowered.com/app/2272360/",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_战锤40K_战争黎明4",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "name": "无限大",
       "link": "https://news.qq.com/rain/a/20261008A047QG00",
       "badge": "网易",
@@ -1461,6 +1457,21 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月30日进阶解锁",
+      "name": "战锤40K：战争黎明4",
+      "badge": "RTS 正统续作",
+      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
+      "link": "https://store.steampowered.com/app/2272360/",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_战锤40K_战争黎明4",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1503,36 +1514,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_蓝色星原_旅谣.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5ee6618c78df1b0c7ce97f4c1da4e05b.png/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "11月24日上线",
-      "name": "饥困荒野",
-      "badge": "腾讯 · Klei 授权",
-      "desc": "腾讯游戏发行、获 Klei 正版授权的沙盒生存手游，11 月 24 日上线。以经典 PC 游戏《饥荒：联机版》为基础开发，保留昼夜循环、饥饿与理智机制，支持多人联机共同采集、建造与对抗怪物。",
-      "link": "https://www.gameres.com/901203664.html",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_饥困荒野",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/9e2c5bd7f1d3bf5cdcc9f1ee64484bee.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "11月24日上线",
-      "name": "幻梦无年",
-      "badge": "嘉谊互娱 · 无尽噩梦 IP",
-      "desc": "《无尽噩梦》系列第七作，从恐怖解谜转向国风硬核动作 RPG。玩家扮演「捕梦使」在唐宋幻梦世界拔刀迎敌，战斗以《只狼》式势场对峙、破势一击为核心，移除连招与体力条。11 月 24 日上线，全网预约超 50 万。",
-      "link": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7856b05b52b69952",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_幻梦无年",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/85a2ac98d2a6874f32adc37d1cb9285d.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1743,6 +1724,40 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月24日上线",
+      "name": "饥困荒野",
+      "badge": "腾讯 · Klei 授权",
+      "desc": "腾讯游戏发行、获 Klei 正版授权的沙盒生存手游，11 月 24 日上线。以经典 PC 游戏《饥荒：联机版》为基础开发，保留昼夜循环、饥饿与理智机制，支持多人联机共同采集、建造与对抗怪物。",
+      "link": "https://www.gameres.com/901203664.html",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_饥困荒野",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_饥困荒野.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/9e2c5bd7f1d3bf5cdcc9f1ee64484bee.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-16"
+    },
+    {
+      "date": "11月24日上线",
+      "name": "幻梦无年",
+      "badge": "嘉谊互娱 · 无尽噩梦 IP",
+      "desc": "《无尽噩梦》系列第七作，从恐怖解谜转向国风硬核动作 RPG。玩家扮演「捕梦使」在唐宋幻梦世界拔刀迎敌，战斗以《只狼》式势场对峙、破势一击为核心，移除连招与体力条。11 月 24 日上线，全网预约超 50 万。",
+      "link": "https://so.html5.qq.com/page/real/search_news?docid=70000021_7856b05b52b69952",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_幻梦无年",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_幻梦无年.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/85a2ac98d2a6874f32adc37d1cb9285d.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-16"
     },
     {
       "date": "11月19日公测",
