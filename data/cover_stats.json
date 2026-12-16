@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-15T02:45:29.204Z",
-  "metaDate": "2026-12-15",
+  "generatedAt": "2026-12-16T02:37:02.773Z",
+  "metaDate": "2026-12-16",
   "totals": {
-    "denominator": 63,
-    "covered": 63,
+    "denominator": 61,
+    "covered": 61,
     "coverage": 100
   },
   "byModule": {
     "newGames": {
-      "n": 23,
-      "verified": 23,
+      "n": 21,
+      "verified": 21,
       "pending": 0,
       "missing": 0,
       "unavailable": 0,
       "other": 0
     },
     "newGames(归档)": {
-      "n": 43,
+      "n": 45,
       "verified": 0,
       "pending": 0,
       "missing": 0,
@@ -49,7 +49,7 @@
     }
   },
   "failureReasons": {
-    "cdn_cache_hit": 48,
+    "cdn_cache_hit": 46,
     "taptap-search": 2,
     "steam-hash": 11,
     "steam-legacy-path": 2
