@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:37:02.735Z",
+  "updatedAt": "2026-12-17T02:47:07.498Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -1990,6 +1990,19 @@
       "rel": "dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg",
       "name": "ARK: Survival Ascended",
       "resolvedAt": "2026-12-15T02:45:24.411Z"
+    },
+    "steam:5246700:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg"
+      ],
+      "hash": "f458f42ddd411d9afcea778648d79fbbeff4a6b2",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
+      "name": "Defilade",
+      "resolvedAt": "2026-12-17T02:46:58.374Z"
     }
   },
   "taptap": {
