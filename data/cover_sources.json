@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:47:07.498Z",
+  "updatedAt": "2026-12-18T02:51:53.771Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -2003,6 +2003,19 @@
       "rel": "f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
       "name": "Defilade",
       "resolvedAt": "2026-12-17T02:46:58.374Z"
+    },
+    "steam:1245620:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_231x87.jpg"
+      ],
+      "hash": "",
+      "hashed": false,
+      "kind": "capsule",
+      "rel": "capsule_231x87.jpg",
+      "name": "ELDEN RING",
+      "resolvedAt": "2026-12-18T02:51:46.058Z"
     }
   },
   "taptap": {
