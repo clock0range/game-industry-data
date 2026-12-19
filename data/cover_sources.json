@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:51:53.771Z",
+  "updatedAt": "2026-12-19T02:44:16.797Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -2016,6 +2016,32 @@
       "rel": "capsule_231x87.jpg",
       "name": "ELDEN RING",
       "resolvedAt": "2026-12-18T02:51:46.058Z"
+    },
+    "steam:413150:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/413150/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_231x87.jpg"
+      ],
+      "hash": "",
+      "hashed": false,
+      "kind": "capsule",
+      "rel": "capsule_231x87.jpg",
+      "name": "Stardew Valley",
+      "resolvedAt": "2026-12-19T02:44:10.616Z"
+    },
+    "steam:2358720:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "801e841a7975fc29967e30cf799084f4b2987b77",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg",
+      "name": "Black Myth: Wukong",
+      "resolvedAt": "2026-12-19T02:44:12.425Z"
     }
   },
   "taptap": {
