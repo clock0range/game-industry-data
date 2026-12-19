@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-19",
-    "lastUpdated": "2026-12-19T10:41:00+08:00",
+    "lastUpdated": "2026-12-19 10:43:53+08:00",
     "footerDate": "数据截至2026年12月19日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "《白银之城》PC 收入占比超七成，日韩 PS 商店畅销榜冲进前二",
-        "titleLink": "https://news.qq.com/rain/a/20261215A0DILI00",
-        "color": "blue",
-        "source": "腾讯新闻 · 游戏那点事",
-        "sourceLink": "https://news.qq.com/rain/a/20261215A0DILI00",
-        "body": "12月15日，乐元素向媒体透露，公测第二天的 UE5 二次元大世界动作 RPG <strong>《白银之城》全球 PC 端收入占比超过 70%</strong>。该作 12月14日全球同步上线，首日下载破 1100 万；截至 15 日一度冲上<strong>韩国 iOS 畅销榜第 2、中国台湾第 3、日本第 4</strong>，并在 PS Store 全球 69 个地区中 55 个上榜、23 个进入前十。多端同步自研自发的高规格开局，成为年末二游赛道少见的跨端案例。",
+        "title": "《恋与深空》实习生泄密被追责，叠纸两起侵权案获赔 50 万",
+        "titleLink": "https://news.qq.com/rain/a/20261218A096V500",
+        "color": "purple",
+        "source": "腾讯新闻 · 南都",
+        "sourceLink": "https://news.qq.com/rain/a/20261218A096V500",
+        "body": "12 月 17 日晚，<strong>《恋与深空》</strong>官方通报已定位泄密源头——一名实习生将未公开卡面图与上线排期私发微信群导致外泄，公司保留追究一切法律责任的权利。同日叠纸法务披露两起<strong>不正当竞争案获赔合计 50 万元</strong>：成都印象城擅用《恋与制作人》《恋与深空》角色办展售票判赔 30 万，上海某公司擅用角色名称、台词售卖洗护产品赔偿 20 万。",
         "isNew": true,
-        "newUntil": "2026-12-23"
+        "newUntil": "2026-12-26"
       },
       {
         "title": "「AI 漫剧 + 小游戏」成新爆点，小游戏竞争从玩法转向表达",
@@ -750,7 +750,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1174180",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1174180_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 11,
@@ -784,7 +790,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/413150",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/413150_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "413150_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/413150_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/413150_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_231x87.jpg",
+        "coverReason": "steam-legacy-path"
       },
       {
         "rank": 13,
@@ -818,7 +830,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2406770",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2406770_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 15,
@@ -832,7 +850,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2358720",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2358720_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2358720_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2358720_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2358720_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 16,
@@ -846,7 +870,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1426210",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1426210_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1426210_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1426210_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1426210_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       }
     ],
     "insight": "本周（12/14–12/20）Steam 在线榜头部再度轮换：<strong>CS2 以 48.6 万同时在线反超 Dota 2（41.8 万）重回榜首</strong>，两者差距约 7 万；最大变量是《流放之路2》1.0 转免费后<strong>空降在线榜第三（40.6 万）并登顶全球热销榜</strong>，验证「内容补完 + 免费化」的爆发力。免费新品《ROB RUN》稳在 23.6 万（在线榜 #4），但 49% 好评率（18.2 万条评测）口碑仍未修复；《键盘猫》以 18.9 万守在 #5，休闲模拟品类持续占据头部。独游口碑整体稳固：EA 上线六周的《Melvor Idle 2》以 <strong>94% 特别好评</strong>守 2.1 万在线，《影之刃零》95% 好评如潮（27 万条评测）、《深空当铺：可能是偷的》90% 特别好评（6 万条评测）、《雾锁王国》86%（12.3 万条评测）、《足球经理27》82% 长线稳定。冬促折扣驱动依旧显著：《Dead by Daylight》《EA SPORTS FC 27》-60%、《Dirt Town》-20% 留在热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化爆发 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
@@ -1446,20 +1476,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月27日首测",
-      "name": "群星漫卡",
-      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
-      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
-      "link": "https://www.taptap.cn/moment/872994977985069772",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_群星漫卡",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "2027年3月18日发售",
       "name": "黄昏血族（The Duskbloods）",
       "badge": "FromSoftware",
@@ -1667,6 +1683,22 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月27日首测",
+      "name": "群星漫卡",
+      "badge": "阅文 × 蹊迹游戏 · 多IP电子卡牌",
+      "desc": "阅文集团与蹊迹游戏联合开发的多 IP 电子集换式卡牌手游，首发收录斗罗大陆、狐妖小红娘、吞噬星空三大头部国漫 IP，支持拆卡收藏与自由组建卡组对战，11 月 27 日开启「先拆一包」不计费删档首测。",
+      "link": "https://www.taptap.cn/moment/872994977985069772",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_群星漫卡",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_群星漫卡.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3f24ccac9b6cd62c7d5c894e6fb82438.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-19"
     },
     {
       "name": "蓝色星原：旅谣",
