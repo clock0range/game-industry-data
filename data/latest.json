@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-19",
-    "lastUpdated": "2026-12-19 10:43:53+08:00",
-    "footerDate": "数据截至2026年12月19日",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20T10:46:00+08:00",
+    "footerDate": "数据截至2026年12月20日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
   "kpi": [
@@ -47,42 +47,33 @@
     "ranking": [
       {
         "rank": 1,
-        "name": "原神",
-        "publisher": "米哈游",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/7c/9b/507c9b46-ac86-b078-ac1c-13f6ed66f01a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-        "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E5%8E%9F%E7%A5%9E",
-        "change": "/"
-      },
-      {
-        "rank": 2,
         "name": "王者荣耀",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d8/d4/a5d8d4ce-fc8d-bb69-4e8c-e5d9567d4591/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80",
-        "change": "/"
-      },
-      {
-        "rank": 3,
-        "name": "梦幻西游",
-        "publisher": "网易移动游戏",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/29/8c/17298c96-8e9b-0151-bf9e-216efd0082bc/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-        "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8",
-        "change": "/"
-      },
-      {
-        "rank": 4,
-        "name": "异人之下",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
         "trend": "up",
-        "link": "https://www.taptap.cn/search/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B",
+        "link": "https://www.taptap.cn/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80",
         "change": "▲1"
       },
       {
-        "rank": 5,
+        "rank": 2,
+        "name": "原神",
+        "publisher": "米哈游",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/7c/9b/507c9b46-ac86-b078-ac1c-13f6ed66f01a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E5%8E%9F%E7%A5%9E",
+        "change": "▼1"
+      },
+      {
+        "rank": 3,
+        "name": "和平精英",
+        "publisher": "腾讯",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
+        "trend": "up",
+        "link": "https://www.taptap.cn/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1",
+        "change": "▲3"
+      },
+      {
+        "rank": 4,
         "name": "三角洲行动",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
@@ -91,25 +82,25 @@
         "change": "▲1"
       },
       {
+        "rank": 5,
+        "name": "光·遇",
+        "publisher": "网易移动游戏",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/7a/4e/fc7a4e01-acfe-cbd0-9ade-439f1f82b261/AppIcon_Netease-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+        "trend": "up",
+        "link": "https://www.taptap.cn/search/%E5%85%89%C2%B7%E9%81%87",
+        "change": "▲7"
+      },
+      {
         "rank": 6,
-        "name": "和平精英",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
+        "name": "梦幻西游",
+        "publisher": "网易移动游戏",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/29/8c/17298c96-8e9b-0151-bf9e-216efd0082bc/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
         "trend": "down",
-        "link": "https://www.taptap.cn/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1",
-        "change": "▼2"
+        "link": "https://www.taptap.cn/search/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8",
+        "change": "▼3"
       },
       {
         "rank": 7,
-        "name": "火影忍者",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "up",
-        "link": "https://www.taptap.cn/search/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
-        "change": "▲4"
-      },
-      {
-        "rank": 8,
         "name": "开心消消乐",
         "publisher": "乐元素",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -118,67 +109,76 @@
         "change": "▲1"
       },
       {
+        "rank": 8,
+        "name": "异人之下",
+        "publisher": "腾讯",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B",
+        "change": "▼4"
+      },
+      {
         "rank": 9,
-        "name": "无尽冬日",
-        "publisher": "Shanghai Qin...",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/ca/37/c8ca378e-b14b-c94b-c923-c1209a47168c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "name": "无畏契约：源能行动",
+        "publisher": "腾讯",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
         "trend": "up",
-        "link": "https://www.taptap.cn/search/%E6%97%A0%E5%B0%BD%E5%86%AC%E6%97%A5",
+        "link": "https://www.taptap.cn/search/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%EF%BC%9A%E6%BA%90%E8%83%BD%E8%A1%8C%E5%8A%A8",
         "change": "▲1"
       },
       {
         "rank": 10,
-        "name": "无畏契约：源能行动",
+        "name": "火影忍者",
         "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
         "trend": "down",
-        "link": "https://www.taptap.cn/search/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%EF%BC%9A%E6%BA%90%E8%83%BD%E8%A1%8C%E5%8A%A8",
-        "change": "▼2"
+        "link": "https://www.taptap.cn/search/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+        "change": "▼3"
       },
       {
         "rank": 11,
         "name": "捕鱼大作战-街机打鱼游戏王者",
         "publisher": "Tuyoo Online...",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/af/06/06af0605-bba9-f1a5-3e6d-88919fbf6d5d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-        "trend": "up",
+        "trend": "flat",
         "link": "https://www.taptap.cn/search/%E6%8D%95%E9%B1%BC%E5%A4%A7%E4%BD%9C%E6%88%98-%E8%A1%97%E6%9C%BA%E6%89%93%E9%B1%BC%E6%B8%B8%E6%88%8F%E7%8E%8B%E8%80%85",
-        "change": "▲2"
+        "change": "/"
       },
       {
         "rank": 12,
-        "name": "光·遇",
-        "publisher": "网易移动游戏",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/7a/4e/fc7a4e01-acfe-cbd0-9ade-439f1f82b261/AppIcon_Netease-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
-        "trend": "new",
-        "link": "https://www.taptap.cn/search/%E5%85%89%C2%B7%E9%81%87",
-        "change": "新"
+        "name": "无尽冬日",
+        "publisher": "Shanghai Qin...",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/ca/37/c8ca378e-b14b-c94b-c923-c1209a47168c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E6%97%A0%E5%B0%BD%E5%86%AC%E6%97%A5",
+        "change": "▼3"
       },
       {
         "rank": 13,
-        "name": "金铲铲之战",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "down",
-        "link": "https://www.taptap.cn/search/%E9%87%91%E9%93%B2%E9%93%B2%E4%B9%8B%E6%88%98",
-        "change": "▼6"
-      },
-      {
-        "rank": 14,
         "name": "向僵尸开炮-尸潮来袭",
         "publisher": "Hainan Sheng...",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/7c/a9/677ca9e9-bab5-5931-5c61-1262e918e33a/AppIcon-1x_U007epad-0-11-0-85-220-0.png/100x100bb.png",
-        "trend": "new",
+        "trend": "up",
         "link": "https://www.taptap.cn/search/%E5%90%91%E5%83%B5%E5%B0%B8%E5%BC%80%E7%82%AE-%E5%B0%B8%E6%BD%AE%E6%9D%A5%E8%A2%AD",
+        "change": "▲1"
+      },
+      {
+        "rank": 14,
+        "name": "蛋仔派对",
+        "publisher": "网易移动游戏",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3d/76/a43d7646-d82b-d5b5-da6e-817a27da0ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "new",
+        "link": "https://www.taptap.cn/search/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9",
         "change": "新"
       },
       {
         "rank": 15,
-        "name": "穿越火线-枪战王者",
+        "name": "FC足球世界-Next",
         "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF-%E6%9E%AA%E6%88%98%E7%8E%8B%E8%80%85",
-        "change": "/"
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/33/b9/0433b9ad-9dd1-3b42-9215-b8a9f27af536/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "new",
+        "link": "https://www.taptap.cn/search/FC%E8%B6%B3%E7%90%83%E4%B8%96%E7%95%8C-Next",
+        "change": "新"
       }
     ],
     "highlights": [
@@ -258,57 +258,39 @@
         "name": "王者荣耀",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d8/d4/a5d8d4ce-fc8d-bb69-4e8c-e5d9567d4591/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "up",
+        "trend": "flat",
         "link": "https://www.taptap.cn/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80",
-        "change": "▲1"
+        "change": "/"
       },
       {
         "rank": 4,
         "name": "和平精英",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
-        "trend": "up",
+        "trend": "flat",
         "link": "https://www.taptap.cn/search/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1",
-        "change": "▲1"
+        "change": "/"
       },
       {
         "rank": 5,
         "name": "三角洲行动",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-        "trend": "up",
-        "link": "https://www.taptap.cn/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8",
-        "change": "▲4"
-      },
-      {
-        "rank": 6,
-        "name": "开心消消乐",
-        "publisher": "乐元素",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-        "trend": "up",
-        "link": "https://www.taptap.cn/search/%E5%BC%80%E5%BF%83%E6%B6%88%E6%B6%88%E4%B9%90",
-        "change": "▲1"
-      },
-      {
-        "rank": 7,
-        "name": "奇迹：新纪元",
-        "publisher": "Guangzhou Zh...",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-        "trend": "down",
-        "link": "https://www.taptap.cn/search/%E5%A5%87%E8%BF%B9%EF%BC%9A%E6%96%B0%E7%BA%AA%E5%85%83",
-        "change": "▼1"
-      },
-      {
-        "rank": 8,
-        "name": "超级整理师 - 找一找隐藏的物品",
-        "publisher": "AkerSun Tech...",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/66/e0/b566e00e-51fb-b9cb-6543-0243212d6c2f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
         "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E8%B6%85%E7%BA%A7%E6%95%B4%E7%90%86%E5%B8%88%20-%20%E6%89%BE%E4%B8%80%E6%89%BE%E9%9A%90%E8%97%8F%E7%9A%84%E7%89%A9%E5%93%81",
+        "link": "https://www.taptap.cn/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8",
         "change": "/"
       },
       {
-        "rank": 9,
+        "rank": 6,
+        "name": "蛋仔派对",
+        "publisher": "网易移动游戏",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3d/76/a43d7646-d82b-d5b5-da6e-817a27da0ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "up",
+        "link": "https://www.taptap.cn/search/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9",
+        "change": "▲4"
+      },
+      {
+        "rank": 7,
         "name": "无畏契约：源能行动",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
@@ -317,58 +299,76 @@
         "change": "▲2"
       },
       {
+        "rank": 8,
+        "name": "开心消消乐",
+        "publisher": "乐元素",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E5%BC%80%E5%BF%83%E6%B6%88%E6%B6%88%E4%B9%90",
+        "change": "▼2"
+      },
+      {
+        "rank": 9,
+        "name": "奇迹：新纪元",
+        "publisher": "Guangzhou Zh...",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E5%A5%87%E8%BF%B9%EF%BC%9A%E6%96%B0%E7%BA%AA%E5%85%83",
+        "change": "▼2"
+      },
+      {
         "rank": 10,
-        "name": "蛋仔派对",
-        "publisher": "网易移动游戏",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3d/76/a43d7646-d82b-d5b5-da6e-817a27da0ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "up",
-        "link": "https://www.taptap.cn/search/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9",
-        "change": "▲2"
+        "name": "超级整理师 - 找一找隐藏的物品",
+        "publisher": "AkerSun Tech...",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/66/e0/b566e00e-51fb-b9cb-6543-0243212d6c2f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "trend": "down",
+        "link": "https://www.taptap.cn/search/%E8%B6%85%E7%BA%A7%E6%95%B4%E7%90%86%E5%B8%88%20-%20%E6%89%BE%E4%B8%80%E6%89%BE%E9%9A%90%E8%97%8F%E7%9A%84%E7%89%A9%E5%93%81",
+        "change": "▼2"
       },
       {
         "rank": 11,
-        "name": "我在古代有座城",
-        "publisher": "安徽盈趣网络科技有限公司",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/3e/c2/da3ec2d6-7920-f683-a56d-9160cb6badc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-        "trend": "down",
-        "link": "https://www.taptap.cn/search/%E6%88%91%E5%9C%A8%E5%8F%A4%E4%BB%A3%E6%9C%89%E5%BA%A7%E5%9F%8E",
-        "change": "▼8"
+        "name": "我的世界：移动版",
+        "publisher": "网易移动游戏(MC)",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/8b/af/238baf75-41a9-cfac-fa16-701db7f7fba2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+        "trend": "new",
+        "link": "https://www.taptap.cn/search/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C%EF%BC%9A%E7%A7%BB%E5%8A%A8%E7%89%88",
+        "change": "新"
       },
       {
         "rank": 12,
-        "name": "金铲铲之战",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+        "name": "白银之城",
+        "publisher": "乐元素游戏",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
         "trend": "up",
-        "link": "https://www.taptap.cn/search/%E9%87%91%E9%93%B2%E9%93%B2%E4%B9%8B%E6%88%98",
+        "link": "https://www.taptap.cn/search/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E",
         "change": "▲1"
       },
       {
         "rank": 13,
-        "name": "白银之城",
-        "publisher": "乐元素游戏",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/50/2d/82502dad-2243-65cb-c7de-3e82806f658c/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+        "name": "金铲铲之战",
+        "publisher": "腾讯",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
         "trend": "down",
-        "link": "https://www.taptap.cn/search/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E",
-        "change": "▼3"
+        "link": "https://www.taptap.cn/search/%E9%87%91%E9%93%B2%E9%93%B2%E4%B9%8B%E6%88%98",
+        "change": "▼1"
       },
       {
         "rank": 14,
         "name": "火影忍者",
         "publisher": "腾讯",
         "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "new",
+        "trend": "flat",
         "link": "https://www.taptap.cn/search/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
-        "change": "新"
+        "change": "/"
       },
       {
         "rank": 15,
-        "name": "腾讯欢乐斗地主",
-        "publisher": "腾讯",
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/46/6f/8e466f37-4120-88af-7c0c-132f30ee8a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-        "trend": "flat",
-        "link": "https://www.taptap.cn/search/%E8%85%BE%E8%AE%AF%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB",
-        "change": "/"
+        "name": "迷你世界",
+        "publisher": "Miniwan Tech",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/0d/60/a00d60d5-01ab-4bc7-8602-5f6947ce40fa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+        "trend": "new",
+        "link": "https://www.taptap.cn/search/%E8%BF%B7%E4%BD%A0%E4%B8%96%E7%95%8C",
+        "change": "新"
       }
     ]
   },
@@ -881,8 +881,8 @@
     ],
     "insight": "本周（12/14–12/20）Steam 在线榜头部再度轮换：<strong>CS2 以 48.6 万同时在线反超 Dota 2（41.8 万）重回榜首</strong>，两者差距约 7 万；最大变量是《流放之路2》1.0 转免费后<strong>空降在线榜第三（40.6 万）并登顶全球热销榜</strong>，验证「内容补完 + 免费化」的爆发力。免费新品《ROB RUN》稳在 23.6 万（在线榜 #4），但 49% 好评率（18.2 万条评测）口碑仍未修复；《键盘猫》以 18.9 万守在 #5，休闲模拟品类持续占据头部。独游口碑整体稳固：EA 上线六周的《Melvor Idle 2》以 <strong>94% 特别好评</strong>守 2.1 万在线，《影之刃零》95% 好评如潮（27 万条评测）、《深空当铺：可能是偷的》90% 特别好评（6 万条评测）、《雾锁王国》86%（12.3 万条评测）、《足球经理27》82% 长线稳定。冬促折扣驱动依旧显著：《Dead by Daylight》《EA SPORTS FC 27》-60%、《Dirt Town》-20% 留在热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化爆发 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
     "mostPlayed": {
-      "asOf": "2026-12-19",
-      "updatedAt": "10:42",
+      "asOf": "2026-12-20",
+      "updatedAt": "10:46",
       "source": "SteamDB",
       "items": [
         {
@@ -890,8 +890,8 @@
           "appid": 730,
           "name": "Counter-Strike 2",
           "nameZh": "反恐精英 2",
-          "current": 578130,
-          "peak24h": 1263672,
+          "current": 543679,
+          "peak24h": 1320202,
           "link": "https://store.steampowered.com/app/730/",
           "coverStatus": "verified",
           "coverKey": "730_icon",
@@ -901,25 +901,11 @@
         },
         {
           "rank": 2,
-          "appid": 2694490,
-          "name": "Path of Exile 2",
-          "nameZh": "",
-          "current": 404620,
-          "peak24h": 529770,
-          "link": "https://store.steampowered.com/app/2694490/",
-          "coverStatus": "verified",
-          "coverKey": "2694490_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2694490_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2694490_icon.jpg",
-          "coverReason": "cdn_cache_hit"
-        },
-        {
-          "rank": 3,
           "appid": 570,
           "name": "Dota 2",
           "nameZh": "刀塔 2",
-          "current": 365457,
-          "peak24h": 808060,
+          "current": 392297,
+          "peak24h": 867155,
           "link": "https://store.steampowered.com/app/570/",
           "coverStatus": "verified",
           "coverKey": "570_icon",
@@ -928,12 +914,26 @@
           "coverReason": "cdn_cache_hit"
         },
         {
+          "rank": 3,
+          "appid": 2694490,
+          "name": "Path of Exile 2",
+          "nameZh": "",
+          "current": 383785,
+          "peak24h": 571484,
+          "link": "https://store.steampowered.com/app/2694490/",
+          "coverStatus": "verified",
+          "coverKey": "2694490_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2694490_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2694490_icon.jpg",
+          "coverReason": "cdn_cache_hit"
+        },
+        {
           "rank": 4,
           "appid": 4262460,
           "name": "ROB RUN",
           "nameZh": "ROB RUN",
-          "current": 287421,
-          "peak24h": 391228,
+          "current": 239601,
+          "peak24h": 410341,
           "link": "https://store.steampowered.com/app/4262460/",
           "coverStatus": "verified",
           "coverKey": "4262460_icon",
@@ -946,8 +946,8 @@
           "appid": 3419430,
           "name": "Bongo Cat",
           "nameZh": "键盘猫",
-          "current": 179553,
-          "peak24h": 207749,
+          "current": 183374,
+          "peak24h": 212916,
           "link": "https://store.steampowered.com/app/3419430/",
           "coverStatus": "verified",
           "coverKey": "3419430_icon",
@@ -961,8 +961,8 @@
           "appid": 1422450,
           "name": "Deadlock",
           "nameZh": "死锁",
-          "current": 167918,
-          "peak24h": 191572,
+          "current": 166131,
+          "peak24h": 201369,
           "link": "https://store.steampowered.com/app/1422450/",
           "coverStatus": "verified",
           "coverKey": "1422450_icon",
@@ -973,11 +973,25 @@
         },
         {
           "rank": 7,
+          "appid": 578080,
+          "name": "PUBG: BATTLEGROUNDS",
+          "nameZh": "",
+          "current": 161873,
+          "peak24h": 842443,
+          "link": "https://store.steampowered.com/app/578080/",
+          "coverStatus": "verified",
+          "coverKey": "578080_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+          "coverReason": "cdn_cache_hit"
+        },
+        {
+          "rank": 8,
           "appid": 440,
           "name": "Team Fortress 2",
           "nameZh": "军团要塞2",
-          "current": 108166,
-          "peak24h": 118037,
+          "current": 99791,
+          "peak24h": 123443,
           "link": "https://store.steampowered.com/app/440/",
           "coverStatus": "verified",
           "coverKey": "440_icon",
@@ -987,68 +1001,12 @@
           "coverReason": "steam-legacy-path"
         },
         {
-          "rank": 8,
-          "appid": 578080,
-          "name": "PUBG: BATTLEGROUNDS",
-          "nameZh": "",
-          "current": 108156,
-          "peak24h": 831914,
-          "link": "https://store.steampowered.com/app/578080/",
-          "coverStatus": "verified",
-          "coverKey": "578080_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
-          "coverReason": "cdn_cache_hit"
-        },
-        {
           "rank": 9,
-          "appid": 252490,
-          "name": "Rust",
-          "nameZh": "",
-          "current": 79128,
-          "peak24h": 128786,
-          "link": "https://store.steampowered.com/app/252490/",
-          "coverStatus": "verified",
-          "coverKey": "252490_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
-          "coverReason": "cdn_cache_hit"
-        },
-        {
-          "rank": 10,
-          "appid": 359550,
-          "name": "Tom Clancy's Rainbow Six Siege",
-          "nameZh": "彩虹六号：围攻",
-          "current": 70928,
-          "peak24h": 81946,
-          "link": "https://store.steampowered.com/app/359550/",
-          "coverStatus": "verified",
-          "coverKey": "359550_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
-          "coverReason": "cdn_cache_hit"
-        },
-        {
-          "rank": 11,
-          "appid": 3393110,
-          "name": "AION 2",
-          "nameZh": "",
-          "current": 69455,
-          "peak24h": 92005,
-          "link": "https://store.steampowered.com/app/3393110/",
-          "coverStatus": "verified",
-          "coverKey": "3393110_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
-          "coverReason": "cdn_cache_hit"
-        },
-        {
-          "rank": 12,
           "appid": 1938090,
           "name": "Call of Duty",
           "nameZh": "使命召唤",
-          "current": 68291,
-          "peak24h": 75920,
+          "current": 76728,
+          "peak24h": 91438,
           "link": "https://store.steampowered.com/app/1938090/",
           "coverStatus": "verified",
           "coverKey": "1938090_icon",
@@ -1058,26 +1016,26 @@
           "coverReason": "steam-hash"
         },
         {
-          "rank": 13,
-          "appid": 2767030,
-          "name": "Marvel Rivals",
-          "nameZh": "漫威争锋",
-          "current": 67490,
-          "peak24h": 70868,
-          "link": "https://store.steampowered.com/app/2767030/",
+          "rank": 10,
+          "appid": 359550,
+          "name": "Tom Clancy's Rainbow Six Siege",
+          "nameZh": "彩虹六号：围攻",
+          "current": 74396,
+          "peak24h": 85605,
+          "link": "https://store.steampowered.com/app/359550/",
           "coverStatus": "verified",
-          "coverKey": "2767030_icon",
-          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
-          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+          "coverKey": "359550_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
           "coverReason": "cdn_cache_hit"
         },
         {
-          "rank": 14,
+          "rank": 11,
           "appid": 230410,
           "name": "Warframe",
           "nameZh": "",
-          "current": 67298,
-          "peak24h": 85207,
+          "current": 72472,
+          "peak24h": 91926,
           "link": "https://store.steampowered.com/app/230410/",
           "coverStatus": "verified",
           "coverKey": "230410_icon",
@@ -1086,12 +1044,40 @@
           "coverReason": "cdn_cache_hit"
         },
         {
-          "rank": 15,
+          "rank": 12,
+          "appid": 2767030,
+          "name": "Marvel Rivals",
+          "nameZh": "漫威争锋",
+          "current": 71980,
+          "peak24h": 74516,
+          "link": "https://store.steampowered.com/app/2767030/",
+          "coverStatus": "verified",
+          "coverKey": "2767030_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+          "coverReason": "cdn_cache_hit"
+        },
+        {
+          "rank": 13,
+          "appid": 252490,
+          "name": "Rust",
+          "nameZh": "",
+          "current": 70845,
+          "peak24h": 135967,
+          "link": "https://store.steampowered.com/app/252490/",
+          "coverStatus": "verified",
+          "coverKey": "252490_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/252490_icon.jpg",
+          "coverReason": "cdn_cache_hit"
+        },
+        {
+          "rank": 14,
           "appid": 431960,
           "name": "Wallpaper Engine",
           "nameZh": "",
-          "current": 56844,
-          "peak24h": 116168,
+          "current": 68318,
+          "peak24h": 123917,
           "link": "https://store.steampowered.com/app/431960/",
           "coverStatus": "verified",
           "coverKey": "431960_icon",
@@ -1100,12 +1086,26 @@
           "coverReason": "cdn_cache_hit"
         },
         {
+          "rank": 15,
+          "appid": 3393110,
+          "name": "AION 2",
+          "nameZh": "",
+          "current": 66478,
+          "peak24h": 96579,
+          "link": "https://store.steampowered.com/app/3393110/",
+          "coverStatus": "verified",
+          "coverKey": "3393110_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "coverReason": "cdn_cache_hit"
+        },
+        {
           "rank": 16,
           "appid": 2868840,
           "name": "Slay the Spire 2",
           "nameZh": "杀戮尖塔 2",
-          "current": 53311,
-          "peak24h": 115754,
+          "current": 66370,
+          "peak24h": 122776,
           "link": "https://store.steampowered.com/app/2868840/",
           "coverStatus": "verified",
           "coverKey": "2868840_icon",
@@ -1118,7 +1118,7 @@
     },
     "newGamesAsOf": "2026-12-08",
     "topSellersAsOf": "2026-12-19",
-    "mostPlayedAsOf": "2026-12-19",
+    "mostPlayedAsOf": "2026-12-20",
     "insightAsOf": "2026-12-14",
     "reviewAsOf": "2026-12-14"
   },
