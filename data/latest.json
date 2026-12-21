@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21T10:32:00+08:00",
+    "lastUpdated": "2026-12-21 10:37:00+08:00",
     "footerDate": "数据截至2026年12月21日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "《恋与深空》实习生泄密被追责，叠纸两起侵权案获赔 50 万",
-        "titleLink": "https://news.qq.com/rain/a/20261218A096V500",
-        "color": "purple",
-        "source": "腾讯新闻 · 南都",
-        "sourceLink": "https://news.qq.com/rain/a/20261218A096V500",
-        "body": "12 月 17 日晚，<strong>《恋与深空》</strong>官方通报已定位泄密源头——一名实习生将未公开卡面图与上线排期私发微信群导致外泄，公司保留追究一切法律责任的权利。同日叠纸法务披露两起<strong>不正当竞争案获赔合计 50 万元</strong>：成都印象城擅用《恋与制作人》《恋与深空》角色办展售票判赔 30 万，上海某公司擅用角色名称、台词售卖洗护产品赔偿 20 万。",
+        "title": "下周新游密集开测：《三国志：王道天下》12/24 上线，腾讯《虚环》同日首测",
+        "titleLink": "https://news.qq.com/rain/a/20261220A094YT00",
+        "color": "blue",
+        "source": "腾讯新闻 · HOT周报",
+        "sourceLink": "https://news.qq.com/rain/a/20261220A094YT00",
+        "body": "12 月 20 日行业周报显示，下周（12/24–12/25）新游密集：哔哩哔哩 <strong>《三国志：王道天下》</strong>12/24 正式上线，是其继《三国：谋定天下》后第二款三国 SLG；腾讯 V 圈偶像养成 <strong>《虚环》</strong>12/24 开启「满月回」首次公开测试；网易志怪搜打撤《诡影藏锋》12/25 开启 PC 小规模技术测试（移动端定档 2027/1/9）；库洛多人动作共斗《不完全燃烧》亦将开启小规模删档保密测试。大厂年末上线与测试节奏明显提速。",
         "isNew": true,
-        "newUntil": "2026-12-26"
+        "newUntil": "2026-12-28"
       },
       {
         "title": "AI 原生游戏井喷，八成头部企业已披露 AI 布局",
@@ -383,7 +383,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460.jpg",
         "rating": "49%",
         "meta": "",
-        "reviews": "181752",
+        "reviews": "194289",
         "link": "https://store.steampowered.com/app/4262460",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -405,7 +405,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4115450.jpg",
         "rating": "95%",
         "meta": "",
-        "reviews": "270970",
+        "reviews": "273587",
         "link": "https://store.steampowered.com/app/4115450",
         "reviewSummary": "好评如潮",
         "tags": [],
@@ -426,9 +426,9 @@
         "appId": 3393110,
         "manualCover": "",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110.jpg",
-        "rating": "54%",
+        "rating": "53%",
         "meta": "",
-        "reviews": "56537",
+        "reviews": "57254",
         "link": "https://store.steampowered.com/app/3393110",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -449,9 +449,9 @@
         "appId": 1867240,
         "manualCover": "",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1867240.jpg",
-        "rating": "72%",
+        "rating": "71%",
         "meta": "",
-        "reviews": "223251",
+        "reviews": "226318",
         "link": "https://store.steampowered.com/app/1867240",
         "reviewSummary": "多半好评",
         "tags": [],
@@ -473,7 +473,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4348910.jpg",
         "rating": "90%",
         "meta": "",
-        "reviews": "60337",
+        "reviews": "61604",
         "link": "https://store.steampowered.com/app/4348910",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -496,7 +496,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1203620.jpg",
         "rating": "86%",
         "meta": "",
-        "reviews": "123427",
+        "reviews": "123757",
         "link": "https://store.steampowered.com/app/1203620",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -519,7 +519,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4530370.jpg",
         "rating": "82%",
         "meta": "",
-        "reviews": "6737",
+        "reviews": "7125",
         "link": "https://store.steampowered.com/app/4530370",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -542,7 +542,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3218350.jpg",
         "rating": "94%",
         "meta": "",
-        "reviews": "3355",
+        "reviews": "3547",
         "link": "https://store.steampowered.com/app/3218350",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -879,7 +879,7 @@
         "coverReason": "cdn_cache_hit"
       }
     ],
-    "insight": "本周（12/14–12/20）Steam 在线榜头部再度轮换：<strong>CS2 以 48.6 万同时在线反超 Dota 2（41.8 万）重回榜首</strong>，两者差距约 7 万；最大变量是《流放之路2》1.0 转免费后<strong>空降在线榜第三（40.6 万）并登顶全球热销榜</strong>，验证「内容补完 + 免费化」的爆发力。免费新品《ROB RUN》稳在 23.6 万（在线榜 #4），但 49% 好评率（18.2 万条评测）口碑仍未修复；《键盘猫》以 18.9 万守在 #5，休闲模拟品类持续占据头部。独游口碑整体稳固：EA 上线六周的《Melvor Idle 2》以 <strong>94% 特别好评</strong>守 2.1 万在线，《影之刃零》95% 好评如潮（27 万条评测）、《深空当铺：可能是偷的》90% 特别好评（6 万条评测）、《雾锁王国》86%（12.3 万条评测）、《足球经理27》82% 长线稳定。冬促折扣驱动依旧显著：《Dead by Daylight》《EA SPORTS FC 27》-60%、《Dirt Town》-20% 留在热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化爆发 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
+    "insight": "本周（12/21–12/27）Steam 在线榜头部再度易主：<strong>CS2 以 47.9 万同时在线反超《流放之路2》（37.0 万）重回榜首</strong>，Dota 2（35.6 万）稳居第三；《流放之路2》虽退居在线第二，但 1.0 转免费后持续登顶全球热销榜，「内容补完 + 免费化」的爆发力延续到第二周。免费新品《ROB RUN》稳在 25.2 万（在线榜 #4），但 49% 好评率（19.4 万条评测）口碑分化仍未修复；《键盘猫》18.3 万、《Deadlock》17.6 万分列 5、6 位。独游口碑盘整体稳固：《影之刃零》以 <strong>95% 好评如潮</strong>（27.4 万条评测）领跑口碑、《深空当铺：可能是偷的》90% 特别好评、《雾锁王国》86%、《足球经理27》82%、《Melvor Idle 2》94% 长线稳定。冬促折扣驱动依旧显著：《ELDEN RING》-35%、《EA SPORTS FC 27》-60%、《赛博朋克2077》-70% 占据热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化长尾 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
     "mostPlayed": {
       "asOf": "2026-12-21",
       "updatedAt": "10:33",
@@ -1119,8 +1119,8 @@
     "newGamesAsOf": "2026-12-08",
     "topSellersAsOf": "2026-12-21",
     "mostPlayedAsOf": "2026-12-21",
-    "insightAsOf": "2026-12-14",
-    "reviewAsOf": "2026-12-14"
+    "insightAsOf": "2026-12-21",
+    "reviewAsOf": "2026-12-21"
   },
   "miniapp": {
     "ranking": [
@@ -3624,12 +3624,12 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "40.6 万",
+          "value": "37.0 万",
           "color": "green"
         },
         {
           "label": "在线排名",
-          "value": "全球 #3",
+          "value": "全球 #2",
           "color": "orange"
         },
         {
@@ -3638,8 +3638,8 @@
           "color": "orange"
         }
       ],
-      "why": "12/11 推出 1.0 正式版并转免费后，本周空降 Steam 在线榜第三（40.6 万同时在线）、登顶全球热销榜，成为年末档期最大黑马；免费化 + 内容补完的组合拳正在兑现为规模化的玩家回流。",
-      "source": "SteamDB（12/14 抓取）",
+      "why": "1.0 正式版转免费后第二周，仍稳居在线榜第二（37.0 万同时在线）、登顶全球热销榜，免费化 + 内容补完的爆发力延续，验证「内容兑现驱动回流」路径的可持续性。",
+      "source": "SteamDB（12/21 抓取）",
       "tags": [
         "Steam",
         "ARPG",
@@ -3653,7 +3653,7 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "23.6 万",
+          "value": "25.2 万",
           "color": "green"
         },
         {
@@ -3667,8 +3667,8 @@
           "color": "yellow"
         }
       ],
-      "why": "免费新品上线一月余稳居在线榜前四（23.6 万同时在线），但 49% 好评率（18.2 万条评测）口碑分化未修复——高热度与弱口碑并存，是本轮免费爆款的典型样本。",
-      "source": "SteamDB（12/14 抓取）",
+      "why": "免费新品上线一月余稳居在线榜前四（25.2 万同时在线），但 49% 好评率（19.4 万条评测）口碑分化连续两周未修复——高热度与弱口碑并存，是本轮免费爆款的典型样本。",
+      "source": "SteamDB（12/21 抓取）",
       "tags": [
         "Steam",
         "免费新品",
@@ -3676,7 +3676,7 @@
       ]
     }
   ],
-  "iosInsight": "本周 iOS 双榜头部换血：免费榜由<strong>今日（12/14）公测的乐元素《白银之城》空降登顶</strong>，《镇魂街王者归来》《王者荣耀》分列 2、3 位；畅销榜则由《王者荣耀》重回 #1，《金铲铲之战》《三角洲行动》紧随。新游端《白银之城》以 UE5 二次元大世界 + 双主线推理切入，上线即占位免费榜首，与 12 月初《星布谷地》的「大厂新游上线即登顶」路径一致。趋势判断：年末档期大厂新品密集公测，免费榜导流 + 畅销榜兑现仍是新游标配，但新游能否转化为畅销榜长线表现仍需后续数据验证，中小厂商曝光窗口持续被压缩。",
+  "iosInsight": "本周 iOS 双榜头部换血：免费榜由<strong>腾讯魔方《异人之下》空降登顶</strong>——该作 12/17 全平台公测、上线前全网预约破 6000 万，上线当日即登顶国区 iOS 免费总榜并冲入畅销榜 #9；《房东模拟器》《王者荣耀》分列免费榜 2、3 位。畅销榜则由《王者荣耀》领跑，《原神》《和平精英》紧随。新游端《异人之下》以漫画 IP 改编 + 全端数据互通兑现上线爆发，与 12 月初《星布谷地》的「大厂新游上线即登顶」路径一致。趋势判断：年末档期大厂新品密集公测，免费榜导流 + 畅销榜兑现仍是新游标配，中小厂商曝光窗口持续被压缩。",
   "miniappInsight": "10 月月榜显示头部高度固化：<strong>《三国：冰河时代》上升 3 位首次拿下收入榜首</strong>，《向僵尸开炮》《无尽冬日》守在第 2、3 位，TOP10 中 7 款是老面孔；换血集中在中腰部——全榜 28 款新入榜、换血率 28%，其中《地宫大爆破》空降第 11 名是最大黑马。品类公式愈发清晰：「模拟经营转 SLG」的分段式设计（《造化仙府》《佣兵小镇》《梦幻消除战》）成为爆款主流——前期低门槛建设承接泛用户，中后期 PVP 对抗承接中重度付费。营销侧从素材堆量转向内容创意，AI 定制短剧买量（《造化仙府》）是本月最值得拆解的样本。",
   "newGamesInsight": "本周新品主线是「年末双档期」：11/24 腾讯《饥困荒野》（Klei 正版授权沙盒生存）、11/26 蛮啾《蓝色星原：旅谣》接连上线，12 月则由《星布谷地》（12/4）、《伍六七：暗影交锋》（12/9）、《异人之下》（12/17，预约破 4000 万）接力，年末大厂定档密度明显抬升。Steam 侧本周无合格爆量新品接棒，热度仍由《ROB RUN》（49% 褒贬不一）与《影之刃零》（95% 好评如潮、TGA 五项提名）领跑，「首发爆量—口碑检验」的窗口依旧在新品上线首两周。",
   "weeklyInsight": {
@@ -3705,29 +3705,29 @@
     "iosInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
-      "asOf": "2026-12-14",
-      "lastChecked": "2026-12-14",
+      "asOf": "2026-12-21",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "miniappInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-14",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "newGamesInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-14",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "weeklyInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-14",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "dailyBrief": {
@@ -3740,22 +3740,22 @@
     "phenomenon": {
       "cadence": "weekly",
       "cadenceLabel": "每周（恒2条·周更日=周一·区间周一–周日）",
-      "asOf": "2026-12-14",
-      "lastChecked": "2026-12-14",
+      "asOf": "2026-12-21",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "steam.insight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（区间周一–周日）",
-      "asOf": "2026-12-14",
-      "lastChecked": "2026-12-14",
+      "asOf": "2026-12-21",
+      "lastChecked": "2026-12-21",
       "status": "fresh"
     },
     "hr": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-10-21",
-      "lastChecked": "2026-12-14"
+      "lastChecked": "2026-12-21"
     }
   }
 }
