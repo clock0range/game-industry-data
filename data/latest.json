@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-22",
-    "lastUpdated": "2026-12-22T10:31:00+08:00",
+    "lastUpdated": "2026-12-22 10:35:12+08:00",
     "footerDate": "数据截至2026年12月22日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -193,14 +193,14 @@
         "newUntil": "2026-12-28"
       },
       {
-        "title": "AI 原生游戏井喷，八成头部企业已披露 AI 布局",
-        "titleLink": "https://news.qq.com/rain/a/20261219A0FC1O00",
+        "title": "心动上线 TapTap Play：AI 一周造平台与数百款游戏",
+        "titleLink": "https://news.qq.com/rain/a/20261221A088KM00",
         "color": "yellow",
-        "source": "腾讯新闻 · 财联社",
-        "sourceLink": "https://news.qq.com/rain/a/20261219A0FC1O00",
-        "body": "12 月 19 日财联社报道，2026 游戏产业年会披露：收入前 50 的国内游戏企业约<strong>八成</strong>已公开 AI 布局，56% 组建 AI 实验室或专项团队；TapTap 上半年提交上线游戏超 <strong>5000 款</strong>（去年同期仅 500 多款），其中近 4000 款用到 AI 技术。同期未成年人保护报告显示，未成年人网络娱乐用时中刷视频占 26.5%、玩游戏占 17.6%（同比降 2.1%），短剧既是抢注意力的竞争者，也可能成为游戏发行新入口。",
+        "source": "腾讯新闻 · 智通财经（12/21）",
+        "sourceLink": "https://news.qq.com/rain/a/20261221A088KM00",
+        "body": "12 月 18 日心动 CEO 黄一孟宣布上线 <strong>TapTap Play</strong>：整个平台与首批几百款游戏由 AI 在<strong>不到一周</strong>内创作完成，用户可像刷视频一样即点即玩、随时接手实时运行的游戏画面。同日《仙境传说 RO：守护永恒的爱 2》万象回响·寻迹二测定档 12 月 23 日。消息带动心动公司 12/21 港股涨超 <strong>10%</strong>。",
         "isNew": true,
-        "newUntil": "2026-12-27"
+        "newUntil": "2026-12-29"
       },
       {
         "title": "《异人之下》12 月 17 日全平台公测，预约破 6000 万",
@@ -1329,6 +1329,21 @@
       "coverReason": "cdn_cache_hit"
     },
     {
+      "date": "12月30日上线",
+      "name": "愤怒的小鸟：经典归来",
+      "badge": "Rovio 原班 × 金山世游",
+      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
+      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_愤怒的小鸟_经典归来",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
       "date": "12月17日公测",
       "name": "异人之下",
       "badge": "腾讯魔方",
@@ -1343,21 +1358,6 @@
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit",
       "newUntil": "2026-12-24"
-    },
-    {
-      "date": "12月30日上线",
-      "name": "愤怒的小鸟：经典归来",
-      "badge": "Rovio 原班 × 金山世游",
-      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
-      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_愤怒的小鸟_经典归来",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
     },
     {
       "date": "12月14日公测",
@@ -1390,20 +1390,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "name": "无限大",
       "link": "https://news.qq.com/rain/a/20261008A047QG00",
       "badge": "网易",
@@ -1428,6 +1414,20 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1461,28 +1461,12 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "11月30日进阶解锁",
-      "name": "战锤40K：战争黎明4",
-      "badge": "RTS 正统续作",
-      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
-      "link": "https://store.steampowered.com/app/2272360/",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_战锤40K_战争黎明4",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "2027年3月18日发售",
       "name": "黄昏血族（The Duskbloods）",
       "badge": "FromSoftware",
       "desc": "FromSoftware 全新多人 IP、Switch 2 独占护航作《The Duskbloods》（黄昏血族）12月13日在任天堂 eShop 开启预约，数字标准版 499 港元、豪华版 549 港元，2027年3月18日发售，预购用户可自 3月13日起下载。",
       "link": "https://news.qq.com/rain/a/20261214A0445O00",
-      "isNew": true,
-      "newUntil": "2026-12-21",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_黄昏血族_The_Duskbloods_",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_黄昏血族_The_Duskbloods_.jpg",
@@ -1683,6 +1667,23 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "11月30日进阶解锁",
+      "name": "战锤40K：战争黎明4",
+      "badge": "RTS 正统续作",
+      "desc": "《战锤40K：战争黎明》系列正统续作，11 月 30 日进阶解锁、12 月 3 日标准版发售，发售首日登顶 Steam 全球热销榜，是 12 月 PC 新品档期头号大作。",
+      "link": "https://store.steampowered.com/app/2272360/",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_战锤40K_战争黎明4",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_战锤40K_战争黎明4.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/1b83167f8156cc420f08919401795a5a.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-22"
     },
     {
       "date": "11月27日首测",
