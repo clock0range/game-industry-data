@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:35:29.506Z",
+  "updatedAt": "2026-12-23T02:43:07.380Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -2042,6 +2042,32 @@
       "rel": "801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg",
       "name": "Black Myth: Wukong",
       "resolvedAt": "2026-12-19T02:44:12.425Z"
+    },
+    "steam:3513350:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8/capsule_231x87_schinese.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/3513350/5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8/capsule_231x87_schinese.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8/capsule_231x87_schinese.jpg"
+      ],
+      "hash": "5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8",
+      "hashed": true,
+      "kind": "capsule",
+      "rel": "5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8/capsule_231x87_schinese.jpg",
+      "name": "Wuthering Waves",
+      "resolvedAt": "2026-12-23T02:42:59.154Z"
+    },
+    "steam:1782210:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782210/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/1782210/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/capsule_231x87.jpg"
+      ],
+      "hash": "",
+      "hashed": false,
+      "kind": "capsule",
+      "rel": "capsule_231x87.jpg",
+      "name": "Crab Game",
+      "resolvedAt": "2026-12-23T02:43:05.650Z"
     }
   },
   "taptap": {
