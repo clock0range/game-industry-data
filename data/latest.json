@@ -610,7 +610,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1172470",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1172470_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 4,
@@ -644,7 +650,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3513350",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3513350_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3513350_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3513350_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3513350_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/5f66318f2b1e0dd4316a07bb13fb9adfd01d94e8/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 6,
@@ -818,7 +830,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/359550",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "359550_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 15,
@@ -832,7 +850,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/578080",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "578080_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -1026,7 +1050,13 @@
           "nameZh": "",
           "current": 64678,
           "peak24h": 68286,
-          "link": "https://store.steampowered.com/app/1782210/"
+          "link": "https://store.steampowered.com/app/1782210/",
+          "coverStatus": "verified",
+          "coverKey": "1782210_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1782210_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1782210_icon.jpg",
+          "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782210/capsule_231x87.jpg",
+          "coverReason": "steam-legacy-path"
         },
         {
           "rank": 13,
@@ -1346,21 +1376,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月11日上线",
-      "name": "流放之路2",
-      "badge": "1.0免费上线",
-      "desc": "Grinding Gear Games 开发的动作 RPG，12月11日推出1.0正式版并转为免费，新增两章剧情与两个职业，登陆PC、Mac、Epic、Xbox Series及PS5。",
-      "link": "https://store.steampowered.com/app/2694490",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_流放之路2",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
-      "coverReason": "taptap-search"
-    },
-    {
       "name": "无限大",
       "link": "https://news.qq.com/rain/a/20261008A047QG00",
       "badge": "网易",
@@ -1386,6 +1401,21 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月11日上线",
+      "name": "流放之路2",
+      "badge": "1.0免费上线",
+      "desc": "Grinding Gear Games 开发的动作 RPG，12月11日推出1.0正式版并转为免费，新增两章剧情与两个职业，登陆PC、Mac、Epic、Xbox Series及PS5。",
+      "link": "https://store.steampowered.com/app/2694490",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_流放之路2",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_流放之路2.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ec901412f449c3d9825db6486020c95d.png/_tap_banner.jpg",
+      "coverReason": "taptap-search"
     },
     {
       "date": "12月9日公测",
