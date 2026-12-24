@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-24T10:40:00+08:00",
+    "lastUpdated": "2026-12-24 10:42:50+08:00",
     "footerDate": "数据截至2026年12月24日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "下周新游密集开测：《三国志：王道天下》12/24 上线，腾讯《虚环》同日首测",
+        "title": "《三国志：王道天下》12/24 正式上线，多款新游密集开测",
         "titleLink": "https://news.qq.com/rain/a/20261220A094YT00",
         "color": "blue",
         "source": "腾讯新闻 · HOT周报",
         "sourceLink": "https://news.qq.com/rain/a/20261220A094YT00",
-        "body": "12 月 20 日行业周报显示，下周（12/24–12/25）新游密集：哔哩哔哩 <strong>《三国志：王道天下》</strong>12/24 正式上线，是其继《三国：谋定天下》后第二款三国 SLG；腾讯 V 圈偶像养成 <strong>《虚环》</strong>12/24 开启「满月回」首次公开测试；网易志怪搜打撤《诡影藏锋》12/25 开启 PC 小规模技术测试（移动端定档 2027/1/9）；库洛多人动作共斗《不完全燃烧》亦将开启小规模删档保密测试。大厂年末上线与测试节奏明显提速。",
+        "body": "哔哩哔哩发行、光荣特库摩正版授权的三国 SLG <strong>《三国志：王道天下》于 12 月 24 日正式上线</strong>，是其继《三国：谋定天下》后第二款三国 SLG，双明星与五位行业名人组成代言矩阵。同批节点还包括：腾讯 V 圈偶像养成 <strong>《虚环》12/24 开启「满月回」首次公开测试</strong>；网易志怪搜打撤《诡影藏锋》12/25 开启 PC 小规模技术测试（移动端定档 2027/1/9）；库洛多人动作共斗《不完全燃烧》将开启小规模删档保密测试。大厂年末上线与测试节奏明显提速。",
         "isNew": true,
-        "newUntil": "2026-12-28"
+        "newUntil": "2026-12-27"
       },
       {
         "title": "心动上线 TapTap Play：AI 一周造平台与数百款游戏",
@@ -650,7 +650,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1049590",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1049590_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1049590_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1049590_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1049590_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049590/bc683e6ec604bcf819259618aa28916b8ee7675c/capsule_231x87_schinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 6,
@@ -764,7 +770,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3764200",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3764200_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3764200_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3764200_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3764200_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/64f506b9b6210df6055136e7017f2082957e5b22/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 12,
@@ -798,7 +810,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/216150",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/216150_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "216150_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/216150_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/216150_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 14,
@@ -1061,7 +1079,13 @@
           "nameZh": "",
           "current": 60956,
           "peak24h": 90658,
-          "link": "https://store.steampowered.com/app/3393110/"
+          "link": "https://store.steampowered.com/app/3393110/",
+          "coverStatus": "verified",
+          "coverKey": "3393110_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 15,
