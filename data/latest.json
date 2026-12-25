@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-25",
-    "lastUpdated": "2026-12-25T10:48:00+08:00",
+    "lastUpdated": "2026-12-25 10:50:30+08:00",
     "footerDate": "数据截至2026年12月25日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -193,24 +193,14 @@
         "newUntil": "2026-12-27"
       },
       {
-        "title": "心动上线 TapTap Play：AI 一周造平台与数百款游戏",
-        "titleLink": "https://news.qq.com/rain/a/20261221A088KM00",
-        "color": "yellow",
-        "source": "腾讯新闻 · 智通财经（12/21）",
-        "sourceLink": "https://news.qq.com/rain/a/20261221A088KM00",
-        "body": "12 月 18 日心动 CEO 黄一孟宣布上线 <strong>TapTap Play</strong>：整个平台与首批几百款游戏由 AI 在<strong>不到一周</strong>内创作完成，用户可像刷视频一样即点即玩、随时接手实时运行的游戏画面。同日《仙境传说 RO：守护永恒的爱 2》万象回响·寻迹二测定档 12 月 23 日。消息带动心动公司 12/21 港股涨超 <strong>10%</strong>。",
-        "isNew": true,
-        "newUntil": "2026-12-29"
-      },
-      {
-        "title": "《异人之下》12 月 17 日全平台公测，预约破 6000 万",
-        "titleLink": "http://news.17173.com/content/12172026/095807333.shtml",
+        "title": "网易《破碎之地》正式定名开启预约，试水「抖音小站」AI 共创",
+        "titleLink": "https://news.qq.com/rain/a/20261224A0A3H700",
         "color": "blue",
-        "source": "17173（12/17）",
-        "sourceLink": "http://news.17173.com/content/12172026/095807333.shtml",
-        "body": "12月17日，腾讯魔方工作室群研发、彭于晏代言的 3D 格斗竞技新游 <strong>《异人之下》全平台公测</strong>，移动端与 PC/鸿蒙数据互通，全网预约突破 <strong>6000 万</strong>，上线首日登顶 App Store 免费榜。该作改编自国漫《一人之下》，主打「普攻 / 平招 / 险招 / 防御」克制博弈，PVP 不卖数值、公平竞技，是年末大厂格斗赛道备受关注的新品。",
+        "source": "腾讯新闻 · 游戏那点事（12/24）",
+        "sourceLink": "https://news.qq.com/rain/a/20261224A0A3H700",
+        "body": "12 月 24 日，网易天下事业部将悬念代号《代号：无限列车》正式定名为 <strong>《破碎之地》</strong>，同步公开商店页面并开启预约，主打无限流微恐与四人合作「吸捡吹」玩法，1 月 1 日将在广州萤火虫漫展线下首秀。该作与抖音新载体「抖音小站」达成规模化共创，<strong>首周征集近百款由 AI 与 Three.js 打造的即点即玩互动小游戏、曝光破百万</strong>，成为新游宣发与 AI 内容生态结合的新样本。",
         "isNew": true,
-        "newUntil": "2026-12-24"
+        "newUntil": "2026-12-28"
       },
       {
         "title": "网易《无限大》全球预约破 3000 万，明年 1/15 公测",
@@ -221,6 +211,16 @@
         "body": "网易旗下 Naked Rain 工作室开发的都市开放世界 RPG <strong>《无限大》全球预约于 12 月 13 日突破 3000 万</strong>，下一目标 3500 万将解锁限定服装。该作定位现代都市背景开放世界，将于 <strong>2027 年 1 月 15 日</strong>登陆 PS5、PC、iOS、安卓，采用免费模式，是年末开放世界赛道的重点新品。",
         "isNew": true,
         "newUntil": "2026-12-21"
+      },
+      {
+        "title": "《异人之下》12 月 17 日全平台公测，预约破 6000 万",
+        "titleLink": "http://news.17173.com/content/12172026/095807333.shtml",
+        "color": "blue",
+        "source": "17173（12/17）",
+        "sourceLink": "http://news.17173.com/content/12172026/095807333.shtml",
+        "body": "12月17日，腾讯魔方工作室群研发、彭于晏代言的 3D 格斗竞技新游 <strong>《异人之下》全平台公测</strong>，移动端与 PC/鸿蒙数据互通，全网预约突破 <strong>6000 万</strong>，上线首日登顶 App Store 免费榜。该作改编自国漫《一人之下》，主打「普攻 / 平招 / 险招 / 防御」克制博弈，PVP 不卖数值、公平竞技，是年末大厂格斗赛道备受关注的新品。",
+        "isNew": true,
+        "newUntil": "2026-12-24"
       }
     ],
     "taptap": {
@@ -610,7 +610,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2767030",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2767030_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2767030_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 4,
@@ -824,7 +830,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2272360",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2272360_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2272360_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2272360_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2272360_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 15,
@@ -858,7 +870,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/1174180",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "1174180_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1174180_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       }
     ],
     "insight": "本周（12/21–12/27）Steam 在线榜头部再度易主：<strong>CS2 以 47.9 万同时在线反超《流放之路2》（37.0 万）重回榜首</strong>，Dota 2（35.6 万）稳居第三；《流放之路2》虽退居在线第二，但 1.0 转免费后持续登顶全球热销榜，「内容补完 + 免费化」的爆发力延续到第二周。免费新品《ROB RUN》稳在 25.2 万（在线榜 #4），但 49% 好评率（19.4 万条评测）口碑分化仍未修复；《键盘猫》18.3 万、《Deadlock》17.6 万分列 5、6 位。独游口碑盘整体稳固：《影之刃零》以 <strong>95% 好评如潮</strong>（27.4 万条评测）领跑口碑、《深空当铺：可能是偷的》90% 特别好评、《雾锁王国》86%、《足球经理27》82%、《Melvor Idle 2》94% 长线稳定。冬促折扣驱动依旧显著：《ELDEN RING》-35%、《EA SPORTS FC 27》-60%、《赛博朋克2077》-70% 占据热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化长尾 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
@@ -1075,7 +1093,13 @@
           "nameZh": "",
           "current": 55412,
           "peak24h": 119800,
-          "link": "https://store.steampowered.com/app/2868840/"
+          "link": "https://store.steampowered.com/app/2868840/",
+          "coverStatus": "verified",
+          "coverKey": "2868840_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2868840_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2868840_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 16,
@@ -1084,7 +1108,13 @@
           "nameZh": "",
           "current": 55209,
           "peak24h": 68985,
-          "link": "https://store.steampowered.com/app/3678970/"
+          "link": "https://store.steampowered.com/app/3678970/",
+          "coverStatus": "verified",
+          "coverKey": "3678970_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3678970_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1301,6 +1331,21 @@
       "coverReason": "cdn_cache_hit"
     },
     {
+      "date": "12月24日开启预约",
+      "name": "破碎之地",
+      "badge": "网易天下事业部",
+      "desc": "无限流微恐多人合作新作，前身为《代号：无限列车》，以 ARG 网页解谜与抖音小站 AI 共创开启宣发，1 月 1 日广州萤火虫漫展线下首秀。",
+      "link": "https://news.qq.com/rain/a/20261224A0A3H700",
+      "isNew": true,
+      "newUntil": "2026-12-28",
+      "coverStatus": "verified",
+      "coverKey": "name_破碎之地",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_破碎之地.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_破碎之地.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/21c4c91596853294076e87c9362b494b.png/_tap_banner.jpg",
+      "coverReason": "taptap-search"
+    },
+    {
       "date": "12月30日上线",
       "name": "愤怒的小鸟：经典归来",
       "badge": "Rovio 原班 × 金山世游",
@@ -1322,28 +1367,12 @@
       "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，彭于晏代言，12月17日全平台公测、全网预约突破 6000 万，上线首日登顶 App Store 免费榜。移动端与 PC/鸿蒙数据互通，对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 还原罗天大醮、全性攻山等原作名场面。",
       "link": "http://news.17173.com/content/12172026/095807333.shtml",
       "image": "",
-      "isNew": true,
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_异人之下",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit",
-      "newUntil": "2026-12-24"
-    },
-    {
-      "date": "12月14日公测",
-      "name": "白银之城",
-      "badge": "乐元素",
-      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
-      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_白银之城",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1371,6 +1400,21 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月14日公测",
+      "name": "白银之城",
+      "badge": "乐元素",
+      "desc": "乐元素自研 UE5 二次元大世界动作 RPG，以架空都市侦探叙事 + 连携战斗为核心，登陆移动端 / PC / PS5，全球预约已突破 1500 万。",
+      "link": "https://www.cet.com.cn/wzsy/cyzx/10642194.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_白银之城",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_白银之城.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/3da7197bcf549ba670e0df2c3fa02573.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1415,21 +1459,6 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "12月3日首曝",
-      "name": "不完全燃烧",
-      "badge": "库洛游戏",
-      "desc": "库洛游戏（《鸣潮》开发商）虚幻引擎5原创IP「NAMI」项目，12月3日首曝多人在线动作RPG，面向全球市场、计划登陆移动端/PC/主机，玩法围绕动作战斗、多人协作与角色养成；B站首曝PV一小时播放近百万，测试与上线档期未公布。",
-      "link": "https://news.qq.com/rain/a/20261203A091YE00",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_不完全燃烧",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/d3f28fdf12ff116c5f87b613b13e0352.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
@@ -1639,6 +1668,23 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月3日首曝",
+      "name": "不完全燃烧",
+      "badge": "库洛游戏",
+      "desc": "库洛游戏（《鸣潮》开发商）虚幻引擎5原创IP「NAMI」项目，12月3日首曝多人在线动作RPG，面向全球市场、计划登陆移动端/PC/主机，玩法围绕动作战斗、多人协作与角色养成；B站首曝PV一小时播放近百万，测试与上线档期未公布。",
+      "link": "https://news.qq.com/rain/a/20261203A091YE00",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_不完全燃烧",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_不完全燃烧.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/d3f28fdf12ff116c5f87b613b13e0352.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-25"
     },
     {
       "date": "11月30日进阶解锁",
