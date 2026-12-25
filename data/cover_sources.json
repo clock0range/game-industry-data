@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:43:09.046Z",
+  "updatedAt": "2026-12-25T02:50:45.315Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -2368,6 +2368,14 @@
       "score": 0.824,
       "source": "taptap-search",
       "resolvedAt": "2026-12-14T02:38:34.720Z"
+    },
+    "破碎之地": {
+      "url": "https://img-tc.tapimg.com/market/images/21c4c91596853294076e87c9362b494b.png/_tap_banner.jpg",
+      "appid": 1137816,
+      "matchedName": "破碎之地",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2026-12-25T02:50:31.825Z"
     }
   },
   "failures": {}
