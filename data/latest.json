@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-26",
-    "lastUpdated": "2026-12-26T10:40:00+08:00",
+    "lastUpdated": "2026-12-26 10:42:39+08:00",
     "footerDate": "数据截至2026年12月26日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,24 +183,24 @@
     ],
     "highlights": [
       {
-        "title": "《三国志：王道天下》12/24 正式上线，多款新游密集开测",
-        "titleLink": "https://news.qq.com/rain/a/20261220A094YT00",
-        "color": "blue",
-        "source": "腾讯新闻 · HOT周报",
-        "sourceLink": "https://news.qq.com/rain/a/20261220A094YT00",
-        "body": "哔哩哔哩发行、光荣特库摩正版授权的三国 SLG <strong>《三国志：王道天下》于 12 月 24 日正式上线</strong>，是其继《三国：谋定天下》后第二款三国 SLG，双明星与五位行业名人组成代言矩阵。同批节点还包括：腾讯 V 圈偶像养成 <strong>《虚环》12/24 开启「满月回」首次公开测试</strong>；网易志怪搜打撤《诡影藏锋》12/25 开启 PC 小规模技术测试（移动端定档 2027/1/9）；库洛多人动作共斗《不完全燃烧》将开启小规模删档保密测试。大厂年末上线与测试节奏明显提速。",
+        "title": "蔡浩宇 Anuttacon《星之低语》停服，AI 原生游戏仍「未成年」",
+        "titleLink": "https://news.qq.com/rain/a/20261226A02Q2Y00",
+        "color": "purple",
+        "source": "中国经营报 · 腾讯新闻（12/26）",
+        "sourceLink": "https://news.qq.com/rain/a/20261226A02Q2Y00",
+        "body": "12 月 24 日，米哈游联合创始人蔡浩宇创立的 Anuttacon 开发的 AI 叙事游戏 <strong>《星之低语》在 Steam 永久停服</strong>，上线运营约 16 个月，Steam 平均同时在线由首发月约 185 人降至 10—11 月约 4 人，并开通自愿全额退款。伽马数据显示国内游戏收入 TOP50 企业中 <strong>80% 已披露 AI 布局</strong>、音数协口径 AI 研发应用率达 86.36%，但业内认为 AI 现阶段仍是工具，原生 AI 游戏在剧本、长文本理解与算力成本上尚未成熟。",
         "isNew": true,
-        "newUntil": "2026-12-27"
+        "newUntil": "2026-12-29"
       },
       {
-        "title": "网易《破碎之地》正式定名开启预约，试水「抖音小站」AI 共创",
-        "titleLink": "https://news.qq.com/rain/a/20261224A0A3H700",
-        "color": "blue",
-        "source": "腾讯新闻 · 游戏那点事（12/24）",
-        "sourceLink": "https://news.qq.com/rain/a/20261224A0A3H700",
-        "body": "12 月 24 日，网易天下事业部将悬念代号《代号：无限列车》正式定名为 <strong>《破碎之地》</strong>，同步公开商店页面并开启预约，主打无限流微恐与四人合作「吸捡吹」玩法，1 月 1 日将在广州萤火虫漫展线下首秀。该作与抖音新载体「抖音小站」达成规模化共创，<strong>首周征集近百款由 AI 与 Three.js 打造的即点即玩互动小游戏、曝光破百万</strong>，成为新游宣发与 AI 内容生态结合的新样本。",
+        "title": "大厂集体入局 AI 互动影游，单款成本降至 150—200 万元",
+        "titleLink": "https://news.qq.com/rain/a/20261221A06CTB00",
+        "color": "orange",
+        "source": "17173 · 腾讯新闻（12/21）",
+        "sourceLink": "https://news.qq.com/rain/a/20261221A06CTB00",
+        "body": "短剧冲击下游戏大厂转向「打不过就加入」：网易推出「网易天马」，腾讯光子月初公测 <strong>《造化工坊》首上线 661 款 AI 互动影游</strong>，字节《不问凡尘》上线三周流水近 800 万元。据 DataEye 分析，AI 使单款互动影游成本降至 <strong>150 万—200 万元</strong>，2026 年前 11 月上线约 313 款、同比增 21.7%；但供给爆发也带来同质化与内容质量把关压力。",
         "isNew": true,
-        "newUntil": "2026-12-28"
+        "newUntil": "2026-12-29"
       },
       {
         "title": "网易《无限大》全球预约破 3000 万，明年 1/15 公测",
@@ -770,7 +770,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/359550",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "359550_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/359550_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 14,
@@ -784,7 +790,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3564740",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3564740_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3564740_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3564740_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3564740_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/ab64bce5091940eefa06e5c3b8ebd254b1c27c04/capsule_231x87_tchinese.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 15,
@@ -798,7 +810,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2406770",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2406770_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -812,7 +830,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/2483190",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2483190_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "2483190_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2483190_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2483190_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 17,
@@ -1083,7 +1107,13 @@
           "nameZh": "",
           "current": 63738,
           "peak24h": 83086,
-          "link": "https://store.steampowered.com/app/230410/"
+          "link": "https://store.steampowered.com/app/230410/",
+          "coverStatus": "verified",
+          "coverKey": "230410_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1416,21 +1446,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "date": "12月4日公测",
-      "name": "星布谷地",
-      "badge": "米哈游",
-      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
-      "link": "https://www.taptap.cn/moment/730533650772265511",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_星布谷地",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "2027年3月18日发售",
       "name": "黄昏血族（The Duskbloods）",
       "badge": "FromSoftware",
@@ -1637,6 +1652,23 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月4日公测",
+      "name": "星布谷地",
+      "badge": "米哈游",
+      "desc": "米哈游生活模拟新作，10 月 30 日官宣定档 12 月 4 日公测（Windows/iOS/安卓跨平台账号互通），星际田园主题，含赶海、钓鱼、种田、自由装扮等玩法，此前「宜居测试」已于 11 月 7 日开启。",
+      "link": "https://www.taptap.cn/moment/730533650772265511",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_星布谷地",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_星布谷地.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/e26d4761c3f1d9ad79ae4b5f2ecd4883.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-26"
     },
     {
       "date": "12月3日首曝",
