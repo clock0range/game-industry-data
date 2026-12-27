@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-27",
-    "lastUpdated": "2026-12-27T10:46:00+08:00",
+    "lastUpdated": "2026-12-27 10:48:55+08:00",
     "footerDate": "数据截至2026年12月27日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -193,14 +193,14 @@
         "newUntil": "2026-12-29"
       },
       {
-        "title": "大厂集体入局 AI 互动影游，单款成本降至 150—200 万元",
-        "titleLink": "https://news.qq.com/rain/a/20261221A06CTB00",
-        "color": "orange",
-        "source": "17173 · 腾讯新闻（12/21）",
-        "sourceLink": "https://news.qq.com/rain/a/20261221A06CTB00",
-        "body": "短剧冲击下游戏大厂转向「打不过就加入」：网易推出「网易天马」，腾讯光子月初公测 <strong>《造化工坊》首上线 661 款 AI 互动影游</strong>，字节《不问凡尘》上线三周流水近 800 万元。据 DataEye 分析，AI 使单款互动影游成本降至 <strong>150 万—200 万元</strong>，2026 年前 11 月上线约 313 款、同比增 21.7%；但供给爆发也带来同质化与内容质量把关压力。",
+        "title": "美国 FTC 起诉 Roblox，得州 7500 万美元和解儿童安全案",
+        "titleLink": "https://news.qq.com/rain/a/20261226A090EJ00",
+        "color": "green",
+        "source": "触乐 · 腾讯新闻（12/26）",
+        "sourceLink": "https://news.qq.com/rain/a/20261226A090EJ00",
+        "body": "美国时间 12 月 21 日，美国联邦贸易委员会（FTC）联合宾夕法尼亚州、犹他州<strong>起诉 Roblox 及 CEO David Baszucki</strong>，指控其在平台安全与家长控制功能上误导用户、涉嫌违反儿童网络隐私保护规定；12 月 23 日，得州总检察长办公室另宣布 <strong>Roblox 同意支付 7500 万美元就儿童安全问题达成和解</strong>，并须加强年龄核验、限制成年人与儿童交流、接受独立第三方评估。两案分属不同司法程序，凸显未成年人保护已成为全球游戏平台的合规高压线。",
         "isNew": true,
-        "newUntil": "2026-12-29"
+        "newUntil": "2026-12-30"
       },
       {
         "title": "网易《无限大》全球预约破 3000 万，明年 1/15 公测",
@@ -670,7 +670,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3932890",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3932890_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3932890_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3932890_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3932890_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/74ff35208c078a966cd38d92f3b4d4bc4a97900c/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 9,
@@ -844,7 +850,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/3393110",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "3393110_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 19,
@@ -1081,7 +1093,13 @@
           "nameZh": "",
           "current": 61750,
           "peak24h": 84400,
-          "link": "https://store.steampowered.com/app/3393110/"
+          "link": "https://store.steampowered.com/app/3393110/",
+          "coverStatus": "verified",
+          "coverKey": "3393110_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 16,
@@ -1297,6 +1315,21 @@
   "segmentsInsight": "<strong style=\"color:var(--green)\">增长亮点：</strong>客户端(+27.92%)、出海(+30.22%)、小程序(+36.01%)三驾马车拉动整体两位数增长。<strong style=\"color:var(--red)\">下行信号：</strong>二次元(-8.97%)、主机(-7.06%，黑神话热度消退)、网页(-8.47%)。",
   "newGames": [
     {
+      "date": "12月30日上线",
+      "name": "愤怒的小鸟：经典归来",
+      "badge": "Rovio 原班 × 金山世游",
+      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
+      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_愤怒的小鸟_经典归来",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
       "date": "12月24日公测",
       "name": "三国志：王道天下",
       "badge": "哔哩哔哩游戏",
@@ -1327,36 +1360,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月30日上线",
-      "name": "愤怒的小鸟：经典归来",
-      "badge": "Rovio 原班 × 金山世游",
-      "desc": "Rovio 官方原班团队打造的《愤怒的小鸟 2》重续新篇，弹弓弹射玩法升级 3D 化，含动态随机关卡、新角色与魔法道具，已上架 App Store，中国大陆由金山世游代理发行，预计 12 月 30 日推出。",
-      "link": "https://news.qq.com/rain/a/20261129A0DCD400",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_愤怒的小鸟_经典归来",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_愤怒的小鸟_经典归来.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/ad7af1d9843345be0bcfaf73dfa14541.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
-      "date": "12月17日公测",
-      "name": "异人之下",
-      "badge": "腾讯魔方",
-      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，彭于晏代言，12月17日全平台公测、全网预约突破 6000 万，上线首日登顶 App Store 免费榜。移动端与 PC/鸿蒙数据互通，对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 还原罗天大醮、全性攻山等原作名场面。",
-      "link": "http://news.17173.com/content/12172026/095807333.shtml",
-      "image": "",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_异人之下",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "name": "无限大",
       "link": "https://news.qq.com/rain/a/20261008A047QG00",
       "badge": "网易",
@@ -1381,6 +1384,21 @@
       "coverKey": "name_无限大",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_无限大.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/5034c8f84072e936120bb95467344b2d.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月17日公测",
+      "name": "异人之下",
+      "badge": "腾讯魔方",
+      "desc": "腾讯魔方工作室群研发、改编自国漫《一人之下》的 3D 格斗竞技新游，彭于晏代言，12月17日全平台公测、全网预约突破 6000 万，上线首日登顶 App Store 免费榜。移动端与 PC/鸿蒙数据互通，对局以「普攻 / 平招 / 险招 / 防御」克制博弈为核心，PVP 不卖数值，PVE 还原罗天大醮、全性攻山等原作名场面。",
+      "link": "http://news.17173.com/content/12172026/095807333.shtml",
+      "image": "",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_异人之下",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_异人之下.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/6c1a2f03b481ffdc0aef7d686c23d13a.png/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
     },
     {
