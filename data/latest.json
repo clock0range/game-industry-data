@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-28",
-    "lastUpdated": "2026-12-28T10:39:00+08:00",
+    "lastUpdated": "2026-12-28 10:42:21+08:00",
     "footerDate": "数据截至2026年12月28日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -193,14 +193,24 @@
         "newUntil": "2026-12-29"
       },
       {
-        "title": "美国 FTC 起诉 Roblox，得州 7500 万美元和解儿童安全案",
-        "titleLink": "https://news.qq.com/rain/a/20261226A090EJ00",
+        "title": "微信小游戏 2027 版 IAA 新政：回流门槛降至 30 天，互动玩法最高奖 40% 广告金",
+        "titleLink": "https://news.qq.com/rain/a/20261227A0EPR600",
         "color": "green",
-        "source": "触乐 · 腾讯新闻（12/26）",
-        "sourceLink": "https://news.qq.com/rain/a/20261226A090EJ00",
-        "body": "美国时间 12 月 21 日，美国联邦贸易委员会（FTC）联合宾夕法尼亚州、犹他州<strong>起诉 Roblox 及 CEO David Baszucki</strong>，指控其在平台安全与家长控制功能上误导用户、涉嫌违反儿童网络隐私保护规定；12 月 23 日，得州总检察长办公室另宣布 <strong>Roblox 同意支付 7500 万美元就儿童安全问题达成和解</strong>，并须加强年龄核验、限制成年人与儿童交流、接受独立第三方评估。两案分属不同司法程序，凸显未成年人保护已成为全球游戏平台的合规高压线。",
+        "source": "游戏陀螺 · 腾讯新闻（12/27）",
+        "sourceLink": "https://news.qq.com/rain/a/20261227A0EPR600",
+        "body": "12 月 24 日，微信小游戏宣布自 <strong>2027 年 1 月 1 日</strong>起实施新版 IAA 激励政策：回流用户流失认定门槛由「超过 45 天」降至<strong>「超过 30 天」</strong>；符合条件的互动玩法 IAA 小游戏，由好友分享带来的注册、回流用户广告流水可享与买量场景同等激励，轻中度方案 1—30 天最高 <strong>40% 广告金</strong>、长线方案 1—180 天 35%。激励重心从「买量拉新」转向「社交留存」。",
         "isNew": true,
-        "newUntil": "2026-12-30"
+        "newUntil": "2027-01-04"
+      },
+      {
+        "title": "米哈游《Varsapura》中文名正式定为《雨之城》，首支角色 Vlog 公布",
+        "titleLink": "https://news.17173.com/content/12282026/100140223.shtml",
+        "color": "blue",
+        "source": "17173（12/28）",
+        "sourceLink": "https://news.17173.com/content/12282026/100140223.shtml",
+        "body": "米哈游旗下采用虚幻引擎 5 打造的都市开放世界新作 <strong>《Varsapura》中文名正式确认为《雨之城》</strong>，12 月 22 日前后各平台官方账号陆续更名；官方于 12 月 23 日放出首支全中文配音角色短片《（临时标题）纱雪的一天》，展示城中街头风景。该作去年 11 月首曝并释出 31 分钟实机 Demo，被视作米哈游下一代旗舰产品。",
+        "isNew": true,
+        "newUntil": "2027-01-04"
       },
       {
         "title": "网易《无限大》全球预约破 3000 万，明年 1/15 公测",
@@ -211,16 +221,6 @@
         "body": "网易旗下 Naked Rain 工作室开发的都市开放世界 RPG <strong>《无限大》全球预约于 12 月 13 日突破 3000 万</strong>，下一目标 3500 万将解锁限定服装。该作定位现代都市背景开放世界，将于 <strong>2027 年 1 月 15 日</strong>登陆 PS5、PC、iOS、安卓，采用免费模式，是年末开放世界赛道的重点新品。",
         "isNew": true,
         "newUntil": "2026-12-21"
-      },
-      {
-        "title": "《异人之下》12 月 17 日全平台公测，预约破 6000 万",
-        "titleLink": "http://news.17173.com/content/12172026/095807333.shtml",
-        "color": "blue",
-        "source": "17173（12/17）",
-        "sourceLink": "http://news.17173.com/content/12172026/095807333.shtml",
-        "body": "12月17日，腾讯魔方工作室群研发、彭于晏代言的 3D 格斗竞技新游 <strong>《异人之下》全平台公测</strong>，移动端与 PC/鸿蒙数据互通，全网预约突破 <strong>6000 万</strong>，上线首日登顶 App Store 免费榜。该作改编自国漫《一人之下》，主打「普攻 / 平招 / 险招 / 防御」克制博弈，PVP 不卖数值、公平竞技，是年末大厂格斗赛道备受关注的新品。",
-        "isNew": true,
-        "newUntil": "2026-12-24"
       }
     ],
     "taptap": {
@@ -383,7 +383,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460.jpg",
         "rating": "49%",
         "meta": "",
-        "reviews": "194289",
+        "reviews": "205828",
         "link": "https://store.steampowered.com/app/4262460",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -405,7 +405,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4115450.jpg",
         "rating": "95%",
         "meta": "",
-        "reviews": "273587",
+        "reviews": "275544",
         "link": "https://store.steampowered.com/app/4115450",
         "reviewSummary": "好评如潮",
         "tags": [],
@@ -428,7 +428,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110.jpg",
         "rating": "53%",
         "meta": "",
-        "reviews": "57254",
+        "reviews": "57834",
         "link": "https://store.steampowered.com/app/3393110",
         "reviewSummary": "褒贬不一",
         "tags": [],
@@ -451,7 +451,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1867240.jpg",
         "rating": "71%",
         "meta": "",
-        "reviews": "226318",
+        "reviews": "228110",
         "link": "https://store.steampowered.com/app/1867240",
         "reviewSummary": "多半好评",
         "tags": [],
@@ -473,7 +473,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4348910.jpg",
         "rating": "90%",
         "meta": "",
-        "reviews": "61604",
+        "reviews": "62486",
         "link": "https://store.steampowered.com/app/4348910",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -496,7 +496,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1203620.jpg",
         "rating": "86%",
         "meta": "",
-        "reviews": "123757",
+        "reviews": "124166",
         "link": "https://store.steampowered.com/app/1203620",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -519,7 +519,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4530370.jpg",
         "rating": "82%",
         "meta": "",
-        "reviews": "7125",
+        "reviews": "7491",
         "link": "https://store.steampowered.com/app/4530370",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -542,7 +542,7 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3218350.jpg",
         "rating": "94%",
         "meta": "",
-        "reviews": "3547",
+        "reviews": "3705",
         "link": "https://store.steampowered.com/app/3218350",
         "reviewSummary": "特别好评",
         "tags": [],
@@ -850,7 +850,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/230410",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "230410_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/230410_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 16,
@@ -873,7 +879,7 @@
         "coverReason": "cdn_cache_hit"
       }
     ],
-    "insight": "本周（12/21–12/27）Steam 在线榜头部再度易主：<strong>CS2 以 47.9 万同时在线反超《流放之路2》（37.0 万）重回榜首</strong>，Dota 2（35.6 万）稳居第三；《流放之路2》虽退居在线第二，但 1.0 转免费后持续登顶全球热销榜，「内容补完 + 免费化」的爆发力延续到第二周。免费新品《ROB RUN》稳在 25.2 万（在线榜 #4），但 49% 好评率（19.4 万条评测）口碑分化仍未修复；《键盘猫》18.3 万、《Deadlock》17.6 万分列 5、6 位。独游口碑盘整体稳固：《影之刃零》以 <strong>95% 好评如潮</strong>（27.4 万条评测）领跑口碑、《深空当铺：可能是偷的》90% 特别好评、《雾锁王国》86%、《足球经理27》82%、《Melvor Idle 2》94% 长线稳定。冬促折扣驱动依旧显著：《ELDEN RING》-35%、《EA SPORTS FC 27》-60%、《赛博朋克2077》-70% 占据热销前列。整体判断：本周由「头部 MOBA 轮换 + 流放之路2 免费化长尾 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
+    "insight": "本周（12/28–1/3）Steam 在线榜头部延续老牌统治：<strong>CS2 以 58.8 万同时在线重回并稳坐榜首</strong>，Dota 2（39.3 万）反超《流放之路2》（36.4 万）升至第二；《流放之路2》虽退居在线第三，却连续多日稳居全球热销榜第 2，1.0 转免费后的长尾兑现仍在持续。免费新品《ROB RUN》在线回升至 26.5 万（#4），但 49% 褒贬不一（20.6 万条评测）口碑分化未修复；《键盘猫》17.8 万、《Deadlock》17.4 万分列 5、6 位。独游口碑盘稳固：《影之刃零》<strong>95% 好评如潮</strong>（27.6 万条评测）、《深空当铺：可能是偷的》90%、《雾锁王国》86%、《足球经理27》82%、《Melvor Idle 2》94% 长线稳定。冬促折扣继续驱动热销：《EA SPORTS FC 27》-60%、《赛博朋克2077》-70%、《荒野大镖客2》-75%、《ELDEN RING》-35% 均列前 16。Steam 2026 Replay 数据亦印证长尾化：2026 年新作仅占用户总时长 10%（2025 为 14%），八年前老游戏占比升至 46%。整体判断：本周由「老牌 MOBA 轮换 + 流放之路2 免费化长尾 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
     "mostPlayed": {
       "asOf": "2026-12-28",
       "updatedAt": "10:40",
@@ -1073,7 +1079,13 @@
           "nameZh": "",
           "current": 63405,
           "peak24h": 126031,
-          "link": "https://store.steampowered.com/app/2868840/"
+          "link": "https://store.steampowered.com/app/2868840/",
+          "coverStatus": "verified",
+          "coverKey": "2868840_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2868840_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2868840_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 15,
@@ -1108,8 +1120,8 @@
     "newGamesAsOf": "2026-12-08",
     "topSellersAsOf": "2026-12-28",
     "mostPlayedAsOf": "2026-12-28",
-    "insightAsOf": "2026-12-21",
-    "reviewAsOf": "2026-12-21"
+    "insightAsOf": "2026-12-28",
+    "reviewAsOf": "2026-12-28"
   },
   "miniapp": {
     "ranking": [
@@ -3632,22 +3644,22 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "37.0 万",
+          "value": "36.4 万",
           "color": "green"
         },
         {
           "label": "在线排名",
-          "value": "全球 #2",
+          "value": "全球 #3",
           "color": "orange"
         },
         {
           "label": "热销排名",
-          "value": "全球 #1",
+          "value": "全球 #2",
           "color": "orange"
         }
       ],
-      "why": "1.0 正式版转免费后第二周，仍稳居在线榜第二（37.0 万同时在线）、登顶全球热销榜，免费化 + 内容补完的爆发力延续，验证「内容兑现驱动回流」路径的可持续性。",
-      "source": "SteamDB（12/21 抓取）",
+      "why": "1.0 正式版转免费后第三周，仍保持 36.4 万同时在线（在线榜 #3）、稳居全球热销榜第 2，仅次于 CS2；「内容补完 + 免费化」的爆发力由首周冲量转入长尾留存，是年末最稳的高热度样本。",
+      "source": "SteamDB（12/28 抓取）",
       "tags": [
         "Steam",
         "ARPG",
@@ -3661,7 +3673,7 @@
       "chips": [
         {
           "label": "同时在线",
-          "value": "25.2 万",
+          "value": "26.5 万",
           "color": "green"
         },
         {
@@ -3675,8 +3687,8 @@
           "color": "yellow"
         }
       ],
-      "why": "免费新品上线一月余稳居在线榜前四（25.2 万同时在线），但 49% 好评率（19.4 万条评测）口碑分化连续两周未修复——高热度与弱口碑并存，是本轮免费爆款的典型样本。",
-      "source": "SteamDB（12/21 抓取）",
+      "why": "免费新品上线近两月，在线较上周 25.2 万小幅回升至 26.5 万、稳居在线榜前四，但 49% 好评率（20.6 万条评测）口碑分化连续三周未修复——高热度与弱口碑并存，是本轮免费爆款的典型样本。",
+      "source": "SteamDB（12/28 抓取）",
       "tags": [
         "Steam",
         "免费新品",
@@ -3684,7 +3696,7 @@
       ]
     }
   ],
-  "iosInsight": "本周 iOS 双榜头部换血：免费榜由<strong>腾讯魔方《异人之下》空降登顶</strong>——该作 12/17 全平台公测、上线前全网预约破 6000 万，上线当日即登顶国区 iOS 免费总榜并冲入畅销榜 #9；《房东模拟器》《王者荣耀》分列免费榜 2、3 位。畅销榜则由《王者荣耀》领跑，《原神》《和平精英》紧随。新游端《异人之下》以漫画 IP 改编 + 全端数据互通兑现上线爆发，与 12 月初《星布谷地》的「大厂新游上线即登顶」路径一致。趋势判断：年末档期大厂新品密集公测，免费榜导流 + 畅销榜兑现仍是新游标配，中小厂商曝光窗口持续被压缩。",
+  "iosInsight": "本周 iOS 双榜头部换血：畅销榜由《王者荣耀》领跑，<strong>网易《燕云十六声》借 12/25 二周年破界版本「惊梦夜泊舟」冲至 #2</strong>，新区域姑苏泽与新流派带动付费弹性，《和平精英》位列第三；免费榜则由<strong>《房东模拟器》登顶</strong>，《异人之下》从上周公测登顶回落至 #2，《我叫MT：崛起》跃升 6 位进入前三。趋势判断：年末长线产品集中以大版本更新 + 内容扩容拉动畅销榜回流，新游《异人之下》的高开回落与《房东模拟器》的休闲回潮并存，免费榜换血速度明显快于畅销榜。",
   "miniappInsight": "10 月月榜显示头部高度固化：<strong>《三国：冰河时代》上升 3 位首次拿下收入榜首</strong>，《向僵尸开炮》《无尽冬日》守在第 2、3 位，TOP10 中 7 款是老面孔；换血集中在中腰部——全榜 28 款新入榜、换血率 28%，其中《地宫大爆破》空降第 11 名是最大黑马。品类公式愈发清晰：「模拟经营转 SLG」的分段式设计（《造化仙府》《佣兵小镇》《梦幻消除战》）成为爆款主流——前期低门槛建设承接泛用户，中后期 PVP 对抗承接中重度付费。营销侧从素材堆量转向内容创意，AI 定制短剧买量（《造化仙府》）是本月最值得拆解的样本。",
   "newGamesInsight": "本周新品主线是「年末双档期」：11/24 腾讯《饥困荒野》（Klei 正版授权沙盒生存）、11/26 蛮啾《蓝色星原：旅谣》接连上线，12 月则由《星布谷地》（12/4）、《伍六七：暗影交锋》（12/9）、《异人之下》（12/17，预约破 4000 万）接力，年末大厂定档密度明显抬升。Steam 侧本周无合格爆量新品接棒，热度仍由《ROB RUN》（49% 褒贬不一）与《影之刃零》（95% 好评如潮、TGA 五项提名）领跑，「首发爆量—口碑检验」的窗口依旧在新品上线首两周。",
   "weeklyInsight": {
@@ -3713,29 +3725,29 @@
     "iosInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
-      "asOf": "2026-12-21",
-      "lastChecked": "2026-12-21",
+      "asOf": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "miniappInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "newGamesInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "weeklyInsight": {
       "cadence": "weekly",
       "cadenceLabel": "每周",
       "asOf": "2026-11-23",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "dailyBrief": {
@@ -3748,22 +3760,22 @@
     "phenomenon": {
       "cadence": "weekly",
       "cadenceLabel": "每周（恒2条·周更日=周一·区间周一–周日）",
-      "asOf": "2026-12-21",
-      "lastChecked": "2026-12-21",
+      "asOf": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "steam.insight": {
       "cadence": "weekly",
       "cadenceLabel": "每周（区间周一–周日）",
-      "asOf": "2026-12-21",
-      "lastChecked": "2026-12-21",
+      "asOf": "2026-12-28",
+      "lastChecked": "2026-12-28",
       "status": "fresh"
     },
     "hr": {
       "cadence": "weekly",
       "cadenceLabel": "每周（周更日=周一）",
       "asOf": "2026-10-21",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-28"
     }
   }
 }
