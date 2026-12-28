@@ -599,8 +599,8 @@
         "coverReason": "steam-hash"
       },
       {
-        "rank": 4,
-        "name": "EA SPORTS FC 27",
+        "rank": 3,
+        "name": "EA SPORTS FC™ 27",
         "appId": 4080220,
         "price": null,
         "originalPrice": null,
@@ -619,7 +619,7 @@
         "coverReason": "cdn_cache_hit"
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "Dota 2",
         "appId": 570,
         "price": "Free",
@@ -637,6 +637,26 @@
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/570_icon.jpg",
         "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/capsule_231x87_sc_schinese.jpg",
         "coverReason": "steam-legacy-path"
+      },
+      {
+        "rank": 5,
+        "name": "ROB RUN",
+        "appId": 4262460,
+        "price": "Free",
+        "originalPrice": null,
+        "discount": null,
+        "status": null,
+        "change": "/",
+        "changeDir": null,
+        "weeks": null,
+        "link": "https://store.steampowered.com/app/4262460",
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4262460_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
       },
       {
         "rank": 6,
@@ -659,7 +679,7 @@
         "coverReason": "cdn_cache_hit"
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Escape from Tarkov",
         "appId": 3932890,
         "price": null,
@@ -676,6 +696,26 @@
         "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3932890_icon.jpg",
         "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3932890_icon.jpg",
         "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/74ff35208c078a966cd38d92f3b4d4bc4a97900c/capsule_231x87.jpg",
+        "coverReason": "steam-hash"
+      },
+      {
+        "rank": 8,
+        "name": "War Thunder",
+        "appId": 236390,
+        "price": "Free",
+        "originalPrice": null,
+        "discount": null,
+        "status": null,
+        "change": "/",
+        "changeDir": null,
+        "weeks": null,
+        "link": "https://store.steampowered.com/app/236390",
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "236390_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
+        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236390/e791436bba88d064d1837cf85f38d01ca09886e4/capsule_231x87.jpg",
         "coverReason": "steam-hash"
       },
       {
@@ -700,8 +740,8 @@
       },
       {
         "rank": 10,
-        "name": "War Thunder",
-        "appId": 236390,
+        "name": "Apex Legends™",
+        "appId": 1172470,
         "price": "Free",
         "originalPrice": null,
         "discount": null,
@@ -709,14 +749,14 @@
         "change": "/",
         "changeDir": null,
         "weeks": null,
-        "link": "https://store.steampowered.com/app/236390",
-        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
+        "link": "https://store.steampowered.com/app/1172470",
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
         "coverStatus": "verified",
-        "coverKey": "236390_icon",
-        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
-        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/236390_icon.jpg",
-        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236390/e791436bba88d064d1837cf85f38d01ca09886e4/capsule_231x87.jpg",
-        "coverReason": "steam-hash"
+        "coverKey": "1172470_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 11,
@@ -740,46 +780,6 @@
       },
       {
         "rank": 12,
-        "name": "ROB RUN",
-        "appId": 4262460,
-        "price": "Free",
-        "originalPrice": null,
-        "discount": null,
-        "status": null,
-        "change": "/",
-        "changeDir": null,
-        "weeks": null,
-        "link": "https://store.steampowered.com/app/4262460",
-        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
-        "coverStatus": "verified",
-        "coverKey": "4262460_icon",
-        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
-        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4262460_icon.jpg",
-        "coverSourceUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/0cef00dbfabf5f15adbf8b18e84cc8ef53dce963/capsule_231x87.jpg",
-        "coverReason": "steam-hash"
-      },
-      {
-        "rank": 13,
-        "name": "Apex Legends",
-        "appId": 1172470,
-        "price": "Free",
-        "originalPrice": null,
-        "discount": null,
-        "status": null,
-        "change": "/",
-        "changeDir": null,
-        "weeks": null,
-        "link": "https://store.steampowered.com/app/1172470",
-        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
-        "coverStatus": "verified",
-        "coverKey": "1172470_icon",
-        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
-        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
-        "coverSourceUrl": "",
-        "coverReason": "cdn_cache_hit"
-      },
-      {
-        "rank": 14,
         "name": "Baldur's Gate 3",
         "appId": 1086940,
         "price": null,
@@ -799,7 +799,7 @@
         "coverReason": "cdn_cache_hit"
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "Tom Clancy's Rainbow Six Siege",
         "appId": 359550,
         "price": "Free",
@@ -819,27 +819,7 @@
         "coverReason": "cdn_cache_hit"
       },
       {
-        "rank": 17,
-        "name": "Bodycam",
-        "appId": 2406770,
-        "price": null,
-        "originalPrice": null,
-        "discount": "-25%",
-        "status": null,
-        "change": "/",
-        "changeDir": null,
-        "weeks": null,
-        "link": "https://store.steampowered.com/app/2406770",
-        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
-        "coverStatus": "verified",
-        "coverKey": "2406770_icon",
-        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
-        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/2406770_icon.jpg",
-        "coverSourceUrl": "",
-        "coverReason": "cdn_cache_hit"
-      },
-      {
-        "rank": 18,
+        "rank": 14,
         "name": "AION 2",
         "appId": 3393110,
         "price": "Free",
@@ -859,7 +839,21 @@
         "coverReason": "cdn_cache_hit"
       },
       {
-        "rank": 19,
+        "rank": 15,
+        "name": "Warframe",
+        "appId": 230410,
+        "price": "Free",
+        "originalPrice": null,
+        "discount": null,
+        "status": null,
+        "change": "/",
+        "changeDir": null,
+        "weeks": null,
+        "link": "https://store.steampowered.com/app/230410",
+        "logo": null
+      },
+      {
+        "rank": 16,
         "name": "Red Dead Redemption 2",
         "appId": 1174180,
         "price": null,
@@ -1112,7 +1106,7 @@
       ]
     },
     "newGamesAsOf": "2026-12-08",
-    "topSellersAsOf": "2026-12-27",
+    "topSellersAsOf": "2026-12-28",
     "mostPlayedAsOf": "2026-12-28",
     "insightAsOf": "2026-12-21",
     "reviewAsOf": "2026-12-21"
