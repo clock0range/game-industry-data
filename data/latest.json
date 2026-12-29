@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-29",
-    "lastUpdated": "2026-12-29T10:36:00+08:00",
+    "lastUpdated": "2026-12-29 10:37:40+08:00",
     "footerDate": "数据截至2026年12月29日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -219,8 +219,7 @@
         "source": "中关村在线（12/13）",
         "sourceLink": "https://game.zol.com.cn/1283/12831224.html",
         "body": "网易旗下 Naked Rain 工作室开发的都市开放世界 RPG <strong>《无限大》全球预约于 12 月 13 日突破 3000 万</strong>，下一目标 3500 万将解锁限定服装。该作定位现代都市背景开放世界，将于 <strong>2027 年 1 月 15 日</strong>登陆 PS5、PC、iOS、安卓，采用免费模式，是年末开放世界赛道的重点新品。",
-        "isNew": true,
-        "newUntil": "2026-12-21"
+        "isNew": false
       }
     ],
     "taptap": {
@@ -1349,8 +1348,7 @@
       "badge": "网易天下事业部",
       "desc": "无限流微恐多人合作新作，前身为《代号：无限列车》，以 ARG 网页解谜与抖音小站 AI 共创开启宣发，1 月 1 日广州萤火虫漫展线下首秀。",
       "link": "https://news.qq.com/rain/a/20261224A0A3H700",
-      "isNew": true,
-      "newUntil": "2026-12-28",
+      "isNew": false,
       "coverStatus": "verified",
       "coverKey": "name_破碎之地",
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_破碎之地.jpg",
