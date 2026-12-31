@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-31",
-    "lastUpdated": "2026-12-31T10:32:00+08:00",
+    "lastUpdated": "2026-12-31 10:34:26+08:00",
     "footerDate": "数据截至2026年12月31日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,34 +183,34 @@
     ],
     "highlights": [
       {
-        "title": "《甄嬛传》全平台公测：四个月内第三款同 IP 游戏登场",
-        "titleLink": "https://news.qq.com/rain/a/20261229A0I21M00",
-        "color": "blue",
-        "source": "证券之星 · 腾讯新闻（12/29）",
-        "sourceLink": "https://news.qq.com/rain/a/20261229A0I21M00",
-        "body": "12 月 29 日，吉比特旗下雷霆游戏代理发行的<strong>《甄嬛传》全平台公测</strong>。继《梦回甄嬛传》《甄嬛传：归来》之后，四个月内已有三款同 IP 游戏上线，均取得今年版号；新品以模拟经营、宫廷养成与二合玩法承接剧集用户。",
+        "title": "12 月 233 款网络游戏获批版号，头部厂商多端新品储备推进",
+        "titleLink": "https://www.myzaker.com/article/6b358d448e9f097dc423ae2b",
+        "color": "green",
+        "source": "ZAKER新闻（12/31，页面标注；事件 12/30）",
+        "sourceLink": "https://www.myzaker.com/article/6b358d448e9f097dc423ae2b",
+        "body": "12 月 30 日，国家新闻出版署发布 12 月审批信息：<strong>共 233 款网络游戏获批版号</strong>（国产 226 款、进口 7 款），另有 11 款变更。腾讯《遗落灯塔》、米哈游《雨之城》、网易雷火《风华决战》、莉莉丝《火线黎明》、朝夕光年《零境·入侵》均获批移动、客户端双端版号。",
         "isNew": true,
-        "newUntil": "2027-01-06"
+        "newUntil": "2027-01-07"
       },
       {
-        "title": "“羊了个羊”关联公司新增被执行人信息，执行标的 0 元",
-        "titleLink": "https://news.qq.com/rain/a/20261229A09L8100",
-        "color": "purple",
-        "source": "消费日报 · 腾讯新闻（12/29）",
-        "sourceLink": "https://news.qq.com/rain/a/20261229A09L8100",
-        "body": "中国执行信息公开网显示，《羊了个羊》开发公司北京简游科技新增被执行人信息，立案时间为 12 月 23 日，<strong>执行标的为 0 元</strong>。官方回应称系公司与股东之间的公司治理纠纷，生效判决不涉及金钱给付义务，不影响游戏正常运营。",
+        "title": "米哈游推出 AI 创作平台 HoYoArc，开放官方游戏资产给二创",
+        "titleLink": "https://news.qq.com/rain/a/20261230A0IENH00",
+        "color": "yellow",
+        "source": "21世纪经济报道 · 腾讯新闻（12/30）",
+        "sourceLink": "https://news.qq.com/rain/a/20261230A0IENH00",
+        "body": "米哈游上线 <strong>AI 创作平台 HoYoArc</strong>（前身为 6 月内测的 AGC 平台），直接开放官方游戏资产供玩家创作，已接入《雨之城》《星布谷地》《绝区零》三款产品，提供「一键成片」「实机创作」「导演模式」三种操作层级；配合《雨之城》二创征稿设置 10 万元奖池，把野生 AI 二创纳入可控范围。",
         "isNew": true,
-        "newUntil": "2027-01-06"
+        "newUntil": "2027-01-07"
       },
       {
-        "title": "《愤怒的小鸟：经典归来》今日上线，金山世游成都团队操刀",
-        "titleLink": "https://www.thepaper.cn/newsDetail_forward_34807414",
+        "title": "《愤怒的小鸟：经典归来》12 月 30 日公测，与电影《愤怒的小鸟3》联动",
+        "titleLink": "https://news.qq.com/rain/a/20261230A0B3YG00",
         "color": "blue",
-        "source": "澎湃新闻（12/29）",
-        "sourceLink": "https://www.thepaper.cn/newsDetail_forward_34807414",
-        "body": "《愤怒的小鸟：经典归来》定档 <strong>12 月 30 日上线</strong>。本作由金山世游成都团队负责本土化研发、内容创作与后续迭代，在保留弹弓核心玩法的基础上以 3D 引擎重构画面，并加入动态随机关卡与“捣蛋工坊”编辑器。",
+        "source": "上观新闻 · 腾讯新闻（12/30）",
+        "sourceLink": "https://news.qq.com/rain/a/20261230A0B3YG00",
+        "body": "12 月 30 日，由 Rovio 正版授权、金山世游发行的<strong>《愤怒的小鸟：经典归来》正式开启公测</strong>，以 3D 引擎重构画面并加入「捣蛋工坊」与升级版绿猪 BOSS。动画电影《愤怒的小鸟3》于 12 月 31 日登陆内地院线，游戏同步推出电影联动，新角色「毛茸茸」加入游戏。",
         "isNew": true,
-        "newUntil": "2027-01-06"
+        "newUntil": "2027-01-07"
       },
       {
         "title": "米哈游《Varsapura》中文名正式定为《雨之城》，首支角色 Vlog 公布",
@@ -870,7 +870,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/578080",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "578080_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       }
     ],
     "insight": "本周（12/28–1/3）Steam 在线榜头部延续老牌统治：<strong>CS2 以 58.8 万同时在线重回并稳坐榜首</strong>，Dota 2（39.3 万）反超《流放之路2》（36.4 万）升至第二；《流放之路2》虽退居在线第三，却连续多日稳居全球热销榜第 2，1.0 转免费后的长尾兑现仍在持续。免费新品《ROB RUN》在线回升至 26.5 万（#4），但 49% 褒贬不一（20.6 万条评测）口碑分化未修复；《键盘猫》17.8 万、《Deadlock》17.4 万分列 5、6 位。独游口碑盘稳固：《影之刃零》<strong>95% 好评如潮</strong>（27.6 万条评测）、《深空当铺：可能是偷的》90%、《雾锁王国》86%、《足球经理27》82%、《Melvor Idle 2》94% 长线稳定。冬促折扣继续驱动热销：《EA SPORTS FC 27》-60%、《赛博朋克2077》-70%、《荒野大镖客2》-75%、《ELDEN RING》-35% 均列前 16。Steam 2026 Replay 数据亦印证长尾化：2026 年新作仅占用户总时长 10%（2025 为 14%），八年前老游戏占比升至 46%。整体判断：本周由「老牌 MOBA 轮换 + 流放之路2 免费化长尾 + 冬促折扣」三方支撑，独游口碑盘稳但尚无新的爆量黑马接棒。",
@@ -1101,7 +1107,13 @@
           "nameZh": "",
           "current": 60369,
           "peak24h": 82810,
-          "link": "https://store.steampowered.com/app/3393110/"
+          "link": "https://store.steampowered.com/app/3393110/",
+          "coverStatus": "verified",
+          "coverKey": "3393110_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1420,20 +1432,6 @@
       "coverReason": "taptap-search"
     },
     {
-      "date": "12月9日公测",
-      "name": "伍六七：暗影交锋",
-      "badge": "啊吉游",
-      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
-      "link": "https://www.taptap.cn/app/730107",
-      "isNew": false,
-      "coverStatus": "verified",
-      "coverKey": "name_伍六七_暗影交锋",
-      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
-      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
-      "coverReason": "cdn_cache_hit"
-    },
-    {
       "date": "2027年3月18日发售",
       "name": "黄昏血族（The Duskbloods）",
       "badge": "FromSoftware",
@@ -1640,6 +1638,22 @@
       "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_崩坏_因缘精灵.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cdb66556e2d2851b50bea143ee202640.jpg/_tap_banner.jpg",
       "coverReason": "cdn_cache_hit"
+    },
+    {
+      "date": "12月9日公测",
+      "name": "伍六七：暗影交锋",
+      "badge": "啊吉游",
+      "desc": "刺客伍六七官方自研像素风横版冒险 RPG 手游，国漫 IP 改编，TapTap 9.2 分、全网预约破 250 万居预约榜第一，12 月 9 日开启不删档公测。",
+      "link": "https://www.taptap.cn/app/730107",
+      "isNew": false,
+      "coverStatus": "verified",
+      "coverKey": "name_伍六七_暗影交锋",
+      "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_伍六七_暗影交锋.jpg",
+      "coverSourceUrl": "https://img-tc.tapimg.com/market/images/cb7e6b332391f2377215a358822576d4.jpg/_tap_banner.jpg",
+      "coverReason": "cdn_cache_hit",
+      "archived": true,
+      "archivedAt": "2026-12-31"
     },
     {
       "date": "12月4日公测",
