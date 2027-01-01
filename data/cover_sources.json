@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:34:45.905Z",
+  "updatedAt": "2027-01-01T02:50:58.252Z",
   "steam": {
     "steam:4126040:header": {
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126040/d1a1d8a5c304f61edfec2fd4d7b8680d7a7e7ed6/header_schinese.jpg",
@@ -2120,6 +2120,19 @@
       "rel": "74ff35208c078a966cd38d92f3b4d4bc4a97900c/capsule_231x87.jpg",
       "name": "Escape from Tarkov",
       "resolvedAt": "2026-12-27T02:49:10.266Z"
+    },
+    "steam:438100:capsule": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/capsule_231x87.jpg",
+      "hosts": [
+        "https://shared.st.steamstatic.com/store_item_assets/steam/apps/438100/capsule_231x87.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/capsule_231x87.jpg"
+      ],
+      "hash": "",
+      "hashed": false,
+      "kind": "capsule",
+      "rel": "capsule_231x87.jpg",
+      "name": "VRChat",
+      "resolvedAt": "2027-01-01T02:50:57.400Z"
     }
   },
   "taptap": {
@@ -2402,7 +2415,77 @@
       "score": 1,
       "source": "taptap-search",
       "resolvedAt": "2026-12-25T02:50:31.825Z"
+    },
+    "新剑皇": {
+      "url": "https://img-tc.tapimg.com/market/images/995573a7802372fe0cc59a8cb689952e.png/_tap_banner.jpg",
+      "appid": 804081,
+      "matchedName": "剑",
+      "score": 0.867,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:31.309Z"
+    },
+    "赘婿": {
+      "url": "https://img-tc.tapimg.com/market/images/29b227361e99dd94904245d870d6a0ff.jpg/_tap_banner.jpg",
+      "appid": 775759,
+      "matchedName": "赘婿",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:32.174Z"
+    },
+    "甄嬛传": {
+      "url": "https://img-tc.tapimg.com/market/images/4473bbac5fd0f55c889a35ebad8e4352.jpg/_tap_banner.jpg",
+      "appid": 793980,
+      "matchedName": "甄嬛传",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:32.718Z"
+    },
+    "三国观沧海": {
+      "url": "https://img-tc.tapimg.com/market/images/FoV5rd8K2EDSyBrEuV2tIqwc6k04.jpg/_tap_banner.jpg",
+      "appid": 965130,
+      "matchedName": "观沧海",
+      "score": 0.92,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:33.565Z"
+    },
+    "诡秘之主": {
+      "url": "https://img-tc.tapimg.com/market/images/60adfdf63f7894b57e9539af76c6a7f9.jpg/_tap_banner.jpg",
+      "appid": 281223,
+      "matchedName": "诡秘之主",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:36.382Z"
+    },
+    "梦幻西游再续前缘": {
+      "url": "https://img-tc.tapimg.com/market/images/8e225de8863c245758053d6fc93430fa.png/_tap_banner.jpg",
+      "appid": 902083,
+      "matchedName": "梦幻西游：再续前缘",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:36.865Z"
+    },
+    "大侠闯天下": {
+      "url": "https://img-tc.tapimg.com/market/images/ba3cb2675555a43128d865ae5b461bdd.jpg/_tap_banner.jpg",
+      "appid": 852992,
+      "matchedName": "大侠闯天下",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:37.551Z"
+    },
+    "源初之结": {
+      "url": "https://img-tc.tapimg.com/market/images/9ed193b5bf0b436f0527ad81678a1688.png/_tap_banner.jpg",
+      "appid": 917670,
+      "matchedName": "源初之结",
+      "score": 1,
+      "source": "taptap-search",
+      "resolvedAt": "2027-01-01T02:50:38.536Z"
     }
   },
-  "failures": {}
+  "failures": {
+    "taptap:我的英雄学院unitedsurvival": {
+      "count": 1,
+      "reason": "no_confident_match",
+      "lastAt": "2027-01-01T02:50:30.707Z"
+    }
+  }
 }
