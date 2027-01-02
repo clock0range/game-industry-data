@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2027-01-02",
-    "lastUpdated": "2027-01-02T10:46:00+08:00",
+    "lastUpdated": "2027-01-02 10:49:29+08:00",
     "footerDate": "数据截至2027年1月2日",
     "sources": "七麦数据 · 伽马数据 · 中国音数协游戏工委 · SteamDB · GameGrin · DataEye · 引力引擎 · MomoRank · 脉脉 · 前程无忧 · 公开新闻报道 | 仅供行业参考，不构成投资建议"
   },
@@ -183,14 +183,14 @@
     ],
     "highlights": [
       {
-        "title": "《愤怒的小鸟：经典归来》公测首日 440 万用户，登顶苹果免费总榜",
-        "titleLink": "https://news.qq.com/rain/a/20261231A0AQT500",
-        "color": "blue",
-        "source": "环球网 · 腾讯新闻（12/31）",
-        "sourceLink": "https://news.qq.com/rain/a/20261231A0AQT500",
-        "body": "12 月 31 日，金山世游发行、Rovio 正版授权的<strong>《愤怒的小鸟：经典归来》公布首日战报：上线 24 小时吸引 440 万用户</strong>，登顶苹果 App Store 中国区免费总榜，并在 TapTap、VIVO、鸿蒙游戏、B 站、好游快爆等平台游戏榜单位列第一；公测前累计预约量达 1300 万。",
+        "title": "AI 已成游戏研发「标配」：前 50 厂商约八成披露布局，AI 剧占微短剧 94% 以上",
+        "titleLink": "https://news.qq.com/rain/a/20270102A03F6B00",
+        "color": "green",
+        "source": "中国经营报 · 腾讯新闻（1/2）",
+        "sourceLink": "https://news.qq.com/rain/a/20270102A03F6B00",
+        "body": "《中国经营报》1 月 2 日报道：<strong>《2026 中国游戏产业 AI 发展报告》显示，收入前 50 的国内游戏企业约八成已公开披露 AI 布局，56% 组建 AI 实验室或专项团队</strong>；国家广电总局数据显示 2026 年前 10 月全国上线微短剧近 55 万部、其中 AI 剧超过 94%，伽马数据称上半年流水 TOP100 移动游戏约 15% 接入 AI 相关玩法、流水占比 42.6%。业内普遍认为 AI 原生游戏仍处探索期，真正被改写的是成本结构与研发管线。",
         "isNew": true,
-        "newUntil": "2027-01-03"
+        "newUntil": "2027-01-05"
       },
       {
         "title": "2026 年全球手游新游收入榜：9 款中国厂商产品入围 TOP15",
@@ -608,7 +608,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/578080",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "578080_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/578080_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 4,
@@ -822,7 +828,13 @@
         "changeDir": null,
         "weeks": null,
         "link": "https://store.steampowered.com/app/4162040",
-        "logo": null
+        "logo": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "coverStatus": "verified",
+        "coverKey": "4162040_icon",
+        "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/4162040_icon.jpg",
+        "coverSourceUrl": "",
+        "coverReason": "cdn_cache_hit"
       },
       {
         "rank": 15,
@@ -1078,7 +1090,13 @@
           "nameZh": "",
           "current": 64270,
           "peak24h": 184599,
-          "link": "https://store.steampowered.com/app/1172470/"
+          "link": "https://store.steampowered.com/app/1172470/",
+          "coverStatus": "verified",
+          "coverKey": "1172470_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/1172470_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         },
         {
           "rank": 16,
@@ -1087,7 +1105,13 @@
           "nameZh": "",
           "current": 59338,
           "peak24h": 81687,
-          "link": "https://store.steampowered.com/app/3393110/"
+          "link": "https://store.steampowered.com/app/3393110/",
+          "coverStatus": "verified",
+          "coverKey": "3393110_icon",
+          "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "finalCoverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/steam/3393110_icon.jpg",
+          "coverSourceUrl": "",
+          "coverReason": "cdn_cache_hit"
         }
       ]
     },
@@ -1372,28 +1396,6 @@
       "coverReason": "cdn_cache_hit"
     },
     {
-      "name": "我的英雄学院 UNITED SURVIVAL",
-      "link": "https://www.taptap.cn/search/我的英雄学院",
-      "meta": "KLab · 多平台 · Roguelite动作",
-      "desc": "人气动漫IP改编，3人组队Roguelite英雄动作游戏。角色「个性」强化+合体必杀技+原创剧情。全球预约突破80万人。",
-      "date": "8月6日全球上线",
-      "tags": [
-        "日漫IP",
-        "Roguelite",
-        "多端"
-      ],
-      "steamAppId": "",
-      "imageUrl": null,
-      "imageSource": "none",
-      "imageStatus": "placeholder",
-      "gameName": "我的英雄学院 UNITED SURVIVAL",
-      "manualCover": "",
-      "finalCoverUrl": "",
-      "coverStatus": "missing",
-      "coverReason": "taptap_no_confident_match",
-      "coverUrl": ""
-    },
-    {
       "name": "新剑皇",
       "link": "https://www.taptap.cn/search/新剑皇",
       "badge": "预约中",
@@ -1419,6 +1421,28 @@
       "coverUrl": "https://raw.githubusercontent.com/clock0range/game-industry-data/main/img_cache/name_新剑皇.jpg",
       "coverSourceUrl": "https://img-tc.tapimg.com/market/images/995573a7802372fe0cc59a8cb689952e.png/_tap_banner.jpg",
       "coverReason": "taptap-search"
+    },
+    {
+      "name": "我的英雄学院 UNITED SURVIVAL",
+      "link": "https://www.taptap.cn/search/我的英雄学院",
+      "meta": "KLab · 多平台 · Roguelite动作",
+      "desc": "人气动漫IP改编，3人组队Roguelite英雄动作游戏。角色「个性」强化+合体必杀技+原创剧情。全球预约突破80万人。",
+      "date": "8月6日全球上线",
+      "tags": [
+        "日漫IP",
+        "Roguelite",
+        "多端"
+      ],
+      "steamAppId": "",
+      "imageUrl": null,
+      "imageSource": "none",
+      "imageStatus": "placeholder",
+      "gameName": "我的英雄学院 UNITED SURVIVAL",
+      "manualCover": "",
+      "finalCoverUrl": "",
+      "coverStatus": "missing",
+      "coverReason": "taptap_no_confident_match",
+      "coverUrl": ""
     },
     {
       "name": "Grounded 2",
